@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "timestamp": "2026-12-30T04:32:55Z",
+  "version": 4,
+  "timestamp": "2026-12-30T04:48:48Z",
   "model": {
     "name": "Cuisine Model",
     "version": "26.12.30.1",
@@ -103,6 +103,13 @@
         "author": "jbemmel",
         "note": "(no change) CI consolidate after changes to xframe/model/diet-model.json xframe/model/ingredient-model.json xframe/model/occasion-model.json xframe/model/recipe-model.json (e6ad06d9e400bf8c80ddf7453b78de714c674a55)",
         "git_commit_hash": "e6ad06d9e400bf8c80ddf7453b78de714c674a55"
+      },
+      "000000000004": {
+        "id": 4,
+        "timestamp": "2026-12-30T04:48:48Z",
+        "author": "jbemmel",
+        "note": "(no change) CI consolidate after changes to xframe/data/cuisines.json xframe/data/diets.json xframe/data/ingredients.json xframe/data/occasions.json xframe/data/recipes/africa-middle-east-south-asia.json xframe/data/recipes/americas.json xframe/data/recipes/east-southeast-asia.json xframe/data/recipes/europe.json xframe/data/recipes/historic.json xframe/data/sources.json xframe/data/wines.json xframe/model/cuisine-model.json xframe/model/diet-model.json xframe/model/ingredient-model.json xframe/model/occasion-model.json xframe/model/recipe-model.json xframe/model/source-model.json xframe/model/wine-model.json (d3dbc31b2a576ecf25442c6539ee56221a66adae)",
+        "git_commit_hash": "d3dbc31b2a576ecf25442c6539ee56221a66adae"
       }
     },
     "cuisine": {
