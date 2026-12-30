@@ -251,6 +251,65 @@
       "sources": [
         "wikipedia-tagine",
         "gadventures-tagine"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Tajine di pollo con limone conservato e olive",
+          "summary": "Pollo stufato lentamente con cipolla, zenzero, zafferano e curcuma, completato con limone conservato e olive verdi.",
+          "portion_note": "due sovracosce con il sugo, servite con pane o cuscus",
+          "steps": [
+            "Strofinate il pollo con l'olio, la cipolla, l'aglio e le spezie e, se potete, lasciatelo riposare 30 minuti.",
+            "Mettete tutto tranne il limone, le olive e le erbe in una tajine o in una pentola pesante con l'acqua, coprite e cuocete a fuoco basso.",
+            "Girate il pollo di tanto in tanto; se si asciuga, aggiungete un goccio d'acqua.",
+            "Aggiungete il limone conservato e le olive e cuocete senza coperchio finché il sugo si addensa.",
+            "Cospargete di coriandolo e prezzemolo e servite direttamente dalla pentola."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "con l'osso, senza pelle"
+            },
+            {
+              "position": 3,
+              "preparation": "grattugiata"
+            },
+            {
+              "position": 4,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 5,
+              "preparation": "macinato"
+            },
+            {
+              "position": 6,
+              "preparation": "macinata"
+            },
+            {
+              "position": 7,
+              "preparation": "sbriciolato"
+            },
+            {
+              "position": 8,
+              "preparation": "in stecca"
+            },
+            {
+              "position": 10,
+              "preparation": "solo la buccia, a listarelle"
+            },
+            {
+              "position": 12,
+              "preparation": "tritato"
+            },
+            {
+              "position": 13,
+              "preparation": "tritato"
+            }
+          ]
+        }
       ]
     },
     {
@@ -556,6 +615,87 @@
       "sources": [
         "wikipedia-harira",
         "natgeo-harira-ramadan"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Harira",
+          "summary": "Zuppa di pomodoro con lenticchie, ceci, un po' d'agnello, erbe e spezie, addensata alla fine con farina: la zuppa che in Marocco rompe il digiuno del Ramadan.",
+          "portion_note": "una scodella, per tradizione con datteri e un uovo sodo",
+          "steps": [
+            "Mettete i ceci in ammollo per una notte.",
+            "Rosolate l'agnello nell'olio con la cipolla, il sedano, le erbe e le spezie.",
+            "Aggiungete il pomodoro, il concentrato, le lenticchie, i ceci scolati e l'acqua; portate a bollore e cuocete a fuoco lento finché i ceci sono teneri.",
+            "Aggiungete i vermicelli e cuoceteli finché sono morbidi.",
+            "Incorporate poco alla volta la pastella di farina e acqua e cuocete a fuoco lento, mescolando, finché la zuppa è liscia e vellutata.",
+            "Servite con spicchi di limone e datteri."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a dadini di 1 cm"
+            },
+            {
+              "position": 3,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 4,
+              "preparation": "gambi con le foglie, tritati"
+            },
+            {
+              "position": 5,
+              "preparation": "tritato"
+            },
+            {
+              "position": 6,
+              "preparation": "tritato"
+            },
+            {
+              "position": 7,
+              "preparation": "macinato"
+            },
+            {
+              "position": 8,
+              "preparation": "macinata"
+            },
+            {
+              "position": 9,
+              "preparation": "macinata"
+            },
+            {
+              "position": 11,
+              "preparation": "passati"
+            },
+            {
+              "position": 13,
+              "preparation": "sciacquate"
+            },
+            {
+              "position": 14,
+              "preparation": "secchi, ammollati per una notte"
+            },
+            {
+              "position": 16,
+              "preparation": "spezzati"
+            },
+            {
+              "position": 17,
+              "preparation": "stemperata in 250 ml d'acqua (tadouira)"
+            },
+            {
+              "position": 18,
+              "preparation": "a spicchi",
+              "group": "per servire"
+            },
+            {
+              "position": 19,
+              "group": "per servire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -794,6 +934,54 @@
       "sources": [
         "wikipedia-wat",
         "tastingtable-doro-wat"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Doro wat",
+          "summary": "Pollo e uova sode in uno stufato rosso scuro di cipolla cotta a lungo, berbere e burro speziato, da mangiare con l'injera.",
+          "portion_note": "due pezzi di pollo e un uovo, sull'injera",
+          "steps": [
+            "Lavate il pollo in acqua con il succo di limone e scolatelo.",
+            "Cuocete le cipolle in una pentola asciutta a fuoco basso, mescolando, finché si disfano e diventano brune; se attaccano, aggiungete un goccio d'acqua.",
+            "Aggiungete il niter kibbeh e il berbere e cuocete finché il grasso diventa rosso scuro.",
+            "Aggiungete l'aglio e lo zenzero, poi il pollo e l'acqua, e cuocete coperto a fuoco lento finché è tenero.",
+            "Aggiungete le uova e lasciatele sobbollire perché prendano il sugo.",
+            "Servite sull'injera."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "tagliato in 12 pezzi, senza pelle"
+            },
+            {
+              "position": 2,
+              "preparation": "il succo, per lavare il pollo"
+            },
+            {
+              "position": 3,
+              "preparation": "tritate finissime"
+            },
+            {
+              "position": 6,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 7,
+              "preparation": "fresco, grattugiato"
+            },
+            {
+              "position": 9,
+              "preparation": "sode, sgusciate, incise"
+            },
+            {
+              "position": 11,
+              "group": "per servire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1051,6 +1239,62 @@
       "sources": [
         "wikipedia-chana-masala",
         "betterindia-chole-bhature"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Chana masala",
+          "summary": "Ceci cotti in un sugo acidulo di pomodoro, cipolla e zenzero con cumino, coriandolo, garam masala e polvere di mango essiccato.",
+          "portion_note": "una scodella, con riso o due bhature",
+          "steps": [
+            "Mettete i ceci in ammollo per una notte, poi lessateli in acqua fresca salata finché sono molto morbidi.",
+            "Friggete i semi di cumino nell'olio finché scoppiettano, poi aggiungete la cipolla e cuocetela finché è dorata.",
+            "Aggiungete lo zenzero, l'aglio e il peperoncino, poi i pomodori e le spezie macinate tranne il garam masala e l'amchur; cuocete finché l'olio si separa.",
+            "Aggiungete i ceci con un po' della loro acqua di cottura, schiacciatene alcuni e cuocete a fuoco lento finché il sugo si addensa.",
+            "Incorporate il garam masala e l'amchur e cospargete di coriandolo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "secchi, ammollati per una notte"
+            },
+            {
+              "position": 3,
+              "preparation": "semi"
+            },
+            {
+              "position": 4,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, grattugiato"
+            },
+            {
+              "position": 6,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 7,
+              "preparation": "incisi per il lungo"
+            },
+            {
+              "position": 8,
+              "preparation": "tritati"
+            },
+            {
+              "position": 9,
+              "preparation": "macinato"
+            },
+            {
+              "position": 15,
+              "preparation": "tritato",
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1308,6 +1552,72 @@
       ],
       "sources": [
         "wikipedia-butter-chicken"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Pollo al burro (murgh makhani)",
+          "summary": "Pollo in stile tandoori in una salsa delicata e cremosa di pomodoro e burro con foglie di fieno greco essiccate.",
+          "portion_note": "una scodella con la salsa, servita con naan o riso",
+          "steps": [
+            "Marinate il pollo nello yogurt con il succo di limone, lo zenzero, l'aglio, il peperoncino, il garam masala e il sale per almeno 4 ore.",
+            "Grigliate o arrostite il pollo a fuoco molto vivo finché è abbrustolito ai bordi.",
+            "Sciogliete il burro, aggiungete la passata di pomodoro e cuocete a fuoco lento finché si addensa; incorporate la crema di anacardi.",
+            "Aggiungete il pollo, la panna, il kasuri methi e lo zucchero e cuocete a fuoco dolce per qualche minuto."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "disossate, tagliate a pezzi grandi"
+            },
+            {
+              "position": 2,
+              "preparation": "denso"
+            },
+            {
+              "position": 3,
+              "preparation": "il succo"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco, grattugiato"
+            },
+            {
+              "position": 5,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 9,
+              "group": "salsa"
+            },
+            {
+              "position": 10,
+              "preparation": "passati",
+              "group": "salsa"
+            },
+            {
+              "position": 11,
+              "preparation": "ammollati e ridotti in pasta",
+              "group": "salsa"
+            },
+            {
+              "position": 12,
+              "group": "salsa",
+              "preparation": ""
+            },
+            {
+              "position": 13,
+              "preparation": "sbriciolato",
+              "group": "salsa"
+            },
+            {
+              "position": 14,
+              "group": "salsa"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1528,6 +1838,50 @@
       "sources": [
         "wikipedia-hummus",
         "kitab-al-wuslah"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Hummus",
+          "summary": "Crema liscia di ceci con tahina, limone e aglio, condita con olio d'oliva.",
+          "portion_note": "un piattino, come parte di un meze",
+          "steps": [
+            "Mettete i ceci in ammollo per una notte, poi cuoceteli a fuoco lento con il bicarbonato finché si sfaldano.",
+            "Frullate l'aglio, il succo di limone e il sale, poi la tahina, aggiungendo acqua ghiacciata finché la crema è chiara e soffice.",
+            "Aggiungete i ceci caldi e scolati e frullate per diversi minuti finché è molto liscia.",
+            "Stendete su un piatto e completate con olio d'oliva, qualche cece intero, paprika e prezzemolo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "secchi, ammollati per una notte"
+            },
+            {
+              "position": 4,
+              "preparation": "il succo"
+            },
+            {
+              "position": 7,
+              "preparation": "ghiacciata"
+            },
+            {
+              "position": 8,
+              "preparation": "extravergine",
+              "group": "da guarnire"
+            },
+            {
+              "position": 9,
+              "group": "da guarnire"
+            },
+            {
+              "position": 10,
+              "preparation": "tritato",
+              "group": "da guarnire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1787,6 +2141,41 @@
       ],
       "sources": [
         "wikipedia-jollof-rice"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Riso jollof",
+          "summary": "Riso cotto in una ricca salsa affumicata di pomodoro e peperoni con timo e alloro, il piatto centrale delle feste dell'Africa occidentale.",
+          "portion_note": "un piatto di riso, servito con platano fritto e pollo",
+          "steps": [
+            "Frullate i pomodori, i peperoni, lo scotch bonnet, una cipolla, l'aglio e lo zenzero fino a ottenere una salsa liscia.",
+            "Soffriggete la cipolla affettata nell'olio, aggiungete il concentrato di pomodoro e friggetelo finché si scurisce, poi aggiungete la salsa frullata, il curry, il timo e l'alloro.",
+            "Cuocete a fuoco lento finché la salsa si riduce della metà e l'olio affiora in superficie.",
+            "Incorporate il riso e il brodo, coprite bene (con un foglio di alluminio sotto il coperchio) e cuocete a fuoco basso finché il riso è cotto; lasciate che il fondo attacchi un poco per il sapore affumicato «da festa».",
+            "Incorporate il burro, se lo usate, e servite."
+          ],
+          "lines": [
+            {
+              "position": 4,
+              "preparation": "1 frullata, 1 affettata"
+            },
+            {
+              "position": 6,
+              "preparation": "fresco"
+            },
+            {
+              "position": 10,
+              "preparation": "secco"
+            },
+            {
+              "position": 13,
+              "preparation": "a chicco lungo, sciacquato"
+            }
+          ]
+        }
       ]
     }
   ]

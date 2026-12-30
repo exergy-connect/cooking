@@ -4,13 +4,25 @@
       "ingredient_id": "aji-limo",
       "name": "Ají limo chili",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino ají limo"
+        }
+      ]
     },
     {
       "ingredient_id": "allspice",
       "name": "Allspice",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pimento (pepe della Giamaica)"
+        }
+      ]
     },
     {
       "ingredient_id": "almond",
@@ -19,31 +31,61 @@
       "allergens": [
         "tree_nuts"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Mandorle"
+        }
+      ]
     },
     {
       "ingredient_id": "amchur",
       "name": "Amchur (dried mango powder)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Amchur (polvere di mango essiccato)"
+        }
+      ]
     },
     {
       "ingredient_id": "ancho-chili",
       "name": "Ancho chili (dried poblano)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino ancho (poblano essiccato)"
+        }
+      ]
     },
     {
       "ingredient_id": "aniseed",
       "name": "Aniseed",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Semi di anice"
+        }
+      ]
     },
     {
       "ingredient_id": "applesauce",
       "name": "Applesauce",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Purea di mele"
+        }
+      ]
     },
     {
       "ingredient_id": "arugula",
@@ -57,6 +99,12 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Rucola"
+        }
       ]
     },
     {
@@ -68,31 +116,61 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Melanzane"
+        }
       ]
     },
     {
       "ingredient_id": "avocado",
       "name": "Avocado",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Avocado"
+        }
+      ]
     },
     {
       "ingredient_id": "bacon-lardons",
       "name": "Bacon lardons",
       "category": "meat",
-      "animal_product": "pork"
+      "animal_product": "pork",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pancetta a cubetti"
+        }
+      ]
     },
     {
       "ingredient_id": "baking-powder",
       "name": "Baking powder",
       "category": "other",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Lievito in polvere"
+        }
+      ]
     },
     {
       "ingredient_id": "baking-soda",
       "name": "Baking soda",
       "category": "other",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Bicarbonato di sodio"
+        }
+      ]
     },
     {
       "ingredient_id": "basil",
@@ -104,49 +182,97 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Basilico"
+        }
       ]
     },
     {
       "ingredient_id": "bay-leaf",
       "name": "Bay leaf",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Alloro"
+        }
+      ]
     },
     {
       "ingredient_id": "bean-sprout",
       "name": "Mung bean sprouts",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Germogli di soia verde (mung)"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-bone",
       "name": "Beef bones",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ossa di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-brisket",
       "name": "Beef brisket",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Punta di petto di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-chuck",
       "name": "Beef chuck",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spalla di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-mince",
       "name": "Minced beef",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Carne macinata di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-sirloin",
       "name": "Beef sirloin",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Controfiletto di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-stock",
@@ -155,7 +281,13 @@
       "allergens": [
         "celery"
       ],
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Brodo di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beef-suet",
@@ -164,7 +296,13 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Grasso di rognone di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "beer",
@@ -174,7 +312,13 @@
         "gluten"
       ],
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Birra"
+        }
+      ]
     },
     {
       "ingredient_id": "beetroot",
@@ -187,31 +331,61 @@
         9,
         10,
         11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Barbabietola"
+        }
       ]
     },
     {
       "ingredient_id": "berbere",
       "name": "Berbere spice blend",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Berbere (miscela di spezie)"
+        }
+      ]
     },
     {
       "ingredient_id": "black-cardamom",
       "name": "Black cardamom",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cardamomo nero"
+        }
+      ]
     },
     {
       "ingredient_id": "black-pepper",
       "name": "Black pepper",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pepe nero"
+        }
+      ]
     },
     {
       "ingredient_id": "black-treacle",
       "name": "Black treacle",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Melassa nera"
+        }
+      ]
     },
     {
       "ingredient_id": "black-vinegar",
@@ -220,26 +394,50 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Aceto nero di Zhenjiang"
+        }
+      ]
     },
     {
       "ingredient_id": "bomba-rice",
       "name": "Bomba rice",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso bomba"
+        }
+      ]
     },
     {
       "ingredient_id": "bone-marrow",
       "name": "Beef bone marrow",
       "category": "meat",
-      "animal_product": "beef"
+      "animal_product": "beef",
+      "names": [
+        {
+          "language": "it",
+          "name": "Midollo di manzo"
+        }
+      ]
     },
     {
       "ingredient_id": "brandy",
       "name": "Brandy",
       "category": "liquid",
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Brandy"
+        }
+      ]
     },
     {
       "ingredient_id": "bread",
@@ -248,7 +446,13 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pane bianco"
+        }
+      ]
     },
     {
       "ingredient_id": "breadcrumb",
@@ -257,19 +461,37 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pangrattato fresco"
+        }
+      ]
     },
     {
       "ingredient_id": "brown-lentil",
       "name": "Brown lentils",
       "category": "legume",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Lenticchie marroni"
+        }
+      ]
     },
     {
       "ingredient_id": "brown-sugar",
       "name": "Light brown sugar",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero di canna chiaro"
+        }
+      ]
     },
     {
       "ingredient_id": "butter",
@@ -278,7 +500,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Burro"
+        }
+      ]
     },
     {
       "ingredient_id": "butter-bean",
@@ -289,19 +517,37 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Fagioli di Lima (garrofó)"
+        }
       ]
     },
     {
       "ingredient_id": "carnaroli-rice",
       "name": "Carnaroli rice",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso Carnaroli"
+        }
+      ]
     },
     {
       "ingredient_id": "carrot",
       "name": "Carrot",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Carota"
+        }
+      ]
     },
     {
       "ingredient_id": "cashew",
@@ -310,7 +556,13 @@
       "allergens": [
         "tree_nuts"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Anacardi"
+        }
+      ]
     },
     {
       "ingredient_id": "celery",
@@ -325,19 +577,37 @@
         9,
         10,
         11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Sedano"
+        }
       ]
     },
     {
       "ingredient_id": "chicken",
       "name": "Chicken (whole, jointed)",
       "category": "poultry",
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pollo (intero, a pezzi)"
+        }
+      ]
     },
     {
       "ingredient_id": "chicken-breast",
       "name": "Chicken breast",
       "category": "poultry",
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Petto di pollo"
+        }
+      ]
     },
     {
       "ingredient_id": "chicken-stock",
@@ -346,67 +616,133 @@
       "allergens": [
         "celery"
       ],
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Brodo di pollo"
+        }
+      ]
     },
     {
       "ingredient_id": "chicken-thigh",
       "name": "Chicken thighs",
       "category": "poultry",
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Sovracosce di pollo"
+        }
+      ]
     },
     {
       "ingredient_id": "chickpea",
       "name": "Chickpeas",
       "category": "legume",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ceci"
+        }
+      ]
     },
     {
       "ingredient_id": "chili-flake",
       "name": "Dried chili flakes",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino secco in fiocchi"
+        }
+      ]
     },
     {
       "ingredient_id": "chili-oil",
       "name": "Chili oil",
       "category": "condiment",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Olio al peperoncino"
+        }
+      ]
     },
     {
       "ingredient_id": "chipotle-chili",
       "name": "Chipotle chili (dried smoked jalapeño)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino chipotle (jalapeño affumicato)"
+        }
+      ]
     },
     {
       "ingredient_id": "chopped-tomato",
       "name": "Chopped tomatoes (tinned)",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pomodori a pezzi (in scatola)"
+        }
+      ]
     },
     {
       "ingredient_id": "cinnamon",
       "name": "Cinnamon",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cannella"
+        }
+      ]
     },
     {
       "ingredient_id": "clove",
       "name": "Cloves",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Chiodi di garofano"
+        }
+      ]
     },
     {
       "ingredient_id": "coriander-leaf",
       "name": "Coriander leaves (cilantro)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Coriandolo fresco"
+        }
+      ]
     },
     {
       "ingredient_id": "coriander-seed",
       "name": "Coriander seed",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Semi di coriandolo"
+        }
+      ]
     },
     {
       "ingredient_id": "corn-cob",
@@ -417,25 +753,49 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Pannocchia di mais"
+        }
       ]
     },
     {
       "ingredient_id": "corn-husk",
       "name": "Dried corn husks",
       "category": "other",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Foglie di mais essiccate"
+        }
+      ]
     },
     {
       "ingredient_id": "corn-tortilla",
       "name": "Corn tortilla",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Tortilla di mais"
+        }
+      ]
     },
     {
       "ingredient_id": "cornflour",
       "name": "Cornflour (cornstarch)",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Amido di mais"
+        }
+      ]
     },
     {
       "ingredient_id": "courgette",
@@ -447,6 +807,12 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchine"
+        }
       ]
     },
     {
@@ -456,7 +822,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Panna da montare"
+        }
+      ]
     },
     {
       "ingredient_id": "cucumber",
@@ -468,37 +840,73 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Cetriolo"
+        }
       ]
     },
     {
       "ingredient_id": "cumin",
       "name": "Cumin",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cumino"
+        }
+      ]
     },
     {
       "ingredient_id": "currant",
       "name": "Currants (dried)",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Uvetta di Corinto"
+        }
+      ]
     },
     {
       "ingredient_id": "curry-powder",
       "name": "Curry powder",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Curry in polvere"
+        }
+      ]
     },
     {
       "ingredient_id": "dark-brown-sugar",
       "name": "Dark muscovado sugar",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero muscovado scuro"
+        }
+      ]
     },
     {
       "ingredient_id": "date",
       "name": "Dates",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Datteri"
+        }
+      ]
     },
     {
       "ingredient_id": "doubanjiang",
@@ -508,7 +916,13 @@
         "soy",
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Doubanjiang (pasta di fave e peperoncino di Pixian)"
+        }
+      ]
     },
     {
       "ingredient_id": "douchi",
@@ -517,7 +931,13 @@
       "allergens": [
         "soy"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Douchi (fagioli neri fermentati)"
+        }
+      ]
     },
     {
       "ingredient_id": "dried-shrimp",
@@ -526,7 +946,13 @@
       "allergens": [
         "crustaceans"
       ],
-      "animal_product": "shellfish"
+      "animal_product": "shellfish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Gamberetti essiccati"
+        }
+      ]
     },
     {
       "ingredient_id": "egg",
@@ -535,7 +961,13 @@
       "allergens": [
         "eggs"
       ],
-      "animal_product": "egg"
+      "animal_product": "egg",
+      "names": [
+        {
+          "language": "it",
+          "name": "Uova"
+        }
+      ]
     },
     {
       "ingredient_id": "egg-yolk",
@@ -544,7 +976,13 @@
       "allergens": [
         "eggs"
       ],
-      "animal_product": "egg"
+      "animal_product": "egg",
+      "names": [
+        {
+          "language": "it",
+          "name": "Tuorli d'uovo"
+        }
+      ]
     },
     {
       "ingredient_id": "evaporated-milk",
@@ -553,7 +991,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Latte evaporato"
+        }
+      ]
     },
     {
       "ingredient_id": "fish-sauce",
@@ -562,7 +1006,13 @@
       "allergens": [
         "fish"
       ],
-      "animal_product": "fish"
+      "animal_product": "fish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Salsa di pesce"
+        }
+      ]
     },
     {
       "ingredient_id": "flat-green-bean",
@@ -574,6 +1024,12 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Fagiolini piatti (ferraura)"
+        }
       ]
     },
     {
@@ -583,25 +1039,49 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Farina di frumento"
+        }
+      ]
     },
     {
       "ingredient_id": "garaetteok",
       "name": "Garaetteok (cylinder rice cakes)",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Garaetteok (cilindri di riso)"
+        }
+      ]
     },
     {
       "ingredient_id": "garam-masala",
       "name": "Garam masala",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Garam masala"
+        }
+      ]
     },
     {
       "ingredient_id": "garlic",
       "name": "Garlic",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Aglio"
+        }
+      ]
     },
     {
       "ingredient_id": "garlic-chive",
@@ -614,19 +1094,37 @@
         6,
         7,
         8
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Erba cipollina cinese"
+        }
       ]
     },
     {
       "ingredient_id": "gim",
       "name": "Gim (laver seaweed)",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Gim (alga nori coreana)"
+        }
+      ]
     },
     {
       "ingredient_id": "ginger",
       "name": "Ginger",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zenzero"
+        }
+      ]
     },
     {
       "ingredient_id": "gochujang",
@@ -636,7 +1134,13 @@
         "soy",
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Gochujang (pasta di peperoncino)"
+        }
+      ]
     },
     {
       "ingredient_id": "green-bell-pepper",
@@ -647,37 +1151,73 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperone verde"
+        }
       ]
     },
     {
       "ingredient_id": "green-chili",
       "name": "Green chili",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino verde"
+        }
+      ]
     },
     {
       "ingredient_id": "green-olive",
       "name": "Green olives",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Olive verdi"
+        }
+      ]
     },
     {
       "ingredient_id": "guajillo-chili",
       "name": "Guajillo chili (dried)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino guajillo (secco)"
+        }
+      ]
     },
     {
       "ingredient_id": "guanciale",
       "name": "Guanciale (cured pork cheek)",
       "category": "meat",
-      "animal_product": "pork"
+      "animal_product": "pork",
+      "names": [
+        {
+          "language": "it",
+          "name": "Guanciale"
+        }
+      ]
     },
     {
       "ingredient_id": "honey",
       "name": "Honey",
       "category": "sweetener",
-      "animal_product": "honey"
+      "animal_product": "honey",
+      "names": [
+        {
+          "language": "it",
+          "name": "Miele"
+        }
+      ]
     },
     {
       "ingredient_id": "injera",
@@ -686,7 +1226,13 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Injera (pane di teff)"
+        }
+      ]
     },
     {
       "ingredient_id": "kamaboko",
@@ -696,19 +1242,37 @@
         "fish",
         "eggs"
       ],
-      "animal_product": "fish"
+      "animal_product": "fish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Kamaboko (pasta di pesce)"
+        }
+      ]
     },
     {
       "ingredient_id": "kashmiri-chili",
       "name": "Kashmiri chili powder",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino del Kashmir in polvere"
+        }
+      ]
     },
     {
       "ingredient_id": "kasuri-methi",
       "name": "Kasuri methi (dried fenugreek leaves)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Kasuri methi (foglie di fieno greco essiccate)"
+        }
+      ]
     },
     {
       "ingredient_id": "katsuobushi",
@@ -717,7 +1281,13 @@
       "allergens": [
         "fish"
       ],
-      "animal_product": "fish"
+      "animal_product": "fish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Katsuobushi (scaglie di tonnetto essiccato)"
+        }
+      ]
     },
     {
       "ingredient_id": "kefalotyri",
@@ -726,7 +1296,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Formaggio kefalotyri"
+        }
+      ]
     },
     {
       "ingredient_id": "komatsuna",
@@ -738,43 +1314,85 @@
         2,
         11,
         12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Komatsuna (spinacio senape giapponese)"
+        }
       ]
     },
     {
       "ingredient_id": "kombu",
       "name": "Kombu (kelp)",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Kombu (alga)"
+        }
+      ]
     },
     {
       "ingredient_id": "lamb-fat",
       "name": "Lamb fat",
       "category": "fat_oil",
-      "animal_product": "lamb"
+      "animal_product": "lamb",
+      "names": [
+        {
+          "language": "it",
+          "name": "Grasso d'agnello"
+        }
+      ]
     },
     {
       "ingredient_id": "lamb-leg",
       "name": "Leg of lamb",
       "category": "meat",
-      "animal_product": "lamb"
+      "animal_product": "lamb",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cosciotto d'agnello"
+        }
+      ]
     },
     {
       "ingredient_id": "lamb-mince",
       "name": "Minced lamb",
       "category": "meat",
-      "animal_product": "lamb"
+      "animal_product": "lamb",
+      "names": [
+        {
+          "language": "it",
+          "name": "Carne macinata d'agnello"
+        }
+      ]
     },
     {
       "ingredient_id": "lamb-shoulder",
       "name": "Lamb shoulder",
       "category": "meat",
-      "animal_product": "lamb"
+      "animal_product": "lamb",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spalla d'agnello"
+        }
+      ]
     },
     {
       "ingredient_id": "lard",
       "name": "Lard",
       "category": "fat_oil",
-      "animal_product": "pork"
+      "animal_product": "pork",
+      "names": [
+        {
+          "language": "it",
+          "name": "Strutto"
+        }
+      ]
     },
     {
       "ingredient_id": "leek",
@@ -788,25 +1406,49 @@
         10,
         11,
         12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Porro"
+        }
       ]
     },
     {
       "ingredient_id": "lemon",
       "name": "Lemon",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Limone"
+        }
+      ]
     },
     {
       "ingredient_id": "lime",
       "name": "Lime",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Lime"
+        }
+      ]
     },
     {
       "ingredient_id": "masa-harina",
       "name": "Masa harina (nixtamalized corn flour)",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Masa harina (farina di mais nixtamalizzato)"
+        }
+      ]
     },
     {
       "ingredient_id": "matzo-meal",
@@ -815,19 +1457,37 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Farina di matzah"
+        }
+      ]
     },
     {
       "ingredient_id": "mexican-chocolate",
       "name": "Mexican table chocolate",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cioccolato messicano da tavola"
+        }
+      ]
     },
     {
       "ingredient_id": "mexican-oregano",
       "name": "Mexican oregano",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Origano messicano"
+        }
+      ]
     },
     {
       "ingredient_id": "milk",
@@ -836,7 +1496,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Latte intero"
+        }
+      ]
     },
     {
       "ingredient_id": "miso",
@@ -845,31 +1511,61 @@
       "allergens": [
         "soy"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Miso (di riso)"
+        }
+      ]
     },
     {
       "ingredient_id": "mixed-peel",
       "name": "Candied mixed peel",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Scorze d'agrumi candite"
+        }
+      ]
     },
     {
       "ingredient_id": "mixed-spice",
       "name": "Mixed spice",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spezie miste"
+        }
+      ]
     },
     {
       "ingredient_id": "mochi",
       "name": "Mochi (kirimochi)",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Mochi (kirimochi)"
+        }
+      ]
     },
     {
       "ingredient_id": "mulato-chili",
       "name": "Mulato chili (dried)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino mulato (secco)"
+        }
+      ]
     },
     {
       "ingredient_id": "mushroom",
@@ -880,6 +1576,12 @@
         9,
         10,
         11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Funghi champignon"
+        }
       ]
     },
     {
@@ -893,6 +1595,12 @@
         10,
         11,
         12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Cavolo cinese"
+        }
       ]
     },
     {
@@ -902,25 +1610,49 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Niter kibbeh (burro chiarificato speziato)"
+        }
+      ]
     },
     {
       "ingredient_id": "nutmeg",
       "name": "Nutmeg",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Noce moscata"
+        }
+      ]
     },
     {
       "ingredient_id": "olive-oil",
       "name": "Olive oil",
       "category": "fat_oil",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Olio d'oliva"
+        }
+      ]
     },
     {
       "ingredient_id": "onion",
       "name": "Onion",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cipolla"
+        }
+      ]
     },
     {
       "ingredient_id": "orange",
@@ -932,19 +1664,37 @@
         2,
         3,
         12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Arancia"
+        }
       ]
     },
     {
       "ingredient_id": "palm-sugar",
       "name": "Palm sugar",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero di palma"
+        }
+      ]
     },
     {
       "ingredient_id": "parboiled-rice",
       "name": "Parboiled long-grain rice",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso parboiled a chicco lungo"
+        }
+      ]
     },
     {
       "ingredient_id": "parmigiano-reggiano",
@@ -953,19 +1703,37 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Parmigiano Reggiano"
+        }
+      ]
     },
     {
       "ingredient_id": "parsley",
       "name": "Flat-leaf parsley",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Prezzemolo a foglia piatta"
+        }
+      ]
     },
     {
       "ingredient_id": "pasilla-chili",
       "name": "Pasilla chili (dried)",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino pasilla (secco)"
+        }
+      ]
     },
     {
       "ingredient_id": "peanut",
@@ -974,13 +1742,25 @@
       "allergens": [
         "peanuts"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Arachidi"
+        }
+      ]
     },
     {
       "ingredient_id": "pearl-onion",
       "name": "Pearl onions",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cipolline"
+        }
+      ]
     },
     {
       "ingredient_id": "pecorino-romano",
@@ -989,19 +1769,37 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pecorino romano"
+        }
+      ]
     },
     {
       "ingredient_id": "pork-mince",
       "name": "Minced pork",
       "category": "meat",
-      "animal_product": "pork"
+      "animal_product": "pork",
+      "names": [
+        {
+          "language": "it",
+          "name": "Carne macinata di maiale"
+        }
+      ]
     },
     {
       "ingredient_id": "pork-shoulder",
       "name": "Pork shoulder",
       "category": "meat",
-      "animal_product": "pork"
+      "animal_product": "pork",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spalla di maiale"
+        }
+      ]
     },
     {
       "ingredient_id": "potato",
@@ -1012,6 +1810,12 @@
         8,
         9,
         10
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Patate farinose"
+        }
       ]
     },
     {
@@ -1021,13 +1825,25 @@
       "allergens": [
         "crustaceans"
       ],
-      "animal_product": "shellfish"
+      "animal_product": "shellfish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Gamberi"
+        }
+      ]
     },
     {
       "ingredient_id": "preserved-lemon",
       "name": "Preserved lemon",
       "category": "condiment",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Limone conservato sotto sale"
+        }
+      ]
     },
     {
       "ingredient_id": "pumpkin-puree",
@@ -1038,19 +1854,37 @@
         9,
         10,
         11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Purea di zucca"
+        }
       ]
     },
     {
       "ingredient_id": "rabbit",
       "name": "Rabbit",
       "category": "meat",
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Coniglio"
+        }
+      ]
     },
     {
       "ingredient_id": "raisin",
       "name": "Raisins",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Uvetta"
+        }
+      ]
     },
     {
       "ingredient_id": "red-bell-pepper",
@@ -1061,19 +1895,37 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperone rosso"
+        }
       ]
     },
     {
       "ingredient_id": "red-chili",
       "name": "Fresh red chili",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino rosso fresco"
+        }
+      ]
     },
     {
       "ingredient_id": "red-onion",
       "name": "Red onion",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cipolla rossa"
+        }
+      ]
     },
     {
       "ingredient_id": "red-wine",
@@ -1083,19 +1935,37 @@
         "sulphites"
       ],
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Vino rosso"
+        }
+      ]
     },
     {
       "ingredient_id": "rice",
       "name": "Short-grain white rice",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso bianco a chicco corto"
+        }
+      ]
     },
     {
       "ingredient_id": "rice-noodle",
       "name": "Flat rice noodles",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spaghetti di riso piatti"
+        }
+      ]
     },
     {
       "ingredient_id": "ricotta",
@@ -1104,43 +1974,85 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ricotta"
+        }
+      ]
     },
     {
       "ingredient_id": "rock-sugar",
       "name": "Rock sugar",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero cristallizzato"
+        }
+      ]
     },
     {
       "ingredient_id": "rosemary",
       "name": "Rosemary",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Rosmarino"
+        }
+      ]
     },
     {
       "ingredient_id": "saffron",
       "name": "Saffron",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zafferano"
+        }
+      ]
     },
     {
       "ingredient_id": "salt",
       "name": "Salt",
       "category": "condiment",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Sale"
+        }
+      ]
     },
     {
       "ingredient_id": "scotch-bonnet",
       "name": "Scotch bonnet chili",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino scotch bonnet"
+        }
+      ]
     },
     {
       "ingredient_id": "serrano-chili",
       "name": "Serrano chili",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino serrano"
+        }
+      ]
     },
     {
       "ingredient_id": "sesame-oil",
@@ -1149,7 +2061,13 @@
       "allergens": [
         "sesame"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Olio di sesamo tostato"
+        }
+      ]
     },
     {
       "ingredient_id": "sesame-seed",
@@ -1158,13 +2076,25 @@
       "allergens": [
         "sesame"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Semi di sesamo"
+        }
+      ]
     },
     {
       "ingredient_id": "shallot",
       "name": "Shallot",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Scalogno"
+        }
+      ]
     },
     {
       "ingredient_id": "shaoxing-wine",
@@ -1175,7 +2105,13 @@
         "sulphites"
       ],
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Vino di riso Shaoxing"
+        }
+      ]
     },
     {
       "ingredient_id": "sherry-vinegar",
@@ -1184,25 +2120,49 @@
       "allergens": [
         "sulphites"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Aceto di Jerez"
+        }
+      ]
     },
     {
       "ingredient_id": "shiitake",
       "name": "Shiitake mushrooms",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Funghi shiitake"
+        }
+      ]
     },
     {
       "ingredient_id": "short-grain-rice",
       "name": "Short-grain rice",
       "category": "grain",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso a chicco corto"
+        }
+      ]
     },
     {
       "ingredient_id": "sichuan-pepper",
       "name": "Sichuan pepper",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pepe di Sichuan"
+        }
+      ]
     },
     {
       "ingredient_id": "snail",
@@ -1211,7 +2171,13 @@
       "allergens": [
         "molluscs"
       ],
-      "animal_product": "shellfish"
+      "animal_product": "shellfish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Lumache"
+        }
+      ]
     },
     {
       "ingredient_id": "soup-soy-sauce",
@@ -1220,7 +2186,13 @@
       "allergens": [
         "soy"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Guk-ganjang (salsa di soia coreana per zuppe)"
+        }
+      ]
     },
     {
       "ingredient_id": "sour-cream",
@@ -1229,7 +2201,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Panna acida"
+        }
+      ]
     },
     {
       "ingredient_id": "soy-sauce",
@@ -1239,7 +2217,13 @@
         "soy",
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Salsa di soia"
+        }
+      ]
     },
     {
       "ingredient_id": "soybean-sprout",
@@ -1248,7 +2232,13 @@
       "allergens": [
         "soy"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Germogli di soia gialla"
+        }
+      ]
     },
     {
       "ingredient_id": "spaghetti",
@@ -1257,7 +2247,13 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Spaghetti"
+        }
+      ]
     },
     {
       "ingredient_id": "spinach",
@@ -1270,6 +2266,12 @@
         5,
         9,
         10
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Spinaci"
+        }
       ]
     },
     {
@@ -1284,13 +2286,25 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Cipollotti"
+        }
       ]
     },
     {
       "ingredient_id": "star-anise",
       "name": "Star anise",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Anice stellato"
+        }
+      ]
     },
     {
       "ingredient_id": "stout",
@@ -1300,25 +2314,49 @@
         "gluten"
       ],
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Birra stout"
+        }
+      ]
     },
     {
       "ingredient_id": "sugar",
       "name": "White sugar",
       "category": "sweetener",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero bianco"
+        }
+      ]
     },
     {
       "ingredient_id": "sultana",
       "name": "Sultanas",
       "category": "fruit",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Uva sultanina"
+        }
+      ]
     },
     {
       "ingredient_id": "sweet-paprika",
       "name": "Sweet paprika",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Paprika dolce"
+        }
+      ]
     },
     {
       "ingredient_id": "sweet-potato",
@@ -1329,6 +2367,12 @@
         9,
         10,
         11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Patata dolce"
+        }
       ]
     },
     {
@@ -1338,25 +2382,49 @@
       "allergens": [
         "sesame"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Tahina"
+        }
+      ]
     },
     {
       "ingredient_id": "tamarind-paste",
       "name": "Tamarind paste",
       "category": "condiment",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pasta di tamarindo"
+        }
+      ]
     },
     {
       "ingredient_id": "thai-basil",
       "name": "Thai basil",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Basilico thai"
+        }
+      ]
     },
     {
       "ingredient_id": "thyme",
       "name": "Thyme",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Timo"
+        }
+      ]
     },
     {
       "ingredient_id": "tofu",
@@ -1365,7 +2433,13 @@
       "allergens": [
         "soy"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Tofu"
+        }
+      ]
     },
     {
       "ingredient_id": "tomatillo",
@@ -1376,6 +2450,12 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Tomatillo"
+        }
       ]
     },
     {
@@ -1387,31 +2467,61 @@
         7,
         8,
         9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Pomodori"
+        }
       ]
     },
     {
       "ingredient_id": "tomato-paste",
       "name": "Tomato paste",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Concentrato di pomodoro"
+        }
+      ]
     },
     {
       "ingredient_id": "turkey",
       "name": "Turkey",
       "category": "poultry",
-      "animal_product": "poultry"
+      "animal_product": "poultry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Tacchino"
+        }
+      ]
     },
     {
       "ingredient_id": "turmeric",
       "name": "Turmeric",
       "category": "herb_spice",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Curcuma"
+        }
+      ]
     },
     {
       "ingredient_id": "vegetable-oil",
       "name": "Vegetable oil",
       "category": "fat_oil",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Olio di semi"
+        }
+      ]
     },
     {
       "ingredient_id": "vermicelli",
@@ -1420,19 +2530,37 @@
       "allergens": [
         "gluten"
       ],
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Vermicelli di grano"
+        }
+      ]
     },
     {
       "ingredient_id": "wakame",
       "name": "Wakame (seaweed)",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Wakame (alga)"
+        }
+      ]
     },
     {
       "ingredient_id": "water",
       "name": "Water",
       "category": "liquid",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Acqua"
+        }
+      ]
     },
     {
       "ingredient_id": "white-fish",
@@ -1441,13 +2569,25 @@
       "allergens": [
         "fish"
       ],
-      "animal_product": "fish"
+      "animal_product": "fish",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pesce bianco sodo (corvina o branzino)"
+        }
+      ]
     },
     {
       "ingredient_id": "white-onion",
       "name": "White onion",
       "category": "vegetable",
-      "animal_product": "none"
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cipolla bianca"
+        }
+      ]
     },
     {
       "ingredient_id": "white-wine",
@@ -1457,7 +2597,13 @@
         "sulphites"
       ],
       "animal_product": "none",
-      "contains_alcohol": true
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Vino bianco secco"
+        }
+      ]
     },
     {
       "ingredient_id": "yogurt",
@@ -1466,7 +2612,13 @@
       "allergens": [
         "milk"
       ],
-      "animal_product": "dairy"
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Yogurt bianco"
+        }
+      ]
     },
     {
       "ingredient_id": "yuzu",
@@ -1476,6 +2628,12 @@
       "peak_months": [
         11,
         12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Yuzu"
+        }
       ]
     }
   ]

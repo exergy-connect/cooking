@@ -240,6 +240,58 @@
       ],
       "sources": [
         "wikipedia-mapo-tofu"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Mapo tofu",
+          "summary": "Tofu morbido e carne macinata di manzo in una salsa piccante e pungente di pasta di fave e peperoncino, fagioli neri fermentati e pepe di Sichuan.",
+          "portion_note": "una porzione con riso, come uno di più piatti da condividere",
+          "steps": [
+            "Sbollentate i cubetti di tofu per due minuti in acqua salata che sobbolle e scolateli.",
+            "Friggete il manzo nell'olio finché è croccante e bruno.",
+            "Aggiungete il doubanjiang e friggetelo finché l'olio diventa rosso, poi i fagioli neri, l'olio al peperoncino, l'aglio e lo zenzero.",
+            "Aggiungete il brodo, la salsa di soia e il tofu e cuocete a fuoco dolce, spingendo invece di mescolare perché il tofu resti intero.",
+            "Addensate con l'amido sciolto nell'acqua in due o tre volte; servite cosparso di pepe di Sichuan e cipollotto."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "morbido, a cubetti di 2 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "di Pixian"
+            },
+            {
+              "position": 5,
+              "preparation": "tritati"
+            },
+            {
+              "position": 7,
+              "preparation": "tritato"
+            },
+            {
+              "position": 8,
+              "preparation": "fresco, tritato"
+            },
+            {
+              "position": 11,
+              "preparation": "stemperato in 3 cucchiai d'acqua"
+            },
+            {
+              "position": 12,
+              "preparation": "tostato e macinato"
+            },
+            {
+              "position": 13,
+              "preparation": "affettati",
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -495,6 +547,77 @@
       "sources": [
         "wikipedia-jiaozi",
         "guangya"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Jiaozi (ravioli di maiale e cavolo)",
+          "summary": "Ravioli lessi a mezzaluna di sottile pasta di grano, ripieni di maiale, cavolo cinese, zenzero e cipollotto, che si mangiano al Capodanno cinese.",
+          "portion_note": "dieci ravioli",
+          "steps": [
+            "Impastate la farina con l'acqua fino a un impasto sodo, lavoratelo finché è liscio e lasciatelo riposare coperto per 30 minuti.",
+            "Mescolate gli ingredienti del ripieno, girando sempre nello stesso senso finché diventa appiccicoso.",
+            "Formate un cordone con l'impasto, tagliatelo in 40 pezzi e stendete ciascuno in un disco sottile di circa 8 cm.",
+            "Mettete un cucchiaino di ripieno su ogni disco, chiudetelo a mezzaluna e pieghettate il bordo per sigillarlo.",
+            "Lessateli a gruppi; ogni volta che l'acqua riprende il bollore aggiungete una tazza d'acqua fredda, e dopo la terza volta i ravioli sono pronti.",
+            "Servite con la salsa di aceto e soia. Nascondere una moneta in un raviolo è un'usanza del Capodanno."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "00"
+            },
+            {
+              "position": 2,
+              "preparation": "fredda"
+            },
+            {
+              "position": 3,
+              "group": "ripieno"
+            },
+            {
+              "position": 4,
+              "preparation": "tritato finemente, salato e strizzato",
+              "group": "ripieno"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, grattugiato",
+              "group": "ripieno"
+            },
+            {
+              "position": 6,
+              "preparation": "tritati finemente",
+              "group": "ripieno"
+            },
+            {
+              "position": 7,
+              "group": "ripieno"
+            },
+            {
+              "position": 8,
+              "group": "ripieno"
+            },
+            {
+              "position": 9,
+              "group": "ripieno"
+            },
+            {
+              "position": 10,
+              "group": "ripieno"
+            },
+            {
+              "position": 11,
+              "group": "salsa"
+            },
+            {
+              "position": 12,
+              "group": "salsa"
+            }
+          ]
+        }
       ]
     },
     {
@@ -683,6 +806,54 @@
       "sources": [
         "wikipedia-miso-soup",
         "jetro-miso"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Zuppa di miso",
+          "summary": "Brodo dashi con miso, tofu morbido, wakame e cipollotto, parte del pasto quotidiano giapponese di una zuppa e tre piatti.",
+          "portion_note": "una piccola ciotola laccata",
+          "steps": [
+            "Preparate il dashi: mettete il kombu in ammollo nell'acqua per 30 minuti, scaldate appena sotto il bollore e toglietelo, aggiungete il katsuobushi, fate sobbollire un minuto, lasciate riposare e filtrate.",
+            "Portate 800 ml di dashi a un leggero sobbollire e aggiungete il tofu e il wakame.",
+            "Sciogliete il miso in un mestolo di dashi caldo e rimettetelo nella pentola mescolando; non fatelo più bollire.",
+            "Servite subito con il cipollotto."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "dashi"
+            },
+            {
+              "position": 2,
+              "preparation": "un pezzo di 10 cm",
+              "group": "dashi"
+            },
+            {
+              "position": 3,
+              "group": "dashi"
+            },
+            {
+              "position": 4,
+              "preparation": "secco, ammollato"
+            },
+            {
+              "position": 5,
+              "preparation": "morbido (silken), a cubetti"
+            },
+            {
+              "position": 6,
+              "preparation": "bianco o misto"
+            },
+            {
+              "position": 7,
+              "preparation": "affettati sottili",
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -897,6 +1068,62 @@
       ],
       "sources": [
         "wikipedia-zoni"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Ozōni (zuppa di Capodanno, stile Kantō)",
+          "summary": "Brodo dashi limpido con mochi grigliati, pollo, kamaboko e verdure, che si mangia la mattina di Capodanno.",
+          "portion_note": "una ciotola con uno o due mochi",
+          "steps": [
+            "Preparate il dashi: mettete il kombu in ammollo nell'acqua per 30 minuti, scaldate appena sotto il bollore e toglietelo, aggiungete il katsuobushi, fate sobbollire un minuto, lasciate riposare e filtrate.",
+            "Cuocete il pollo nel dashi a fuoco lento; insaporite con la salsa di soia e il sale.",
+            "Grigliate o tostate i mochi finché si gonfiano e sono appena dorati.",
+            "Mettete i mochi, il kamaboko e il komatsuna in ogni ciotola, versate sopra il brodo caldo con il pollo e completate con la scorza di yuzu."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "dashi"
+            },
+            {
+              "position": 2,
+              "preparation": "un pezzo di 10 cm",
+              "group": "dashi"
+            },
+            {
+              "position": 3,
+              "group": "dashi"
+            },
+            {
+              "position": 4,
+              "preparation": "disossate, a bocconcini"
+            },
+            {
+              "position": 5,
+              "preparation": "chiara (usukuchi)"
+            },
+            {
+              "position": 7,
+              "preparation": "kirimochi quadrati"
+            },
+            {
+              "position": 8,
+              "preparation": "fette"
+            },
+            {
+              "position": 9,
+              "preparation": "sbollentato, tagliato a pezzi di 4 cm"
+            },
+            {
+              "position": 10,
+              "preparation": "la scorza, a striscioline sottili",
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1166,6 +1393,69 @@
         "wikipedia-bibimbap",
         "gijae-historical-notes",
         "siuijeonseo"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Bibimbap",
+          "summary": "Riso coperto di verdure condite, manzo, un uovo fritto e gochujang, da mescolare a tavola.",
+          "portion_note": "una ciotola grande",
+          "steps": [
+            "Marinate il manzo con metà della salsa di soia, lo zucchero, uno spicchio d'aglio e un po' d'olio di sesamo.",
+            "Condite separatamente gli spinaci e i germogli sbollentati con olio di sesamo, aglio e sale.",
+            "Saltate la carota, la zucchina e i funghi uno alla volta in poco olio, poi saltate il manzo.",
+            "Friggete le uova all'occhio di bue.",
+            "Mettete il riso in ogni ciotola, disponete sopra le verdure e il manzo, aggiungete un uovo, il gochujang e i semi di sesamo; mescolate bene prima di mangiare."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cotto"
+            },
+            {
+              "position": 2,
+              "preparation": "a striscioline sottili"
+            },
+            {
+              "position": 3,
+              "preparation": "per il manzo e le verdure"
+            },
+            {
+              "position": 5,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 7,
+              "preparation": "sbollentati e strizzati"
+            },
+            {
+              "position": 8,
+              "preparation": "sbollentati"
+            },
+            {
+              "position": 9,
+              "preparation": "a julienne"
+            },
+            {
+              "position": 10,
+              "preparation": "a julienne"
+            },
+            {
+              "position": 11,
+              "preparation": "affettati"
+            },
+            {
+              "position": 14,
+              "preparation": "diluita con poco olio di sesamo e acqua"
+            },
+            {
+              "position": 15,
+              "preparation": "tostati"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1384,6 +1674,51 @@
       "sources": [
         "wikipedia-tteokguk",
         "dongguksesigi"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Tteokguk (zuppa di gnocchi di riso)",
+          "summary": "Gnocchi di riso a fette in un brodo di manzo limpido con striscioline d'uovo, alga gim e cipollotto, che si mangia al Capodanno coreano.",
+          "portion_note": "una ciotola grande",
+          "steps": [
+            "Cuocete la punta di petto nell'acqua con l'aglio a fuoco lento finché è tenera; toglietela, sfilacciatela e tenete da parte il brodo.",
+            "Insaporite il brodo con la salsa di soia per zuppe e il sale e portatelo a bollore.",
+            "Aggiungete gli gnocchi di riso e cuoceteli finché sono morbidi e vengono a galla.",
+            "Versate nelle ciotole e completate con il manzo, le striscioline d'uovo, il gim, il cipollotto, l'olio di sesamo e il pepe."
+          ],
+          "lines": [
+            {
+              "position": 3,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 4,
+              "preparation": "affettati in diagonale, ammollati 30 minuti"
+            },
+            {
+              "position": 7,
+              "preparation": "albume e tuorlo separati, cotti in frittatine sottili e tagliati a listarelle",
+              "group": "guarnizione"
+            },
+            {
+              "position": 8,
+              "preparation": "un foglio, tostato e sbriciolato",
+              "group": "guarnizione"
+            },
+            {
+              "position": 9,
+              "preparation": "affettati",
+              "group": "guarnizione"
+            },
+            {
+              "position": 10,
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1660,6 +1995,75 @@
       ],
       "sources": [
         "wikipedia-pad-thai"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Pad thai",
+          "summary": "Spaghetti di riso saltati con tamarindo, salsa di pesce, zucchero di palma, uovo, tofu e gamberetti essiccati, con arachidi e lime.",
+          "portion_note": "un piatto",
+          "steps": [
+            "Cuocete a fuoco lento il tamarindo, la salsa di pesce e lo zucchero di palma finché lo zucchero si scioglie.",
+            "In un wok rovente saltate nell'olio l'aglio, lo scalogno, il tofu, i gamberetti essiccati e i gamberi.",
+            "Aggiungete gli spaghetti scolati e la salsa e saltate finché gli spaghetti sono morbidi.",
+            "Spingete tutto da un lato, strapazzate le uova, poi saltate il tutto con i germogli e l'erba cipollina.",
+            "Servite con arachidi, lime e peperoncino in fiocchi."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "piatti secchi (sen lek), ammollati in acqua tiepida"
+            },
+            {
+              "position": 2,
+              "group": "salsa"
+            },
+            {
+              "position": 3,
+              "group": "salsa"
+            },
+            {
+              "position": 4,
+              "group": "salsa"
+            },
+            {
+              "position": 6,
+              "preparation": "tritato"
+            },
+            {
+              "position": 7,
+              "preparation": "tritato"
+            },
+            {
+              "position": 8,
+              "preparation": "compatto, a dadini piccoli"
+            },
+            {
+              "position": 10,
+              "preparation": "sgusciati"
+            },
+            {
+              "position": 13,
+              "preparation": "a pezzi di 4 cm"
+            },
+            {
+              "position": 14,
+              "preparation": "tostate, tritate",
+              "group": "guarnizione"
+            },
+            {
+              "position": 15,
+              "preparation": "a spicchi",
+              "group": "guarnizione"
+            },
+            {
+              "position": 16,
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1985,6 +2389,78 @@
       "sources": [
         "wikipedia-pho",
         "morphy-recipes-of-all-nations"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Phở bò (zuppa di noodle al manzo)",
+          "summary": "Brodo di manzo limpido speziato con cipolla abbrustolita, zenzero, anice stellato e cannella, su spaghetti di riso piatti con manzo a fette ed erbe fresche.",
+          "portion_note": "una ciotola grande con il brodo",
+          "steps": [
+            "Sbollentate le ossa in acqua bollente per 5 minuti, scolatele e sciacquatele perché il brodo resti limpido.",
+            "Abbrustolite la cipolla e lo zenzero sulla fiamma o sotto il grill; tostate le spezie in una padella asciutta.",
+            "Cuocete a fuoco lento ossa, punta di petto, cipolla, zenzero, spezie e zucchero cristallizzato nell'acqua, schiumando; togliete la punta di petto quando è tenera, dopo circa 2 ore.",
+            "Filtrate il brodo e insaporitelo con la salsa di pesce e il sale.",
+            "Cuocete gli spaghetti, metteteli nelle ciotole con la punta di petto a fette e il controfiletto crudo e versate sopra il brodo bollente per cuocere il manzo.",
+            "Servite con le erbe, i germogli, il lime e il peperoncino a parte."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "ossa da midollo e da ginocchio, sbollentate"
+            },
+            {
+              "position": 4,
+              "preparation": "tagliata a metà, abbrustolita"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, tagliato a metà, abbrustolito"
+            },
+            {
+              "position": 7,
+              "preparation": "in stecca"
+            },
+            {
+              "position": 14,
+              "preparation": "piatti (bánh phở)"
+            },
+            {
+              "position": 15,
+              "preparation": "affettato sottilissimo, crudo",
+              "group": "per servire"
+            },
+            {
+              "position": 16,
+              "group": "per servire"
+            },
+            {
+              "position": 17,
+              "group": "per servire"
+            },
+            {
+              "position": 18,
+              "preparation": "affettati",
+              "group": "per servire"
+            },
+            {
+              "position": 19,
+              "group": "per servire"
+            },
+            {
+              "position": 20,
+              "preparation": "a spicchi",
+              "group": "per servire"
+            },
+            {
+              "position": 21,
+              "preparation": "affettato",
+              "group": "per servire"
+            }
+          ]
+        }
       ]
     }
   ]

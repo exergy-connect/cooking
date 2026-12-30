@@ -1,36 +1,37 @@
-2026-12-30 13:59:49 [INFO] Logging to: /home/claude/cooking/xframe/output/consolidation_log.txt
-2026-12-30 13:59:49 [INFO] Step 1: Consolidating models from: /home/claude/cooking/xframe/model
-2026-12-30 13:59:49 [INFO] ✓ Consolidated model written to: /home/claude/cooking/xframe/output/consolidated.schema.json
-2026-12-30 13:59:49 [INFO] Model consolidation completed successfully (exit code: 0)
-2026-12-30 13:59:49 [INFO] Step 1 completed in 0.01 seconds
-2026-12-30 13:59:49 [INFO] Step 2: Consolidating data from: /home/claude/cooking/xframe/data
-2026-12-30 13:59:49 [INFO] Loading data files from: /home/claude/cooking/xframe/data
-2026-12-30 13:59:49 [INFO] Data loading completed in 0.01 seconds
-2026-12-30 13:59:49 [INFO] ============================================================
-2026-12-30 13:59:49 [INFO] Data load summary
-2026-12-30 13:59:49 [INFO] ============================================================
-2026-12-30 13:59:49 [INFO] Total entity records loaded (by PK): 1100
-2026-12-30 13:59:49 [INFO] Records by entity type:
-2026-12-30 13:59:49 [INFO]   - allergen: 14
-2026-12-30 13:59:49 [INFO]   - cuisine: 24
-2026-12-30 13:59:49 [INFO]   - diet: 12
-2026-12-30 13:59:49 [INFO]   - dietary_note: 57
-2026-12-30 13:59:49 [INFO]   - ingredient: 193
-2026-12-30 13:59:49 [INFO]   - occasion: 25
-2026-12-30 13:59:49 [INFO]   - recipe: 32
-2026-12-30 13:59:49 [INFO]   - recipe_image: 32
-2026-12-30 13:59:49 [INFO]   - recipe_ingredient: 408
-2026-12-30 13:59:49 [INFO]   - recipe_step: 157
-2026-12-30 13:59:49 [INFO]   - season: 5
-2026-12-30 13:59:49 [INFO]   - source: 67
-2026-12-30 13:59:49 [INFO]   - wine_pairing: 52
-2026-12-30 13:59:49 [INFO]   - wine_style: 22
-2026-12-30 13:59:49 [INFO] ✓ No validation errors. Data matches consolidated JSON Schema ($defs); loaded entity types are defined in the merged model.
-2026-12-30 13:59:49 [INFO] ============================================================
-2026-12-30 13:59:49 [INFO] Calculating computed fields
-2026-12-30 13:59:49 [INFO] Wrote consolidated data to /home/claude/cooking/xframe/output/consolidated_data.json (1100 entities across 15 entity types)
-2026-12-30 13:59:49 [INFO] ✓ Successfully consolidated data into /home/claude/cooking/xframe/output/consolidated_data.json
-2026-12-30 13:59:49 [INFO] Data consolidation completed successfully (exit code: 0)
-2026-12-30 13:59:49 [INFO] Step 2 completed in 0.28 seconds
-2026-12-30 13:59:49 [INFO] Wrote JS: /home/claude/cooking/xframe/output/consolidated.schema.js, /home/claude/cooking/xframe/output/consolidated_data.js
-2026-12-30 13:59:49 [INFO] Consolidation completed successfully (exit code: 0)
+2026-12-30 17:21:08 [INFO] Logging to: /home/claude/cooking/xframe/output/consolidation_log.txt
+2026-12-30 17:21:08 [INFO] Step 1: Consolidating models from: /home/claude/cooking/xframe/model
+2026-12-30 17:21:08 [INFO] ✓ Consolidated model written to: /home/claude/cooking/xframe/output/consolidated.schema.json
+2026-12-30 17:21:08 [INFO] Model consolidation completed successfully (exit code: 0)
+2026-12-30 17:21:08 [INFO] Step 1 completed in 0.01 seconds
+2026-12-30 17:21:08 [INFO] Step 2: Consolidating data from: /home/claude/cooking/xframe/data
+2026-12-30 17:21:08 [INFO] Loading data files from: /home/claude/cooking/xframe/data
+2026-12-30 17:21:08 [INFO] Data loading completed in 0.01 seconds
+2026-12-30 17:21:08 [INFO] ============================================================
+2026-12-30 17:21:08 [INFO] Data load summary
+2026-12-30 17:21:08 [INFO] ============================================================
+2026-12-30 17:21:08 [INFO] Total entity records loaded (by PK): 1132
+2026-12-30 17:21:08 [INFO] Records by entity type:
+2026-12-30 17:21:08 [INFO]   - allergen: 14
+2026-12-30 17:21:08 [INFO]   - cuisine: 24
+2026-12-30 17:21:08 [INFO]   - diet: 12
+2026-12-30 17:21:08 [INFO]   - dietary_note: 57
+2026-12-30 17:21:08 [INFO]   - ingredient: 193
+2026-12-30 17:21:08 [INFO]   - occasion: 25
+2026-12-30 17:21:08 [INFO]   - recipe: 32
+2026-12-30 17:21:08 [INFO]   - recipe_image: 32
+2026-12-30 17:21:08 [INFO]   - recipe_ingredient: 408
+2026-12-30 17:21:08 [INFO]   - recipe_step: 157
+2026-12-30 17:21:08 [INFO]   - recipe_translation: 32
+2026-12-30 17:21:08 [INFO]   - season: 5
+2026-12-30 17:21:08 [INFO]   - source: 67
+2026-12-30 17:21:08 [INFO]   - wine_pairing: 52
+2026-12-30 17:21:08 [INFO]   - wine_style: 22
+2026-12-30 17:21:08 [INFO] ✓ No validation errors. Data matches consolidated JSON Schema ($defs); loaded entity types are defined in the merged model.
+2026-12-30 17:21:08 [INFO] ============================================================
+2026-12-30 17:21:08 [INFO] Calculating computed fields
+2026-12-30 17:21:08 [INFO] Wrote consolidated data to /home/claude/cooking/xframe/output/consolidated_data.json (1132 entities across 16 entity types)
+2026-12-30 17:21:08 [INFO] ✓ Successfully consolidated data into /home/claude/cooking/xframe/output/consolidated_data.json
+2026-12-30 17:21:08 [INFO] Data consolidation completed successfully (exit code: 0)
+2026-12-30 17:21:08 [INFO] Step 2 completed in 0.32 seconds
+2026-12-30 17:21:09 [INFO] Wrote JS: /home/claude/cooking/xframe/output/consolidated.schema.js, /home/claude/cooking/xframe/output/consolidated_data.js
+2026-12-30 17:21:09 [INFO] Consolidation completed successfully (exit code: 0)

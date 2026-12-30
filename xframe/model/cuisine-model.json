@@ -1,6 +1,6 @@
 {
   "name": "Cuisine Model",
-  "version": "26.12.30.1",
+  "version": "26.12.30.2",
   "author": "Exergy ∞ LLC",
   "description": "Culinary traditions, living and historical. A cuisine can sit under a broader one (Sichuan under Chinese) through parent_cuisine_id, so a browser can show cuisines as a tree, the way the Physics browser shows theories.",
   "entities": [
@@ -99,6 +99,36 @@
           "description": "English Wikipedia article about the cuisine.",
           "type": {
             "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "names",
+          "description": "The cuisine's name in other languages, one entry per language.",
+          "type": {
+            "array": {
+              "composite": [
+                {
+                  "name": "language",
+                  "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                  "required": true,
+                  "type": {
+                    "primitive": "string",
+                    "enum": [
+                      "it"
+                    ]
+                  }
+                },
+                {
+                  "name": "name",
+                  "description": "The name in that language.",
+                  "required": true,
+                  "type": {
+                    "primitive": "string"
+                  }
+                }
+              ]
+            }
           },
           "required": false
         }
