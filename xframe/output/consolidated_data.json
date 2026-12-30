@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "timestamp": "2026-12-30T04:48:48Z",
+  "version": 5,
+  "timestamp": "2026-12-30T13:59:49Z",
   "model": {
     "name": "Cuisine Model",
     "version": "26.12.30.1",
@@ -110,6 +110,12 @@
         "author": "jbemmel",
         "note": "(no change) CI consolidate after changes to xframe/data/cuisines.json xframe/data/diets.json xframe/data/ingredients.json xframe/data/occasions.json xframe/data/recipes/africa-middle-east-south-asia.json xframe/data/recipes/americas.json xframe/data/recipes/east-southeast-asia.json xframe/data/recipes/europe.json xframe/data/recipes/historic.json xframe/data/sources.json xframe/data/wines.json xframe/model/cuisine-model.json xframe/model/diet-model.json xframe/model/ingredient-model.json xframe/model/occasion-model.json xframe/model/recipe-model.json xframe/model/source-model.json xframe/model/wine-model.json (d3dbc31b2a576ecf25442c6539ee56221a66adae)",
         "git_commit_hash": "d3dbc31b2a576ecf25442c6539ee56221a66adae"
+      },
+      "000000000005": {
+        "id": 5,
+        "timestamp": "2026-12-30T13:59:49Z",
+        "author": "J vanBemmel",
+        "note": "(no change) Add origin.story and recipe contributions to the recipe model"
       }
     },
     "cuisine": {

@@ -7,7 +7,8 @@ Once GitHub Pages is on, the site is at https://exergy-connect.github.io/cooking
 ## What is in it
 
 - **32 recipes** from 24 cuisines, from an Old Babylonian stew (c. 1730 BCE) and a Roman cake from Cato to 20th-century dishes such as carbonara and butter chicken. Three are reconstructions from ancient or medieval texts.
-- **Origin and dates** for each recipe: place, earliest dated record or attribution, how firm the date is (exact, decade, century, approximate, legend or unknown), whether the origin is disputed, and the historical text it first appears in.
+- **Origin and dates** for each recipe: place, earliest dated record or attribution, how firm the date is (exact, decade, century, approximate, legend or unknown), whether the origin is disputed, the historical text it first appears in, and an optional origin story from the contributor.
+- **Contributions**: who added or changed a recipe and on what date; contributors are anonymous unless they ask to be named.
 - **Sources**: 67 references. Each recipe cites its Wikipedia article and any other article read for it. Historical cookbooks and texts known only through those articles are listed with `verified: false`.
 - **Ingredients** (193) with allergens (the 14 EU allergens), animal origin, alcohol and peak months for seasonal produce.
 - **Diets**: 12 filters (vegan, vegetarian, pescatarian, gluten-, dairy-, egg-, nut-, shellfish-, sesame- and soy-free, pork-free, alcohol-free) defined as rules over the ingredients, with kitchen advice for each. Each recipe lists the diets it suits and how to adapt it for others.
@@ -23,6 +24,10 @@ The same views as Physics: Timeline (lanes by region, colour by when a dish was 
 ## Read out
 
 Every open recipe has a **Read out** button that speaks its name, summary, ingredients (for the servings shown) and method, marking each line as it is read. Speech runs in the browser with [piper-wasm](https://github.com/exergy-connect/piper-wasm), loaded from https://exergy-connect.github.io/piper-wasm/. The **Voice** menu lists that site's voices; Nicci (Piper's US English Nikki Cain voice) is the default, and the browser remembers the choice. The first read downloads the voice (about 30 MB) and needs WebAssembly SIMD.
+
+## Contributing a recipe
+
+Recipes are welcome, one per pull request. Each can carry your own story of the dish, and you are credited as anonymous unless you ask for your name or GitHub handle. [AGENTS.md](AGENTS.md#contributing-a-recipe) has the steps.
 
 ## Working on the data
 

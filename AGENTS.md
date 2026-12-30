@@ -24,10 +24,36 @@ python3 tools/check_diets.py
 Check `xframe/output/consolidation_log.txt` for a successful exit and zero validation errors.
 
 Model constraints the consolidator enforces, which shaped this model:
-- An entity may have at most 7 non-array fields; related fields are grouped in composite fields (`recipe.origin`, `recipe.serving`, `source.published`, `source.link`, `cuisine.period`).
+- An entity may have at most 7 non-array fields; related fields are grouped in composite fields (`recipe.origin`, `recipe.serving`, `source.published`, `source.link`, `cuisine.period`). `recipe` has all seven, so its origin story is `origin.story` and its contributors are the nested `recipe_contribution` array.
 - Field names have at most 2 underscores.
 - Enums on arrays of primitives (`type.array.enum`, used for allergens, diet exclusions, courses and seasons) need a consolidator with the fix for exergy-connect/xFrame#4 (PR #5). Older bundles put the enum on the array itself and every row fails. The `allergen` and `season` tables hold display names, descriptions and months for those values.
 - A foreign key inside a non-key composite field is checked against the whole composite, so keep foreign keys as top-level fields (e.g. `recipe.first_record`).
+
+## Contributing a recipe
+
+Anyone may add a recipe through a pull request. When you help someone do so:
+
+1. **One recipe per pull request.** A pull request adds or changes exactly one recipe. The ingredients, cuisine, occasions and sources that recipe needs and that are not in the collection yet go in the same pull request; nothing else does. Open each further recipe as its own pull request.
+2. **Check it is new.** Search `xframe/data/recipes/` for the dish, its native names and close variants. If the collection has it, change that record (see "Changing a recipe" below) instead of adding a second one.
+3. **Pick the file.** Add the record to the `recipe` list of the file for its cuisine's world region: `historic.json` for reconstructions from ancient or medieval texts, otherwise `europe.json`, `africa-middle-east-south-asia.json`, `east-southeast-asia.json` or `americas.json`. `recipe_id` is the English name in lower case with hyphens, and must be unused.
+4. **Fill in the model.** Follow `xframe/model/recipe-model.json` and the content rules above: sources for the origin, a Commons photo with its credit, metric quantities for the stated servings, numbered steps, diets that match `tools/check_diets.py`, and dietary notes for the main diets it does not suit. Reuse existing `ingredient_id`, `cuisine_id`, `occasion_id` and `wine_style_id` values where they fit.
+5. **The origin story is optional.** If the contributor has a story about the dish, such as where they learned it, who cooked it or what it means to them, put it in `origin.story` in their own words. Do not write one for them, and do not move sourced facts into it: `origin.place`, `origin.year` and `origin.note` still come from the sources. Leave out anything private about other people.
+6. **Record the contribution.** Add one record to the recipe's `contributions`:
+
+   ```json
+   "contributions": [
+     { "contribution_key": { "position": 1 }, "date": "2027-01-04", "change": "added" }
+   ]
+   ```
+
+   - `date` is the day the pull request is opened, as `YYYY-MM-DD` in UTC.
+   - Contributors are anonymous by default: leave `contributor` out, which means `anonymous`. Set it only when the contributor asks to be credited, and then exactly as they ask, as a name or a GitHub handle. Never fill it in from their GitHub account, commit author or anything else on your own, and never put an email address in it.
+7. **Consolidate and check** as in "Consolidating" above, and fix every validation error and every `check_diets.py` finding.
+8. **Open the pull request** with the dish's name as its title, for example "Add recipe: Shakshuka". In the description, list the sources, and say whether the contributor asked to be credited.
+
+### Changing a recipe
+
+A pull request that corrects or extends a recipe changes only that recipe, and appends a contribution with the next `position`, `change` set to `corrected` or `extended`, and a short `note` on what changed. Earlier contributions stay as they are.
 
 ## Continuous integration and Pages
 
