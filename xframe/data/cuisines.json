@@ -8,7 +8,13 @@
         "from": -1900,
         "to": -1600
       },
-      "summary": "Cooking of southern Mesopotamia known from the Yale culinary tablets: meat and vegetable stews built on fat, beer, onion, leek and garlic."
+      "summary": "Cooking of southern Mesopotamia known from the Yale culinary tablets: meat and vegetable stews built on fat, beer, onion, leek and garlic.",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina paleobabilonese"
+        }
+      ]
     },
     {
       "cuisine_id": "ancient-roman",
@@ -19,7 +25,13 @@
         "to": 476
       },
       "summary": "Food of the Roman world, known from Cato, Apicius and other writers: cereals, cheese, olive oil, honey, wine and fish sauce.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Roman_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Roman_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina dell'antica Roma"
+        }
+      ]
     },
     {
       "cuisine_id": "medieval-english",
@@ -30,28 +42,52 @@
         "to": 1485
       },
       "summary": "Court and household cooking of medieval England, known from rolls such as The Forme of Cury: almond milk, spices, sugar and colourful feast dishes.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Medieval_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Medieval_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina inglese medievale"
+        }
+      ]
     },
     {
       "cuisine_id": "italian",
       "name": "Italian cuisine",
       "world_region": "europe",
       "summary": "Regional cooking built on pasta, rice, olive oil, cured pork and cheese, with strong local identities from Lombardy to Lazio.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Italian_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Italian_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina italiana"
+        }
+      ]
     },
     {
       "cuisine_id": "french",
       "name": "French cuisine",
       "world_region": "europe",
       "summary": "Bourgeois and regional French cooking: braises in wine, butter and stock-based sauces, and the vegetable dishes of Provence.",
-      "wikipedia": "https://en.wikipedia.org/wiki/French_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/French_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina francese"
+        }
+      ]
     },
     {
       "cuisine_id": "spanish",
       "name": "Spanish cuisine",
       "world_region": "europe",
       "summary": "Olive oil, garlic, paprika and saffron, from Andalusian cold soups to rice dishes of the east coast.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Spanish_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina spagnola"
+        }
+      ]
     },
     {
       "cuisine_id": "valencian",
@@ -59,70 +95,130 @@
       "world_region": "europe",
       "parent_cuisine_id": "spanish",
       "summary": "Rice cooking of the Valencia region and the Albufera lagoon, home of paella.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Valencian_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Valencian_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina valenciana"
+        }
+      ]
     },
     {
       "cuisine_id": "greek",
       "name": "Greek cuisine",
       "world_region": "europe",
       "summary": "Olive oil, vegetables, lamb, cheese and herbs, with layered baked dishes and many fast-day versions.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Greek_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Greek_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina greca"
+        }
+      ]
     },
     {
       "cuisine_id": "british",
       "name": "British cuisine",
       "world_region": "europe",
       "summary": "Roasts, pies and steamed puddings, with dried fruit and spice for festive baking.",
-      "wikipedia": "https://en.wikipedia.org/wiki/British_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/British_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina britannica"
+        }
+      ]
     },
     {
       "cuisine_id": "ashkenazi-jewish",
       "name": "Ashkenazi Jewish cuisine",
       "world_region": "europe",
       "summary": "Cooking of the Jewish communities of Central and Eastern Europe, shaped by kashrut and the festival calendar.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina ebraica aschenazita"
+        }
+      ]
     },
     {
       "cuisine_id": "moroccan",
       "name": "Moroccan cuisine",
       "world_region": "africa",
       "summary": "Slow-cooked tagines and soups with saffron, ginger, cumin, preserved lemon and olives.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Moroccan_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina marocchina"
+        }
+      ]
     },
     {
       "cuisine_id": "ethiopian",
       "name": "Ethiopian cuisine",
       "world_region": "africa",
       "summary": "Spiced stews (wat) with berbere and niter kibbeh, eaten with injera, and many vegan fasting dishes.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Ethiopian_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina etiope"
+        }
+      ]
     },
     {
       "cuisine_id": "west-african",
       "name": "West African cuisine",
       "world_region": "africa",
       "summary": "Rice, tomato, pepper and palm or groundnut oil, with one-pot rice dishes at the heart of celebrations.",
-      "wikipedia": "https://en.wikipedia.org/wiki/West_African_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/West_African_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina dell'Africa occidentale"
+        }
+      ]
     },
     {
       "cuisine_id": "levantine",
       "name": "Levantine cuisine",
       "world_region": "middle_east",
       "summary": "The meze tradition of the eastern Mediterranean: chickpeas, sesame, olive oil, lemon and herbs.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Levantine_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Levantine_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina levantina"
+        }
+      ]
     },
     {
       "cuisine_id": "indian",
       "name": "Indian cuisine",
       "world_region": "south_asia",
       "summary": "Regional cooking built on spice blends, legumes, rice and breads; North Indian Punjabi dishes are widely known abroad.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Indian_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Indian_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina indiana"
+        }
+      ]
     },
     {
       "cuisine_id": "chinese",
       "name": "Chinese cuisine",
       "world_region": "east_asia",
       "summary": "Many regional traditions; wheat dumplings and noodles in the north, rice in the south.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Chinese_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Chinese_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina cinese"
+        }
+      ]
     },
     {
       "cuisine_id": "sichuan",
@@ -130,56 +226,104 @@
       "world_region": "east_asia",
       "parent_cuisine_id": "chinese",
       "summary": "Bold, numbing and hot flavours from chili bean paste, chili oil and Sichuan pepper.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Sichuan_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Sichuan_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina del Sichuan"
+        }
+      ]
     },
     {
       "cuisine_id": "japanese",
       "name": "Japanese cuisine",
       "world_region": "east_asia",
       "summary": "Rice, dashi, miso and soy, seasonal ingredients and a meal pattern of one soup and three dishes.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Japanese_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Japanese_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina giapponese"
+        }
+      ]
     },
     {
       "cuisine_id": "korean",
       "name": "Korean cuisine",
       "world_region": "east_asia",
       "summary": "Rice, fermented pastes and sauces (gochujang, ganjang), banchan side dishes and rice cakes.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Korean_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Korean_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina coreana"
+        }
+      ]
     },
     {
       "cuisine_id": "thai",
       "name": "Thai cuisine",
       "world_region": "southeast_asia",
       "summary": "Balances sour, sweet, salty and hot with tamarind, palm sugar, fish sauce, lime and chili.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Thai_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Thai_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina thailandese"
+        }
+      ]
     },
     {
       "cuisine_id": "vietnamese",
       "name": "Vietnamese cuisine",
       "world_region": "southeast_asia",
       "summary": "Clear broths, rice noodles, fish sauce and plenty of fresh herbs.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina vietnamita"
+        }
+      ]
     },
     {
       "cuisine_id": "mexican",
       "name": "Mexican cuisine",
       "world_region": "latin_america",
       "summary": "Maize, chilies, beans and tomatoes from Mesoamerica, joined after 1521 by pork, lard and spices from Spain.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mexican_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mexican_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina messicana"
+        }
+      ]
     },
     {
       "cuisine_id": "peruvian",
       "name": "Peruvian cuisine",
       "world_region": "latin_america",
       "summary": "Coastal seafood, Andean potatoes and corn, and ají chilies, with Spanish, African, Chinese and Japanese influences.",
-      "wikipedia": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/Peruvian_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina peruviana"
+        }
+      ]
     },
     {
       "cuisine_id": "american",
       "name": "American cuisine",
       "world_region": "north_america",
       "summary": "Regional cooking of the United States, with holiday dishes such as those of Thanksgiving.",
-      "wikipedia": "https://en.wikipedia.org/wiki/American_cuisine"
+      "wikipedia": "https://en.wikipedia.org/wiki/American_cuisine",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina americana"
+        }
+      ]
     }
   ]
 }

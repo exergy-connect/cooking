@@ -233,6 +233,56 @@
         "wikipedia-risotto",
         "italy-magazine-risotto-milanese",
         "google-arts-risotto-milanese"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Risotto alla milanese",
+          "summary": "Il risotto giallo di zafferano di Milano, cotto con burro, midollo e brodo e mantecato con il parmigiano.",
+          "portion_note": "un piatto fondo",
+          "steps": [
+            "Sciogliete il burro con il midollo e fate appassire la cipolla senza colorirla.",
+            "Aggiungete il riso e mescolate finché i chicchi sono caldi e ben unti.",
+            "Versate il vino e lasciatelo evaporare.",
+            "Aggiungete il brodo caldo un mestolo alla volta, mescolando, e lasciate che ognuno si assorba prima del successivo.",
+            "Incorporate lo zafferano con il suo liquido e cuocete finché il riso è cremoso ma ancora al dente.",
+            "Fuori dal fuoco mantecate con il burro freddo e il parmigiano, coprite e lasciate riposare due minuti prima di servire."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "tenuto caldo"
+            },
+            {
+              "position": 2,
+              "preparation": "pistilli, in infusione in un mestolo di brodo caldo"
+            },
+            {
+              "position": 4,
+              "preparation": "tritato"
+            },
+            {
+              "position": 5,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 7,
+              "preparation": ""
+            },
+            {
+              "position": 8,
+              "preparation": "freddo, a dadini",
+              "group": "per finire"
+            },
+            {
+              "position": 9,
+              "preparation": "grattugiato finemente",
+              "group": "per finire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -426,6 +476,41 @@
       "sources": [
         "wikipedia-carbonara",
         "bronte-vittles-and-vice"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Spaghetti alla carbonara",
+          "summary": "La pasta romana con guanciale croccante, tuorli, pecorino romano e tanto pepe nero, cremosa senza panna.",
+          "portion_note": "un piatto, 100 g di pasta secca",
+          "steps": [
+            "Cuocete gli spaghetti in abbondante acqua salata in ebollizione, appena al dente.",
+            "Intanto fate rosolare il guanciale in una padella asciutta a fuoco medio finché è croccante, poi spegnete il fuoco.",
+            "Sbattete i tuorli, l'uovo, il pecorino e gran parte del pepe fino a ottenere una crema densa.",
+            "Scolate la pasta tenendo da parte una tazza d'acqua di cottura e saltatela nella padella del guanciale, a fuoco spento.",
+            "Aggiungete la crema d'uovo con un goccio d'acqua della pasta e mescolate in fretta finché è cremosa, senza farla rapprendere. Servite con altro pecorino e pepe."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "a listarelle corte"
+            },
+            {
+              "position": 5,
+              "preparation": "grattugiato finemente, più altro per servire"
+            },
+            {
+              "position": 6,
+              "preparation": "macinato grossolanamente"
+            },
+            {
+              "position": 7,
+              "preparation": "per l'acqua della pasta"
+            }
+          ]
+        }
       ]
     },
     {
@@ -730,6 +815,68 @@
       "sources": [
         "wikipedia-beef-bourguignon",
         "larousse-grand-dictionnaire"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Manzo alla borgognona (bœuf bourguignon)",
+          "summary": "Manzo stufato lentamente nel vino rosso con pancetta, cipolline e funghi.",
+          "portion_note": "un mestolo di stufato con le verdure, servito con patate o pane",
+          "steps": [
+            "Scaldate il forno a 160 °C. Rosolate la pancetta nell'olio in una casseruola, poi toglietela.",
+            "Asciugate bene il manzo e rosolatelo a più riprese nel grasso; mettetelo da parte.",
+            "Nella stessa pentola fate appassire la cipolla e la carota, poi incorporate l'aglio, la farina e il concentrato di pomodoro.",
+            "Rimettete il manzo e la pancetta, aggiungete il vino, il brodo e le erbe legate a mazzetto e portate a sobbollire.",
+            "Coprite e stufate in forno finché il manzo è tenerissimo.",
+            "Intanto rosolate nel burro le cipolline e i funghi; aggiungeteli allo stufato negli ultimi 20 minuti. Regolate di sale e togliete le erbe."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a cubi di 5 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "affettata"
+            },
+            {
+              "position": 5,
+              "preparation": "affettata"
+            },
+            {
+              "position": 6,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 9,
+              "preparation": "un Borgogna rosso giovane"
+            },
+            {
+              "position": 11,
+              "preparation": "rametti"
+            },
+            {
+              "position": 13,
+              "preparation": "gambi"
+            },
+            {
+              "position": 14,
+              "preparation": "sbucciate",
+              "group": "guarnizione"
+            },
+            {
+              "position": 15,
+              "preparation": "tagliati in quattro",
+              "group": "guarnizione"
+            },
+            {
+              "position": 16,
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     },
     {
@@ -963,6 +1110,57 @@
       ],
       "sources": [
         "wikipedia-ratatouille"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Ratatouille",
+          "summary": "Stufato provenzale di melanzane, zucchine, peperoni e pomodoro nell'olio d'oliva con erbe aromatiche, il modo classico di usare l'abbondanza di fine estate.",
+          "portion_note": "un mestolo abbondante come piatto principale, metà come contorno",
+          "steps": [
+            "Friggete le melanzane in metà dell'olio finché sono dorate e mettetele da parte. Fate lo stesso con le zucchine.",
+            "Fate appassire la cipolla e i peperoni nell'olio rimasto, poi aggiungete l'aglio.",
+            "Aggiungete i pomodori, il timo e l'alloro e cuocete a fuoco lento finché si addensa.",
+            "Rimettete le melanzane e le zucchine e cuocete a fuoco dolce finché tutto è morbido ma ancora a pezzi.",
+            "Regolate di sale, togliete l'alloro e il timo e completate con il basilico spezzettato. Servite caldo, tiepido o freddo."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "affettata"
+            },
+            {
+              "position": 3,
+              "preparation": "a listarelle"
+            },
+            {
+              "position": 4,
+              "preparation": "a cubetti di 2 cm"
+            },
+            {
+              "position": 5,
+              "preparation": "a cubetti di 2 cm"
+            },
+            {
+              "position": 6,
+              "preparation": "affettato"
+            },
+            {
+              "position": 7,
+              "preparation": "pelati e tritati"
+            },
+            {
+              "position": 8,
+              "preparation": "rametti"
+            },
+            {
+              "position": 10,
+              "preparation": "spezzettato"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1212,6 +1410,53 @@
       ],
       "sources": [
         "wikipedia-paella"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Paella valenciana",
+          "summary": "Riso cotto in una padella larga e bassa con pollo, coniglio, fagiolini e fagioli di Lima, profumato di zafferano e rosmarino.",
+          "portion_note": "un piatto preso dalla padella, con un po' di socarrat",
+          "steps": [
+            "Scaldate l'olio in una paellera da 40 cm e rosolate lentamente il pollo e il coniglio con un po' di sale.",
+            "Aggiungete i fagiolini e i fagioli e friggeteli qualche minuto, poi il pomodoro e la paprika.",
+            "Versate l'acqua, aggiungete lo zafferano e le lumache e cuocete a fuoco lento per fare il brodo; regolate di sale.",
+            "Distribuite il riso in modo uniforme nella padella e non mescolate più. Cuocete a fuoco vivo, poi abbassate man mano che il riso assorbe il brodo.",
+            "Negli ultimi minuti adagiate sopra il rosmarino, lasciate che il fondo diventi croccante (socarrat), poi fate riposare la padella fuori dal fuoco prima di servire."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "tagliato a pezzetti"
+            },
+            {
+              "position": 3,
+              "preparation": "tagliato a pezzetti"
+            },
+            {
+              "position": 4,
+              "preparation": "spuntati, tagliati a metà"
+            },
+            {
+              "position": 5,
+              "preparation": "freschi o secchi ammollati (garrofó)"
+            },
+            {
+              "position": 6,
+              "preparation": "grattugiati"
+            },
+            {
+              "position": 11,
+              "preparation": "rametto"
+            },
+            {
+              "position": 12,
+              "preparation": "pulite, cotte"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1411,6 +1656,48 @@
       ],
       "sources": [
         "wikipedia-gazpacho"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Gazpacho",
+          "summary": "Zuppa fredda andalusa di pomodoro crudo, cetriolo, peperone, aglio, pane, olio d'oliva e aceto.",
+          "portion_note": "una scodella o due bicchieri alti",
+          "steps": [
+            "Frullate il pomodoro, il cetriolo, il peperone, l'aglio e il pane ammollato finché sono molto lisci.",
+            "Con il frullatore in funzione versate l'olio d'oliva, poi l'aceto e il sale.",
+            "Passate al setaccio per una consistenza fine, allungate con acqua fredda e assaggiate.",
+            "Mettete in frigo per almeno due ore e servite molto freddo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "molto maturi, tritati"
+            },
+            {
+              "position": 2,
+              "preparation": "sbucciato, tritato"
+            },
+            {
+              "position": 3,
+              "preparation": "tritato"
+            },
+            {
+              "position": 5,
+              "preparation": "raffermo, ammollato in acqua"
+            },
+            {
+              "position": 6,
+              "preparation": "extravergine"
+            },
+            {
+              "position": 8,
+              "preparation": "fredda"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1697,6 +1984,76 @@
         "wikipedia-moussaka",
         "natgeo-moussaka",
         "tselementes-cookery-guide"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Moussaka",
+          "summary": "Strati di melanzane fritte e agnello speziato al pomodoro, cotti al forno sotto una spessa crosta di besciamella.",
+          "portion_note": "un quadrato, 1/6 di una teglia da 23 x 30 cm",
+          "steps": [
+            "Sciacquate e asciugate le melanzane salate e friggetele (oppure spennellatele d'olio e arrostitele) finché sono dorate.",
+            "Rosolate l'agnello con la cipolla e l'aglio, aggiungete il vino, i pomodori, la cannella e il pimento e cuocete a fuoco lento finché si addensa.",
+            "Per la besciamella cuocete insieme il burro e la farina, aggiungete il latte sbattendo con la frusta e cuocete finché si addensa; fuori dal fuoco incorporate i tuorli, la noce moscata e metà del formaggio.",
+            "In una teglia stendete metà delle melanzane, tutta la carne e il resto delle melanzane; coprite con la besciamella e cospargete con il formaggio rimasto.",
+            "Cuocete a 180 °C finché è ben dorata, poi lasciate riposare 20 minuti prima di tagliare."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a fette spesse 1 cm, salate"
+            },
+            {
+              "position": 4,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 5,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 7,
+              "preparation": "in scatola"
+            },
+            {
+              "position": 8,
+              "preparation": "macinata"
+            },
+            {
+              "position": 9,
+              "preparation": "macinato"
+            },
+            {
+              "position": 10,
+              "group": "besciamella"
+            },
+            {
+              "position": 11,
+              "group": "besciamella"
+            },
+            {
+              "position": 12,
+              "preparation": "tiepido",
+              "group": "besciamella"
+            },
+            {
+              "position": 13,
+              "group": "besciamella"
+            },
+            {
+              "position": 14,
+              "preparation": "grattugiata",
+              "group": "besciamella"
+            },
+            {
+              "position": 15,
+              "preparation": "grattugiato, o parmigiano",
+              "group": "besciamella"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1964,6 +2321,53 @@
         "wikipedia-christmas-pudding",
         "kettilby-receipts",
         "acton-modern-cookery"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Christmas pudding",
+          "summary": "Budino scuro e ricco, cotto al vapore, di frutta secca, grasso di rognone, pangrattato, spezie e brandy, preparato settimane prima e servito fiammeggiante.",
+          "portion_note": "una fetta, 1/8 di un budino da 1,2 litri",
+          "steps": [
+            "Mettete in ammollo per una notte la frutta secca e le scorze candite nel brandy, nella stout e nel succo d'arancia.",
+            "Mescolate tutti gli altri ingredienti con la frutta ammollata; per tradizione lo si fa la «Stir-up Sunday», e ognuno in casa dà una mescolata.",
+            "Pressate il composto in uno stampo imburrato da 1,2 litri, coprite con carta da forno pieghettata e alluminio e legate con lo spago.",
+            "Cuocete al vapore per 6 ore, rabboccando l'acqua bollente. Lasciate raffreddare, ricoprite e conservate in un luogo fresco per 4-8 settimane.",
+            "Il giorno di Natale cuocete di nuovo al vapore per 2 ore, sformate e, se volete, fiammeggiate con brandy scaldato."
+          ],
+          "lines": [
+            {
+              "position": 4,
+              "preparation": "tritate"
+            },
+            {
+              "position": 7,
+              "preparation": "scorza e succo"
+            },
+            {
+              "position": 8,
+              "preparation": "grattugiato"
+            },
+            {
+              "position": 9,
+              "preparation": "di pane bianco fresco"
+            },
+            {
+              "position": 10,
+              "preparation": "autolievitante"
+            },
+            {
+              "position": 14,
+              "preparation": "sbattute"
+            },
+            {
+              "position": 15,
+              "preparation": "per lo stampo"
+            }
+          ]
+        }
       ]
     },
     {
@@ -2176,6 +2580,44 @@
       "sources": [
         "wikipedia-latke",
         "myjewishlearning-latkes"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Frittelle di patate (latkes)",
+          "summary": "Frittelle croccanti di patate e cipolla grattugiate, che si mangiano a Hanukkah con panna acida o purea di mele.",
+          "portion_note": "quattro frittelle",
+          "steps": [
+            "Strizzate con forza le patate e la cipolla grattugiate in un telo per togliere più liquido possibile; tenete l'amido che si deposita sul fondo del liquido.",
+            "Mescolate le patate, la cipolla e l'amido con le uova, la farina di matzah, il sale e il pepe.",
+            "Scaldate 1 cm d'olio in una padella pesante e friggete cucchiaiate di composto appiattite finché sono ben dorate e croccanti da entrambi i lati.",
+            "Scolatele su carta e servitele calde con panna acida o purea di mele."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "farinose, sbucciate e grattugiate grossolanamente"
+            },
+            {
+              "position": 2,
+              "preparation": "grattugiata"
+            },
+            {
+              "position": 7,
+              "preparation": "per friggere"
+            },
+            {
+              "position": 8,
+              "group": "per servire"
+            },
+            {
+              "position": 9,
+              "group": "per servire"
+            }
+          ]
+        }
       ]
     }
   ]

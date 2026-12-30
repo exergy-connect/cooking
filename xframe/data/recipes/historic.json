@@ -258,6 +258,79 @@
         "wikipedia-yale-culinary-tablets",
         "bas-babylonian-unwinding-stew",
         "ybc-4644"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Tuh'u (stufato babilonese di agnello e barbabietola)",
+          "summary": "Uno stufato d'agnello con birra, barbabietola, porro ed erbe fresche, da una delle più antiche raccolte di ricette scritte giunte fino a noi.",
+          "portion_note": "una scodella di stufato con il suo brodo",
+          "steps": [
+            "Scaldate il grasso in una pentola pesante e rosolate l'agnello su tutti i lati.",
+            "Aggiungete l'acqua, il sale, la birra, la cipolla, lo scalogno, il cumino e la barbabietola e portate a sobbollire.",
+            "Cuocete a fuoco dolce, semicoperto, finché l'agnello è tenero.",
+            "Pestate insieme il porro e l'aglio, incorporateli con la rucola e il coriandolo fresco e cuocete ancora qualche minuto.",
+            "Servite cosparso di semi di coriandolo macinati e della parte verde del porro affettata (il kurrat della tavoletta, un porro egiziano)."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a pezzi di 3 cm"
+            },
+            {
+              "position": 2,
+              "preparation": "o olio d'oliva"
+            },
+            {
+              "position": 5,
+              "preparation": "una birra torbida di frumento o d'orzo"
+            },
+            {
+              "position": 6,
+              "preparation": "tritata"
+            },
+            {
+              "position": 7,
+              "preparation": "tritato"
+            },
+            {
+              "position": 8,
+              "preparation": "macinato"
+            },
+            {
+              "position": 9,
+              "preparation": "sbucciata e a dadini"
+            },
+            {
+              "position": 10,
+              "preparation": "tritata"
+            },
+            {
+              "position": 11,
+              "preparation": "tritato"
+            },
+            {
+              "position": 12,
+              "preparation": "la parte bianca, tritata finemente"
+            },
+            {
+              "position": 13,
+              "preparation": "schiacciato"
+            },
+            {
+              "position": 14,
+              "preparation": "macinato",
+              "group": "per finire"
+            },
+            {
+              "position": 15,
+              "preparation": "la parte verde, affettata sottile, al posto del kurrat",
+              "group": "per finire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -435,6 +508,45 @@
       "sources": [
         "wikipedia-libum",
         "cato-de-agri-cultura"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Libum (focaccia romana al formaggio)",
+          "summary": "Una piccola focaccia al forno di formaggio fresco, farina e uovo, cotta su foglie d'alloro e offerta agli dèi della casa.",
+          "portion_note": "una focaccina",
+          "steps": [
+            "Scaldate il forno a 200 °C.",
+            "Schiacciate il formaggio finché è liscio, poi incorporate la farina e l'uovo fino a ottenere un impasto morbido.",
+            "Dividetelo in quattro, formate dei pani rotondi e adagiate ciascuno su due foglie d'alloro su una teglia.",
+            "Cuocete finché sono dorati e sodi, circa 35-40 minuti.",
+            "Servite tiepidi, semplici come li dà Catone, oppure con miele caldo versato sopra."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "scolata, o formaggio fresco"
+            },
+            {
+              "position": 2,
+              "preparation": "00"
+            },
+            {
+              "position": 3,
+              "preparation": "sbattute"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco"
+            },
+            {
+              "position": 5,
+              "preparation": "scaldato, da versare sopra"
+            }
+          ]
+        }
       ]
     },
     {
@@ -650,6 +762,51 @@
         "forme-of-cury",
         "cooksinfo-blancmange",
         "harpestraeng-cookbook"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Biancomangiare (blank maunger medievale)",
+          "summary": "Un piatto bianco di cappone sfilacciato e riso cotti nel latte di mandorla con lo zucchero, guarnito con mandorle fritte e confetti all'anice.",
+          "portion_note": "una scodella",
+          "steps": [
+            "Lessate il pollo nel brodo finché è cotto, poi toglietelo e sfilacciatelo il più finemente possibile.",
+            "Macinate le mandorle pelate, versate sopra 600 ml del brodo caldo, lasciate in infusione un'ora, poi filtrate attraverso un telo per ottenere il latte di mandorla.",
+            "Cuocete il riso nel latte di mandorla a fuoco basso, mescolando, finché è morbido e denso.",
+            "Incorporate il pollo sfilacciato, lo strutto, lo zucchero e il sale e cuocete finché è molto denso.",
+            "Servite nelle scodelle con sopra le mandorle fritte e i confetti all'anice."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o un cappone, lesso e sfilacciato finemente"
+            },
+            {
+              "position": 3,
+              "preparation": "pelate"
+            },
+            {
+              "position": 4,
+              "preparation": "a chicco corto"
+            },
+            {
+              "position": 5,
+              "preparation": "il «grasso bianco» della ricetta"
+            },
+            {
+              "position": 8,
+              "preparation": "pelate, fritte in poco strutto",
+              "group": "guarnizione"
+            },
+            {
+              "position": 9,
+              "preparation": "confetti all'anice, se si trovano",
+              "group": "guarnizione"
+            }
+          ]
+        }
       ]
     }
   ]

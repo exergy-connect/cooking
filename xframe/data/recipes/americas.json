@@ -360,6 +360,74 @@
         "wikipedia-mole",
         "npr-mole",
         "sahagun-general-history"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Mole poblano",
+          "summary": "Tacchino in una salsa scura e complessa di vari peperoncini secchi, frutta secca, semi, spezie, uvetta e cioccolato.",
+          "portion_note": "un pezzo di tacchino con la salsa, riso e tortillas",
+          "steps": [
+            "Lessate il tacchino in acqua salata finché è tenero, tenendo da parte il brodo.",
+            "Tostate brevemente i peperoncini in una padella asciutta, metteteli in ammollo in acqua calda per 20 minuti e scolateli.",
+            "Nello strutto friggete uno dopo l'altro la frutta secca, il sesamo, l'uvetta, la tortilla, il pane, le spezie, la cipolla e l'aglio; abbrustolite i pomodori e i tomatillos.",
+            "Frullate tutto con i peperoncini e un po' di brodo fino a ottenere una pasta liscia, passandola al setaccio se serve.",
+            "Friggete la pasta in poco strutto, mescolando, finché si scurisce; aggiungete il cioccolato, lo zucchero e il brodo e cuocete a fuoco lento finché la salsa vela il cucchiaio.",
+            "Aggiungete il tacchino e scaldatelo bene. Servite cosparso di semi di sesamo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a pezzi, o pollo"
+            },
+            {
+              "position": 2,
+              "preparation": "secco, senza semi"
+            },
+            {
+              "position": 3,
+              "preparation": "secco, senza semi"
+            },
+            {
+              "position": 4,
+              "preparation": "secco, senza semi"
+            },
+            {
+              "position": 5,
+              "preparation": "secco"
+            },
+            {
+              "position": 9,
+              "preparation": "affettata"
+            },
+            {
+              "position": 13,
+              "preparation": "più altro per guarnire"
+            },
+            {
+              "position": 15,
+              "preparation": "raffermo"
+            },
+            {
+              "position": 16,
+              "preparation": "una fetta, raffermo"
+            },
+            {
+              "position": 17,
+              "preparation": "in stecca"
+            },
+            {
+              "position": 20,
+              "preparation": "intero"
+            },
+            {
+              "position": 21,
+              "preparation": "semi"
+            }
+          ]
+        }
       ]
     },
     {
@@ -530,6 +598,47 @@
       "sources": [
         "wikipedia-guacamole",
         "dampier-new-voyage"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Guacamole",
+          "summary": "Avocado maturo schiacciato con lime, cipolla, peperoncino, coriandolo e sale.",
+          "portion_note": "una ciotolina come salsa, con tortilla chips",
+          "steps": [
+            "Pestate in un molcajete la cipolla, il peperoncino, metà del coriandolo e un pizzico di sale fino a ottenere una pasta (oppure schiacciateli con una forchetta).",
+            "Aggiungete l'avocado e schiacciatelo, lasciandolo un po' grossolano.",
+            "Incorporate il succo di lime, il pomodoro e il resto del coriandolo; regolate di sale e servite subito."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "maturo"
+            },
+            {
+              "position": 2,
+              "preparation": "il succo"
+            },
+            {
+              "position": 3,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 4,
+              "preparation": "tritato finemente"
+            },
+            {
+              "position": 5,
+              "preparation": "tritato"
+            },
+            {
+              "position": 6,
+              "preparation": "senza semi, a dadini"
+            }
+          ]
+        }
       ]
     },
     {
@@ -784,6 +893,75 @@
         "wikipedia-tamale",
         "mexiconewsdaily-candelaria",
         "sahagun-general-history"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Tamales rojos (tamales di maiale al peperoncino rosso)",
+          "summary": "Masa di mais montata con lo strutto, farcita di maiale in salsa di peperoncino rosso, avvolta in foglie di mais e cotta al vapore.",
+          "portion_note": "tre tamales",
+          "steps": [
+            "Lessate il maiale in acqua salata finché si sfilaccia facilmente; tenete da parte il brodo.",
+            "Mettete i peperoncini in ammollo in acqua calda, frullateli con l'aglio, il cumino, l'origano e il brodo, poi cuocete a fuoco lento con il maiale sfilacciato finché si addensa.",
+            "Montate lo strutto finché è spumoso, poi incorporate la masa harina, il lievito, il sale e il brodo caldo finché un cucchiaio d'impasto galleggia nell'acqua.",
+            "Stendete la masa su ogni foglia ammorbidita, aggiungete un cucchiaio di ripieno, ripiegate e disponete i tamales in piedi nella vaporiera.",
+            "Cuocete al vapore finché la masa si stacca pulita dalla foglia."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "a pezzi grandi",
+              "group": "ripieno"
+            },
+            {
+              "position": 2,
+              "preparation": "secco, senza semi",
+              "group": "ripieno"
+            },
+            {
+              "position": 3,
+              "preparation": "secco, senza semi",
+              "group": "ripieno"
+            },
+            {
+              "position": 4,
+              "group": "ripieno"
+            },
+            {
+              "position": 5,
+              "preparation": "macinato",
+              "group": "ripieno"
+            },
+            {
+              "position": 6,
+              "group": "ripieno"
+            },
+            {
+              "position": 8,
+              "group": "impasto di masa"
+            },
+            {
+              "position": 9,
+              "preparation": "morbido",
+              "group": "impasto di masa"
+            },
+            {
+              "position": 10,
+              "group": "impasto di masa"
+            },
+            {
+              "position": 11,
+              "preparation": "caldo",
+              "group": "impasto di masa"
+            },
+            {
+              "position": 12,
+              "preparation": "ammollate in acqua calda"
+            }
+          ]
+        }
       ]
     },
     {
@@ -998,6 +1176,58 @@
       ],
       "sources": [
         "wikipedia-ceviche"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Ceviche (peruviano)",
+          "summary": "Pesce bianco crudo marinato brevemente nel succo di lime con cipolla rossa, peperoncino e sale, servito con patata dolce e mais.",
+          "portion_note": "un piatto con patata dolce e mais",
+          "steps": [
+            "Lessate la patata dolce e il mais e lasciateli raffreddare.",
+            "Condite il pesce con il sale, l'aglio e il peperoncino.",
+            "Versate sopra il succo di lime e mescolate per due minuti, finché l'esterno diventa opaco.",
+            "Aggiungete la cipolla e il coriandolo e servite subito con la patata dolce e il mais; il succo (leche de tigre) si può bere in un bicchiere."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "corvina o branzino freschissimi, a cubetti di 2 cm"
+            },
+            {
+              "position": 2,
+              "preparation": "spremuti (circa 250 ml)"
+            },
+            {
+              "position": 3,
+              "preparation": "affettata sottilissima, sciacquata"
+            },
+            {
+              "position": 4,
+              "preparation": "tritato finemente, o habanero"
+            },
+            {
+              "position": 5,
+              "preparation": "grattugiato"
+            },
+            {
+              "position": 6,
+              "preparation": "tritato"
+            },
+            {
+              "position": 8,
+              "preparation": "lessata e affettata",
+              "group": "per servire"
+            },
+            {
+              "position": 9,
+              "preparation": "lessata, tagliata a rondelle",
+              "group": "per servire"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1249,6 +1479,79 @@
         "wikipedia-hannah-woolley",
         "woolley-queen-like-closet",
         "simmons-american-cookery"
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Torta di zucca",
+          "summary": "Crema speziata di zucca, uova e latte evaporato cotta in un guscio di pasta brisée, servita dopo la cena del Ringraziamento.",
+          "portion_note": "una fetta, 1/8 di una torta da 23 cm",
+          "steps": [
+            "Sfregate il burro con la farina e il sale, legate con acqua ghiacciata, avvolgete e fate riposare in frigo 30 minuti.",
+            "Stendete la pasta, foderate una tortiera da 23 cm e cuocetela in bianco a 200 °C per 15 minuti.",
+            "Sbattete la zucca, il latte evaporato, le uova, lo zucchero e le spezie fino a ottenere una crema liscia.",
+            "Versatela nel guscio e cuocete a 180 °C finché i bordi sono rappresi e il centro tremola ancora un poco.",
+            "Lasciate raffreddare del tutto, almeno due ore, prima di tagliarla."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "pasta"
+            },
+            {
+              "position": 2,
+              "preparation": "freddo, a dadini",
+              "group": "pasta"
+            },
+            {
+              "position": 3,
+              "group": "pasta"
+            },
+            {
+              "position": 4,
+              "preparation": "ghiacciata",
+              "group": "pasta"
+            },
+            {
+              "position": 5,
+              "group": "ripieno"
+            },
+            {
+              "position": 6,
+              "group": "ripieno"
+            },
+            {
+              "position": 7,
+              "group": "ripieno"
+            },
+            {
+              "position": 8,
+              "group": "ripieno"
+            },
+            {
+              "position": 9,
+              "preparation": "macinata",
+              "group": "ripieno"
+            },
+            {
+              "position": 10,
+              "preparation": "macinato",
+              "group": "ripieno"
+            },
+            {
+              "position": 11,
+              "preparation": "grattugiata",
+              "group": "ripieno"
+            },
+            {
+              "position": 12,
+              "preparation": "macinati",
+              "group": "ripieno"
+            }
+          ]
+        }
       ]
     }
   ]

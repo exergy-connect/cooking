@@ -1,6 +1,6 @@
 {
   "name": "Recipe Model",
-  "version": "26.12.30.2",
+  "version": "26.12.30.3",
   "author": "Exergy ∞ LLC",
   "description": "Recipes with their origin and dates, ingredients with quantities, steps, portion sizes, seasons, occasions, diets, dietary adaptations and wine pairings. Each recipe belongs to a cuisine and carries an origin year (negative for BCE) so a browser can place it on a timeline and colour it by age, the way the Physics browser does for theories. Quantities are for the recipe's stated servings.",
   "entities": [
@@ -365,6 +365,16 @@
           "type": {
             "array": {
               "entity": "recipe_contribution"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "translations",
+          "description": "The recipe's text in other languages, one record per language: name, summary, portion, method and the ingredient lines' preparation and group. Quantities, units and everything else stay as in the English record.",
+          "type": {
+            "array": {
+              "entity": "recipe_translation"
             }
           },
           "required": false
@@ -843,6 +853,123 @@
           "description": "A short description of a change after the first, e.g. 'fixed the rice quantity'.",
           "type": {
             "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "recipe_translation",
+      "brief": "A recipe's text in another language",
+      "description": "The words of a recipe in one other language, for display and for reading aloud. Ingredient names come from ingredient.names; amounts and units are not translated. Nests under recipe.translations.",
+      "primary_key": "translation_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "translations"
+        }
+      ],
+      "fields": [
+        {
+          "name": "translation_key",
+          "description": "Composite key: owning recipe plus the language.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "language",
+                "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "enum": [
+                    "it"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "name",
+          "description": "The dish's name in this language; a name that is the same in every language stays as it is.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "summary",
+          "description": "recipe.summary in this language.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "portion_note",
+          "description": "serving.portion_note in this language.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "steps",
+          "description": "The method in this language, one entry per recipe step, in the same order and number as recipe.steps.",
+          "type": {
+            "array": {
+              "primitive": "string"
+            }
+          },
+          "required": true
+        },
+        {
+          "name": "lines",
+          "description": "The ingredient lines' preparation and group in this language, by the line's position in recipe.ingredients. Lines with neither are left out.",
+          "type": {
+            "array": {
+              "composite": [
+                {
+                  "name": "position",
+                  "description": "Position of the ingredient line, as in its line_key.",
+                  "required": true,
+                  "type": {
+                    "primitive": "integer",
+                    "min": 1
+                  }
+                },
+                {
+                  "name": "preparation",
+                  "description": "The line's preparation in this language.",
+                  "required": false,
+                  "type": {
+                    "primitive": "string"
+                  }
+                },
+                {
+                  "name": "group",
+                  "description": "The line's group in this language.",
+                  "required": false,
+                  "type": {
+                    "primitive": "string"
+                  }
+                }
+              ]
+            }
           },
           "required": false
         }

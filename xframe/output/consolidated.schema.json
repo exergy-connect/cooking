@@ -66,6 +66,31 @@
         "wikipedia": {
           "type": "string",
           "description": "English Wikipedia article about the cuisine."
+        },
+        "names": {
+          "type": "array",
+          "description": "The cuisine's name in other languages, one entry per language.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "language": {
+                "type": "string",
+                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                "enum": [
+                  "it"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "description": "The name in that language."
+              }
+            },
+            "required": [
+              "language",
+              "name"
+            ],
+            "additionalProperties": false
+          }
         }
       },
       "description": "A national, regional or historical culinary tradition. A historical cuisine (e.g. Old Babylonian, Ancient Roman) is one known only from records; it carries the years it covers in period.",
@@ -267,6 +292,31 @@
         "wikipedia": {
           "type": "string",
           "description": "English Wikipedia article about the ingredient."
+        },
+        "names": {
+          "type": "array",
+          "description": "The ingredient's name in other languages, one entry per language.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "language": {
+                "type": "string",
+                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                "enum": [
+                  "it"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "description": "The name in that language."
+              }
+            },
+            "required": [
+              "language",
+              "name"
+            ],
+            "additionalProperties": false
+          }
         }
       },
       "description": "A single ingredient as bought or prepared (e.g. 'guanciale', 'tahini', 'dashi'). Allergens follow the 14 allergens that EU Regulation 1169/2011 requires to be declared. A prepared ingredient (stock, curry paste) lists the allergens and animal products of its usual commercial form; recipes can note substitutes in their dietary notes.",
@@ -615,6 +665,13 @@
           "description": "Who contributed the recipe and when, oldest first: one record for the pull request that added it and one for each later pull request that changed it.",
           "items": {
             "$ref": "#/$defs/recipe_contribution"
+          }
+        },
+        "translations": {
+          "type": "array",
+          "description": "The recipe's text in other languages, one record per language: name, summary, portion, method and the ingredient lines' preparation and group. Quantities, units and everything else stay as in the English record.",
+          "items": {
+            "$ref": "#/$defs/recipe_translation"
           }
         }
       },
@@ -1051,6 +1108,102 @@
         }
       ]
     },
+    "recipe_translation": {
+      "type": "object",
+      "properties": {
+        "translation_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "language": {
+              "type": "string",
+              "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian.",
+              "enum": [
+                "it"
+              ]
+            }
+          },
+          "required": [
+            "recipe_id",
+            "language"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the language.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "name": {
+          "type": "string",
+          "description": "The dish's name in this language; a name that is the same in every language stays as it is."
+        },
+        "summary": {
+          "type": "string",
+          "description": "recipe.summary in this language."
+        },
+        "portion_note": {
+          "type": "string",
+          "description": "serving.portion_note in this language."
+        },
+        "steps": {
+          "type": "array",
+          "description": "The method in this language, one entry per recipe step, in the same order and number as recipe.steps.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "lines": {
+          "type": "array",
+          "description": "The ingredient lines' preparation and group in this language, by the line's position in recipe.ingredients. Lines with neither are left out.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "position": {
+                "type": "integer",
+                "description": "Position of the ingredient line, as in its line_key.",
+                "minimum": 1
+              },
+              "preparation": {
+                "type": "string",
+                "description": "The line's preparation in this language."
+              },
+              "group": {
+                "type": "string",
+                "description": "The line's group in this language."
+              }
+            },
+            "required": [
+              "position"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "description": "The words of a recipe in one other language, for display and for reading aloud. Ingredient names come from ingredient.names; amounts and units are not translated. Nests under recipe.translations.",
+      "required": [
+        "translation_key",
+        "name",
+        "summary",
+        "steps"
+      ],
+      "x-primaryKey": "translation_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "translations"
+        }
+      ]
+    },
     "source": {
       "type": "object",
       "properties": {
@@ -1319,6 +1472,12 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/recipe_contribution"
+      }
+    },
+    "recipe_translation": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_translation"
       }
     },
     "source": {
