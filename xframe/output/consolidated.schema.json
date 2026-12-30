@@ -94,16 +94,43 @@
         },
         "excluded_animal_products": {
           "type": "array",
-          "description": "Values of ingredient.animal_product this diet excludes: any of beef, pork, lamb, poultry, fish, shellfish, dairy, egg, honey.",
+          "description": "Values of ingredient.animal_product this diet excludes.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "beef",
+              "pork",
+              "lamb",
+              "poultry",
+              "fish",
+              "shellfish",
+              "dairy",
+              "egg",
+              "honey"
+            ]
           }
         },
         "excluded_allergens": {
           "type": "array",
-          "description": "Allergens this diet excludes, by allergen_id.",
+          "description": "Values of ingredient.allergens this diet excludes.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "gluten",
+              "crustaceans",
+              "eggs",
+              "fish",
+              "peanuts",
+              "soy",
+              "milk",
+              "tree_nuts",
+              "celery",
+              "mustard",
+              "sesame",
+              "sulphites",
+              "lupin",
+              "molluscs"
+            ]
           }
         },
         "excludes_alcohol": {
@@ -146,7 +173,7 @@
           "description": "What the allergen covers and common hidden sources."
         }
       },
-      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Ingredients list the allergens they contain; diets list the allergens they exclude.",
+      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Display names and descriptions for the allergen_id values used by ingredient.allergens and diet.excluded_allergens.",
       "required": [
         "allergen_id",
         "name",
@@ -189,9 +216,25 @@
         },
         "allergens": {
           "type": "array",
-          "description": "Declarable allergens the ingredient contains, by allergen_id (the 14 EU allergens). Omit when none.",
+          "description": "Declarable allergens the ingredient contains (the 14 EU allergens; names and descriptions are in the allergen table). Omit when none.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "gluten",
+              "crustaceans",
+              "eggs",
+              "fish",
+              "peanuts",
+              "soy",
+              "milk",
+              "tree_nuts",
+              "celery",
+              "mustard",
+              "sesame",
+              "sulphites",
+              "lupin",
+              "molluscs"
+            ]
           }
         },
         "animal_product": {
@@ -311,7 +354,7 @@
           "description": "What is in season and how cooking changes."
         }
       },
-      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Recipes list the seasons they suit; ingredients list their peak months, so a browser can suggest what is in season.",
+      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Display names and months for the values recipe.seasons uses; ingredients list their peak months, so a browser can suggest what is in season.",
       "required": [
         "season_id",
         "name",
@@ -464,16 +507,33 @@
         },
         "courses": {
           "type": "array",
-          "description": "Where the dish sits in a meal; some dishes serve as more than one course. Values: starter, soup, main, side, dessert, bread, snack, sauce.",
+          "description": "Where the dish sits in a meal; some dishes serve as more than one course.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "starter",
+              "soup",
+              "main",
+              "side",
+              "dessert",
+              "bread",
+              "snack",
+              "sauce"
+            ]
           }
         },
         "seasons": {
           "type": "array",
-          "description": "Seasons the dish is traditionally eaten in or best made in, by season_id ('year_round' when not seasonal).",
+          "description": "Seasons the dish is traditionally eaten in or best made in (temperate Northern Hemisphere), or 'year_round' when not seasonal; the season table holds each season's months.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "spring",
+              "summer",
+              "autumn",
+              "winter",
+              "year_round"
+            ]
           }
         },
         "occasions": {
