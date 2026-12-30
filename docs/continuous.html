@@ -51,7 +51,12 @@ nav button {
   background: none; border: 0; padding: 0 12px; height: 36px; color: var(--soft); border-radius: 4px;
 }
 nav button[aria-pressed=true] { background: var(--accent); color: var(--paper); }
-#sortWrap, #axes, #axes label, #dietWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
+#sortWrap, #axes, #axes label, #dietWrap, #voiceWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
+#likedOnly { all: unset; display: flex; align-items: center; gap: 6px; height: 36px; cursor: pointer; color: var(--soft); white-space: nowrap; }
+#likedOnly svg { width: 24px; height: 24px; }
+#likedOnly path { fill: transparent; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; transition: fill .2s; }
+#likedOnly[aria-pressed=true] { color: var(--ink); }
+#likedOnly:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
 #axes { gap: 14px; }
 #sortWrap[hidden], #axes[hidden], nav button[hidden] { display: none; }
 select, #q {
@@ -113,6 +118,27 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 .title:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .val { font-size: clamp(10.5px, calc(8px + 2.4cqh), 14px); line-height: 1; font-variant-numeric: lining-nums tabular-nums; display: none; }
 .kind, .sum, .mid, .body, .acts, .bar, .badges { display: none; }
+/* Like: a heart, outlined until liked, then filled green with a little beat.
+   In the card's corner once there is room, beside the title in a row when liked or pointed at */
+:root { --heart: #2fbf5b; }
+.like {
+  all: unset; box-sizing: border-box; position: absolute; z-index: 2; right: 2px; top: 50%; translate: 0 -50%;
+  width: clamp(16px, 70cqh, 30px); aspect-ratio: 1; display: none; cursor: pointer;
+}
+.like svg, .heart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.like path, .heart path { fill: transparent; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; transition: fill .2s, stroke .2s; }
+.like { color: var(--on-colour); opacity: .6; }
+.liked .like { display: block; opacity: 1; }
+.liked .like path, .heart[aria-pressed=true] path, #likedOnly[aria-pressed=true] path { fill: var(--heart); stroke: #12602a; }
+.like:hover, .like:focus-visible { opacity: 1; }
+.like:hover svg, .heart:hover svg { scale: 1.12; }
+.like:focus-visible, .heart:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 6px; }
+.beat svg { animation: beat .45s ease-out; }
+@keyframes beat { 0% { scale: 1; } 30% { scale: 1.35; } 60% { scale: .92; } 100% { scale: 1; } }
+@media (prefers-reduced-motion: reduce) { .beat svg { animation: none; } }
+.card.open .like { display: none !important; }
+.liked .head, .card:hover .head, .card.focus .head { padding-right: calc(clamp(16px, 70cqh, 30px) + 8px); }
+.card .acts button.heart, .card.open .acts button.heart { all: unset; box-sizing: border-box; width: 40px; height: 40px; padding: 4px; cursor: pointer; color: var(--on-colour); }
 .showval .val { display: block; }
 /* Sorted value as a bar inside the row: the row fades beyond its value */
 .spectrum .card:not(.focus):not(.open) .bar {
@@ -125,6 +151,8 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 @container card (max-height: 10.5px) { .head { visibility: hidden; } }
 @container card (max-width: 40px) { .head { visibility: hidden; } }
 @container card (min-height: 29px) { .title { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; } }
+@container card (max-height: 15px) { .liked .like { display: none; } }
+@container card (min-height: 22px) and (min-width: 96px) { .card:hover .like, .card.focus .like { display: block; } }
 @container card (min-height: 22px) and (min-width: 96px) and (max-height: 83.9px) {
   .pic { display: block; } .head { padding-left: calc(100cqh * 1.0 + clamp(6px, 2.4cqw, 12px)); }
 }
@@ -135,6 +163,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .head { position: relative; }
   .title { font-family: var(--serif); }
   .in { justify-content: flex-end; }
+  .like { display: block; top: 8px; right: 8px; translate: none; width: 34px; opacity: 1; color: #fff; filter: drop-shadow(0 1px 3px rgb(0 0 0 / .6)); }
 }
 @container card (min-height: 84px) {
   .head { height: auto; padding-top: clamp(8px, 4cqh, 26px); align-items: start; }
@@ -153,7 +182,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 }
 .badges span { font-size: 11.5px; line-height: 1; padding: 4px 7px; border-radius: 99px; background: rgb(255 255 255 / .2); backdrop-filter: blur(4px); text-shadow: none; }
 @container card (min-height: 400px) {
-  .mid, .pic, .shade, .tint { display: none; }
+  .mid, .pic, .shade, .tint, .like, .liked .like { display: none; }
   .in { color: var(--on-colour); text-shadow: none; justify-content: flex-start; background: var(--c); }
   .sum { display: block; margin-bottom: 18px; font-size: clamp(17px, calc(12px + .62cqw), 23px); max-width: 64ch; }
   .acts { display: flex; gap: 8px; grid-column: 1 / -1; margin-bottom: 14px; }
@@ -164,6 +193,10 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   height: 36px; padding: 0 14px; border: 1px solid currentColor; border-radius: 4px; background: none;
 }
 .acts button:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+.acts [data-act=read][aria-pressed=true] { background: color-mix(in srgb, currentColor 16%, transparent); }
+.acts .say { align-self: center; font-size: 13px; opacity: .85; }
+.acts .say:empty { display: none; }
+.cols li.reading, .cols h3.reading, .serves.reading { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 4px; }
 .mid p { margin: 0; }
 .mid .links { display: flex; flex-wrap: wrap; gap: 2px 12px; max-height: 60px; overflow: hidden; margin-top: 3px; }
 .mid .links button { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; line-height: 20px; }
@@ -227,7 +260,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .card.open .kind { display: block; }
   .card.open .title { font-size: 26px; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
   .card.open .sum, .card.open .mid { display: none; }
-  .card.open .acts { display: flex; gap: 8px; margin: 0 0 10px; }
+  .card.open .acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
   .card.open .acts button { height: 40px; padding: 0 12px; white-space: nowrap; }
   .card.open .acts [data-act=mini] { display: block; margin-left: auto; }
   .card.open .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--paper); color: var(--ink); font-size: 18px; line-height: 1.5; }
@@ -236,7 +269,8 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .mini .card.open .head { display: flex; align-items: center; gap: 10px; padding: 4px 16px; }
   .mini .card.open .title { order: -1; flex: 1; font-size: 16px; line-height: 1.15; padding: 0; -webkit-line-clamp: 2; }
   .mini .card.open .kind, .mini .card.open [data-act=orbit] { display: none; }
-  .mini .card.open .acts { margin: 0; }
+  .mini .card.open .acts { margin: 0; flex-wrap: nowrap; }
+  .mini .card.open .acts .say { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
 </style>
@@ -265,6 +299,8 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
     <label>Across <select id="across"></select></label>
   </span>
   <label id="dietWrap">Diet <select id="diet"><option value="">Any</option></select></label>
+  <label id="voiceWrap" title="Voice for Read out, remembered in this browser">Voice <select id="voice"></select></label>
+  <button id="likedOnly" aria-pressed="false" title="Show only the recipes you liked in this browser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg>Liked <span id="likedCount"></span></button>
   <div id="find">
     <span id="count" role="status"></span>
     <input id="q" type="search" placeholder="Dish, ingredient, cuisine, occasion" aria-label="Search" autocomplete="off">
@@ -288,6 +324,74 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   <a id="bgcredit" href="https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg" target="_blank" rel="noopener" title="Background photo: Romanesco by Richard Bartz, CC BY-SA 2.5, via Wikimedia Commons">Background: Richard Bartz, CC BY-SA 2.5</a>
   <a id="src" href="https://github.com/exergy-connect/cooking#readme">About the data</a>
 </footer>
+<script type="text/plain" id="piper-worker">
+// Read-out worker, started from this text as a module Web Worker. It loads piper-wasm (the Zig Piper
+// voice and its eSpeak NG phonemizer) from the piper-wasm site and turns plain text into PCM, one
+// sentence at a time, so playback starts after the first sentence.
+let piper, espeak;
+let queue = Promise.resolve();
+self.onmessage = ({ data }) => { queue = queue.then(() => handle(data)); };
+
+async function handle(m) {
+  try {
+    if (m.type === 'load') { await load(m.base, m.voice); self.postMessage({ type: 'ready' }); return; }
+    if (!piper) throw new Error('No voice is loaded');
+    let seed = 42n;
+    for (const sentence of sentences(m.text))
+      for (const pcm of say(sentence, seed++)) self.postMessage({ type: 'chunk', id: m.id, pcm, sampleRate: piper.sampleRate }, [pcm.buffer]);
+    self.postMessage({ type: 'done', id: m.id });
+  } catch (err) {
+    self.postMessage({ type: 'error', id: m.id, error: err.message || String(err) });
+  }
+}
+
+async function load(base, voice) {
+  const get = async path => {
+    const r = await fetch(new URL(path, base));
+    if (!r.ok) throw new Error(`Could not fetch ${path} (HTTP ${r.status})`);
+    return r.arrayBuffer();
+  };
+  const [{ createPiper }, wasm, weights] = await Promise.all([import(new URL('piper.mjs', base).href), get('piper.wasm'), get('voices/' + voice)]);
+  piper = await createPiper(wasm, weights);
+  if (!piper.espeakVoice) throw new Error('This voice cannot read plain text');
+  const { createEspeak } = await import(new URL('spellophone/dist/browser.js', base).href);
+  espeak = await createEspeak({ dataUrl: new URL('spellophone/espeak-ng-data/', base).href });
+  await espeak.loadVoice(piper.espeakVoice);
+}
+
+function sentences(text) {
+  const out = [];
+  for (const { segment } of new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text)) if (segment.trim()) out.push(segment.trim());
+  return out;
+}
+
+function ipa(text) {
+  return espeak.phonemes(text).replace(/\([a-z]{2,3}(?:-[a-z0-9]+)*\)/g, '').replace(/\s+/g, ' ').trim() + (text.match(/[.!?]+$/u)?.[0] ?? '');
+}
+
+// One voice call holds about nine seconds of speech. A longer sentence is split at the clause
+// break, or failing that the space, nearest its middle, and each half is spoken in turn.
+function say(text, seed) {
+  const phonemes = ipa(text);
+  if (!phonemes.replace(/[.!?]/g, '')) return [];
+  try {
+    return [piper.speak(phonemes, seed, 1)];
+  } catch (err) {
+    const cut = split(text);
+    if (!cut || !/limit|buffer/.test(err.message)) throw err;
+    return [...say(cut[0], seed), ...say(cut[1], seed)];
+  }
+}
+function split(text) {
+  const mid = text.length / 2;
+  for (const re of [/[,;:]\s/g, /\s/g]) {
+    let best = -1;
+    for (const m of text.matchAll(re)) if (best < 0 || Math.abs(m.index - mid) < Math.abs(best - mid)) best = m.index;
+    if (best > 0) return [text.slice(0, best + 1).trim(), text.slice(best + 1).trim()];
+  }
+  return null;
+}
+</script>
 <!-- The workflow writes the recipes to data/ when it publishes. In a checkout there is no data/, so it falls back to the consolidator's own output. -->
 <script src="data/consolidated_data.js"></script>
 <script>if (typeof getConsolidatedData !== 'function') document.write('<script src="../xframe/output/consolidated_data.js"><\/script>');</script>
@@ -322,7 +426,10 @@ const thumb = (url, w) => { const m = /^(https:\/\/upload\.wikimedia\.org\/wikip
 const pic = (img, w, cls = 'pic') => img ? `<img class="${cls}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(thumb(img.url, w))}" data-orig="${esc(img.url)}">` : '';
 
 let nodes = [], byId = new Map(), schemes = [], axes = [], W = 0, H = 0, world = { w: 0, h: 0 }, decor = {}, D = {};
-let view = 'timeline', sort = 'year', centre = null, query = '', diet = '';
+let view = 'timeline', sort = 'year', centre = null, query = '', diet = '', likedOnly = false;
+/* Likes stay in this browser only */
+let liked = new Set();
+try { liked = new Set(JSON.parse(localStorage.getItem('liked') || '[]').filter(x => typeof x === 'string')); } catch { /* storage blocked or unreadable */ }
 let focus = null, pinned = false, immersed = null, last = null;
 const cam = { z: 1, x: 0, y: 0, tz: 1, tx: 0, ty: 0 };
 
@@ -411,6 +518,7 @@ const label = f => `${f.code || ''} ${f.name}`.trim();
 const top = f => { while (f?.up) f = f.up; return f; };
 const homes = n => schemes.filter(s => n.home?.[s.scheme_id]).map(s => [s, n.home[s.scheme_id]]);
 const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg>';
 const DIET_BADGES = ['vegan', 'vegetarian', 'gluten_free', 'dairy_free'];
 function midText(n) {
   const s = n.raw.serving || {};
@@ -423,16 +531,33 @@ function makeCard(n) {
   el.style.setProperty('--c', n.colour);
   const badges = list(n.raw.diets).filter(x => DIET_BADGES.includes(x)).map(x => `<span>${esc(D.diet[x]?.name || x)}</span>`).join('');
   el.innerHTML = `${pic(n.img, 500)}<div class="shade"></div><div class="tint"></div><div class="bar"></div><div class="in"><div class="head">
-      <div class="acts"><button data-act="close">Zoom out</button><button data-act="orbit">Show in orbit</button><button data-act="mini"></button></div>
+      <div class="acts"><button data-act="close">Zoom out</button><button data-act="orbit">Show in orbit</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">Read out</button><span class="say" role="status"></span><button data-act="mini"></button></div>
       <div class="kind">${esc(n.group)} · ${esc(when(n.raw.origin || {}))}</div>
       <button class="title" tabindex="-1">${esc(n.name)}</button><span class="val"></span></div>
     <p class="sum">${esc(n.summary)}</p>
     <div class="mid"><p>${esc(midText(n))}</p>${badges ? `<div class="badges">${badges}</div>` : ''}</div>
-    <div class="body"></div></div>`;
+    <div class="body"></div></div><button class="like" data-act="like" aria-pressed="false" aria-label="Like ${esc(n.name)}" tabindex="-1">${HEART}</button>`;
   for (const img of el.querySelectorAll('img[data-orig]')) img.addEventListener('error', () => { if (img.src !== img.dataset.orig) img.src = img.dataset.orig; }, { once: true });
-  n.el = el; n.title = el.querySelector('.title'); n.valEl = el.querySelector('.val'); n.body = el.querySelector('.body');
+  n.el = el; showLike(n); n.title = el.querySelector('.title'); n.valEl = el.querySelector('.val'); n.body = el.querySelector('.body');
   n.title.addEventListener('focus', () => { if (n.title.matches(':focus-visible') && !immersed) setFocus(n, true); });
   stage.append(el);
+}
+function showLike(n) {
+  const on = liked.has(n.id);
+  n.el.classList.toggle('liked', on);
+  for (const b of n.el.querySelectorAll('[data-act=like]')) {
+    b.setAttribute('aria-pressed', on);
+    b.setAttribute('aria-label', `${on ? 'Unlike' : 'Like'} ${n.name}`);
+    b.title = on ? 'Liked: click to unlike' : 'Like';
+  }
+}
+function countLiked() { $('likedCount').textContent = liked.size ? `(${liked.size})` : ''; }
+function like(n) {
+  if (liked.has(n.id)) liked.delete(n.id); else liked.add(n.id);
+  try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
+  showLike(n); countLiked();
+  if (liked.has(n.id)) for (const b of n.el.querySelectorAll('[data-act=like]')) { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); }
+  if (likedOnly) search($('q').value);
 }
 const goBtn = (n, note) => `<button class="go" data-go="${esc(n.id)}"><i style="--c:${n.colour}"></i><span>${esc(n.name)}</span>${note ? `<small>${esc(note)}</small>` : ''}</button>`;
 const section = (title, items, extra = '') => items.length ? `<section><h2>${title}</h2>${extra}<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul></section>` : '';
@@ -450,11 +575,13 @@ function amount(l, k) {
   const name = UNIT[u] ?? u, many = u === 'clove' && q > 1 ? 'cloves' : u === 'pinch' && q > 1 ? 'pinches' : name;
   return `${nice}${many ? (['g', 'kg', 'ml', 'l'].includes(u) ? ' ' : ' ') + many : ''}`;
 }
-function ingredients(n) {
-  const sv = n.raw.serving || {}, k = (n.serves || sv.servings) / sv.servings;
+function groupsOf(n) {
   const groups = [];
   for (const l of n.ings) { const g = l.group || ''; let G = groups.find(x => x.g === g); if (!G) groups.push(G = { g, ls: [] }); G.ls.push(l); }
-  groups.sort((a, b) => !!a.g - !!b.g); // the main list first, then its parts under their headings
+  return groups.sort((a, b) => !!a.g - !!b.g); // the main list first, then its parts under their headings
+}
+function ingredients(n) {
+  const sv = n.raw.serving || {}, k = (n.serves || sv.servings) / sv.servings, groups = groupsOf(n);
   const line = l => `<li><span class="qty">${esc(amount(l, k))}</span><span>${esc(l.ing.name)}${l.preparation ? `<small>${esc(l.preparation)}</small>` : ''}${l.optional ? '<small>Optional</small>' : ''}</span></li>`;
   return `<div class="serves"><button data-act="less" aria-label="Fewer servings">−</button><span>Serves <b>${n.serves || sv.servings}</b></span><button data-act="more" aria-label="More servings">+</button></div>` +
     groups.map(G => (G.g ? `<h3>${esc(words(G.g))}</h3>` : '') + `<ul class="ing">${G.ls.map(line).join('')}</ul>`).join('');
@@ -665,7 +792,7 @@ function setFocus(n, pin = false) {
 function mark() {
   const near = focus && new Set(focus.links.map(l => l.to)), lead = focus || last || nodes[0];
   for (const n of nodes) {
-    n.off = (!!query && !n.search.includes(query)) || (!!diet && !list(n.raw.diets).includes(diet));
+    n.off = (!!query && !n.search.includes(query)) || (!!diet && !list(n.raw.diets).includes(diet)) || (likedOnly && !liked.has(n.id));
     n.el.classList.toggle('focus', n === focus);
     n.el.classList.toggle('dim', !!focus && n !== focus && !near.has(n) && !n.off);
     n.el.classList.toggle('off', n.off && n !== focus);
@@ -939,6 +1066,8 @@ stage.addEventListener('click', e => {
   if (act === 'close') return close();
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
   if (act === 'mini') return minimize(!document.body.classList.contains('mini'));
+  if (act === 'read') return reading?.n === n ? stopReading() : readOut(n);
+  if (act === 'like' && n) return like(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
   if (e.target.closest('a')) return;
   if (!n) { immersed ? close() : setFocus(null); return; }
@@ -1020,10 +1149,12 @@ function search(s) {
   query = s.trim().toLowerCase().replace(/[–—]/g, '-'); // a typed hyphen also finds a dash
   mark(); wake(); sync();
   const hits = nodes.filter(n => !n.off).length;
-  $('count').textContent = query || diet ? (hits ? plural(hits, 'match', 'matches') : 'No matches') : '';
+  $('count').textContent = query || diet || likedOnly ? (hits ? plural(hits, 'match', 'matches') : likedOnly && !liked.size ? 'No liked recipes yet' : 'No matches') : '';
 }
 $('q').addEventListener('input', e => search(e.target.value));
 $('diet').onchange = e => { diet = e.target.value; search($('q').value); };
+function showLikedOnly(on) { likedOnly = on; $('likedOnly').setAttribute('aria-pressed', on); }
+$('likedOnly').onclick = () => { showLikedOnly(!likedOnly); search($('q').value); };
 $('q').addEventListener('keydown', e => {
   if (e.key !== 'Enter' || !query) return;
   const hits = nodes.filter(n => !n.off), n = hits[(hits.indexOf(focus) + 1) % hits.length];
@@ -1038,6 +1169,7 @@ const address = () => {
   if (sort !== 'year') p.set('sort', sort);
   if (query) p.set('q', query);
   if (diet) p.set('diet', diet);
+  if (likedOnly) p.set('liked', '1');
   if (view === 'orbit' && centre) p.set('centre', centre.id);
   if (view === 'map' && axes[0] !== schemes[0]) p.set('down', axes[0].scheme_id);
   if (view === 'map' && axes[1] !== schemes.at(-1)) p.set('across', axes[1].scheme_id);
@@ -1060,6 +1192,7 @@ function fromAddress() {
   $('sort').value = sort;
   centre = byId.get(p.get('centre')) || centre;
   diet = D.diet[p.get('diet')] ? p.get('diet') : ''; $('diet').value = diet;
+  showLikedOnly(p.get('liked') === '1');
   $('q').value = p.get('q') || ''; search($('q').value);
   arrange();
   const n = byId.get(p.get('open'));
@@ -1068,18 +1201,361 @@ function fromAddress() {
 }
 addEventListener('popstate', () => nodes.length && fromAddress());
 
+/* ================= Read out, with piper-wasm ================= */
+// Speech runs locally in the browser with piper-wasm (https://github.com/exergy-connect/piper-wasm), loaded
+// from its GitHub Pages site, which is the same host as this site's. Voices are that site's voices/index.json.
+const PIPER = 'https://exergy-connect.github.io/piper-wasm/';
+const NICCI = 'piper-en_US-nikki-cain-medium.gguf';  // Nikki Cain, called Nicci here: the default voice
+const VOICE_KEY = 'voice';
+const VOICE_NAMES = { 'nikki-cain': 'Nicci', ljspeech: 'LJSpeech', mls_1840: 'MLS 1840', siwis: 'Siwis', paola: 'Paola', serena: 'Serena' };
+const describeVoice = file => {
+  const m = /^piper-([a-z]{2,3})_([A-Z]{2})-(.+)-(x_low|low|medium|high)\.gguf$/.exec(file);
+  if (!m) return null;
+  let lang = `${m[1]}-${m[2]}`;
+  try { lang = new Intl.DisplayNames(['en'], { type: 'language', style: 'short' }).of(lang); } catch { /* keep the tag */ }
+  const name = VOICE_NAMES[m[3]] || words(m[3].replace(/[-_]/g, ' '));
+  return { file, label: `${name}, ${lang}${m[4] === 'medium' ? '' : ', ' + words(m[4]).toLowerCase() + ' quality'}` };
+};
+const storedVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch { return ''; } };
+function voiceMenu(files) {
+  const sel = $('voice'), keep = sel.value || storedVoice() || NICCI;
+  const voices = files.map(describeVoice).filter(Boolean);
+  if (!voices.some(v => v.file === NICCI)) voices.unshift(describeVoice(NICCI));
+  sel.replaceChildren(...voices.map(v => new Option(v.label, v.file)));
+  sel.value = voices.some(v => v.file === keep) ? keep : NICCI;
+}
+async function loadVoices() {
+  voiceMenu([storedVoice() || NICCI]);
+  try {
+    const r = await fetch(PIPER + 'voices/index.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const files = await r.json();
+    if (Array.isArray(files)) voiceMenu(files.filter(f => typeof f === 'string'));
+  } catch (err) { console.warn('Read out: could not list the piper-wasm voices, offering Nicci only.', err); }
+}
+
+// Spoken, not printed: whole words for units and fractions, so the voice does not spell "tbsp"
+const SAY_UNIT = { g: ['gram', 'grams'], kg: ['kilogram', 'kilograms'], ml: ['millilitre', 'millilitres'], l: ['litre', 'litres'],
+  tsp: ['teaspoon', 'teaspoons'], tbsp: ['tablespoon', 'tablespoons'], clove: ['clove', 'cloves'], cloves: ['clove', 'cloves'], pinch: ['pinch', 'pinches'], pinches: ['pinch', 'pinches'] };
+const FRACTION = { '¼': [.25, 'a quarter', 'a quarter'], '½': [.5, 'half', 'a half'], '¾': [.75, 'three quarters', 'three quarters'] };
+const spokenText = t => String(t || '')
+  .replace(/(\d)\s*[–—-]\s*(\d)/g, '$1 to $2')
+  .replace(/\s*°\s*C\b/g, ' degrees Celsius').replace(/\s*°\s*F\b/g, ' degrees Fahrenheit')
+  .replace(/(\d+(?:\.\d+)?)\s*(cm|mm|g|kg|ml|l|tsp|tbsp|min)\b/g, (_, d, u) => {
+    const w = { cm: ['centimetre', 'centimetres'], mm: ['millimetre', 'millimetres'], min: ['minute', 'minutes'] }[u] || SAY_UNIT[u];
+    return `${d} ${w[d === '1' ? 0 : 1]}`;
+  });
+function spokenIngredient(l, k) {
+  const name = l.ing.name, a = amount(l, k);
+  let s;
+  if (a === 'to taste') s = `${name}, to taste`;
+  else {
+    const [, num, frac, unit = ''] = /^(\d+(?:\.\d+)?)?([¼½¾])?\s*(.*)$/.exec(a);
+    const whole = num ? Number(num) : 0, f = FRACTION[frac], value = whole + (f ? f[0] : 0), u = SAY_UNIT[unit];
+    const qty = whole && f ? `${num} and ${f[2]}` : f ? f[1] : num;
+    if (!u) s = whole ? `${qty} ${name}` : `${name}, ${qty}`;
+    else s = !whole && f ? `${f[0] === .5 ? 'half a' : f[1] + ' of a'} ${u[0]} of ${name}` : `${qty} ${u[value === 1 ? 0 : 1]} ${name}`;
+  }
+  return s + (l.preparation ? `, ${l.preparation}` : '') + (l.optional ? ', optional' : '') + '.';
+}
+// What Read out says, in page order, each part with the element to mark while it is spoken
+function script(n) {
+  fillBody(n);
+  const r = n.raw, sv = r.serving || {}, serves = n.serves || sv.servings, k = serves / sv.servings, b = n.body;
+  const out = [{ text: n.name + '.' }];
+  if (n.summary) out.push({ text: n.summary });
+  out.push({ text: `Ingredients, for ${serves} ${serves === 1 ? 'serving' : 'servings'}.`, el: b.querySelector('.serves') });
+  const lis = [...b.querySelectorAll('.ing li')], heads = [...b.querySelectorAll('.ingwrap h3')];
+  let i = 0, h = 0;
+  for (const G of groupsOf(n)) {
+    if (G.g) out.push({ text: words(G.g) + '.', el: heads[h++] });
+    for (const l of G.ls) out.push({ text: spokenIngredient(l, k), el: lis[i++] });
+  }
+  const steps = [...b.querySelectorAll('.steps li')];
+  out.push({ text: 'Method.' });
+  list(r.steps).forEach((s, j) => out.push({ text: `Step ${j + 1}. ${s.instruction}`, el: steps[j] }));
+  return out.map(p => ({ ...p, text: spokenText(p.text) }));
+}
+
+let reading = null, speech = null, audio = null, job = 0;
+const GAP = .35; // seconds of silence between parts
+function speechWorker(voice) {          // one worker per voice; a new voice starts a fresh one
+  if (speech?.voice === voice) return speech;
+  if (speech) { for (const w of speech.waits.values()) w.no(new Error('The voice changed')); drop(speech); }
+  const src = URL.createObjectURL(new Blob([$('piper-worker').textContent], { type: 'text/javascript' }));
+  const worker = new Worker(src, { type: 'module' });
+  URL.revokeObjectURL(src);
+  const s = { voice, worker, waits: new Map() };
+  s.ready = new Promise((ok, no) => s.waits.set('load', { ok, no }));
+  s.ready.catch(() => {});
+  worker.onmessage = ({ data }) => {
+    if (data.type === 'ready') return s.waits.get('load')?.ok();
+    const w = s.waits.get(data.id ?? 'load');
+    if (data.type === 'chunk') return w?.chunk(data);
+    if (data.type === 'error' && !data.id) { s.waits.get('load')?.no(new Error(data.error)); return drop(s); }
+    s.waits.delete(data.id);
+    data.type === 'done' ? w?.ok() : w?.no(new Error(data.error));
+  };
+  worker.onerror = e => { e.preventDefault(); for (const w of s.waits.values()) w.no(new Error('The voice could not start in this browser')); drop(s); };
+  worker.postMessage({ type: 'load', base: PIPER, voice });
+  return speech = s;
+}
+function drop(s) { s.worker.terminate(); if (speech === s) speech = null; }
+function speak(s, text, chunk) {
+  const id = ++job;
+  return new Promise((ok, no) => { s.waits.set(id, { ok, no, chunk }); s.worker.postMessage({ id, text }); });
+}
+
+function readState(n, on, say = '') {
+  const b = n.el.querySelector('[data-act=read]');
+  b.textContent = on ? 'Stop' : 'Read out'; b.setAttribute('aria-pressed', on);
+  n.el.querySelector('.say').textContent = say;
+}
+function markReading(el) {
+  for (const x of document.querySelectorAll('.reading')) x.classList.remove('reading');
+  if (!el) return;
+  el.classList.add('reading');
+  if (isOpen() && immersed?.body.contains(el)) el.scrollIntoView({ block: 'nearest', behavior: reduced.matches ? 'auto' : 'smooth' });
+}
+function stopReading() {
+  if (!reading) return;
+  const r = reading; reading = null;
+  r.stopped = true;
+  for (const src of r.sources) try { src.stop(); } catch { /* already over */ }
+  for (const t of r.timers) clearTimeout(t);
+  markReading(null); readState(r.n, false);
+}
+async function readOut(n, from = 0) {
+  stopReading();
+  const voice = $('voice').value || NICCI, parts = script(n).slice(from);
+  // Created on the press so the browser lets it play
+  audio ??= new (window.AudioContext || window.webkitAudioContext)();
+  audio.resume().catch(() => {});
+  const r = reading = { n, voice, sources: [], timers: [], at: 0, part: from };
+  readState(n, true, speech?.voice === voice ? '' : 'Loading the voice…');
+  const later = (sec, f) => r.timers.push(setTimeout(() => !r.stopped && f(), Math.max(0, sec - audio.currentTime) * 1000));
+  try {
+    const s = speechWorker(voice);
+    await s.ready;
+    for (const [i, p] of parts.entries()) {
+      if (r.stopped) return;
+      let first = true;
+      await speak(s, p.text, ({ pcm, sampleRate }) => {
+        if (r.stopped) return;
+        if (audio.state !== 'running') audio.resume().catch(() => {});
+        const buf = audio.createBuffer(1, pcm.length, sampleRate);
+        buf.getChannelData(0).set(pcm);
+        const src = audio.createBufferSource();
+        src.buffer = buf; src.connect(audio.destination);
+        const at = Math.max(audio.currentTime + .05, r.at);
+        src.start(at); r.sources.push(src);
+        src.onended = () => r.sources.splice(r.sources.indexOf(src), 1);
+        r.at = at + buf.duration + .12;
+        if (first) { first = false; later(at, () => { r.part = from + i; markReading(p.el); readState(n, true); }); }
+      });
+      r.at += GAP;
+    }
+    later(r.at, () => { if (reading === r) { reading = null; markReading(null); readState(n, false); } });
+  } catch (err) {
+    if (r.stopped) return;
+    console.error(err);
+    stopReading(); readState(n, false, 'Could not read out: ' + err.message);
+  }
+}
+$('voice').addEventListener('change', e => {
+  try { localStorage.setItem(VOICE_KEY, e.target.value); } catch { /* storage blocked */ }
+  if (reading) readOut(reading.n, reading.part); // carry on in the new voice
+});
+
+/* ================= Agents: every control as a WebMCP tool (document.modelContext) ================= */
+// The tools drive the same functions as the buttons, menus and keys, so a person watching sees what an agent does.
+// Recipe text is the collection's own, but contributors write parts of it: read-only results say so with untrustedContentHint.
+const SORTS = { year: 'First recorded', time: 'Total time', ingredients: 'Ingredients', portion: 'Portion size', diets: 'Diets it suits' };
+const recipeArg = { type: 'string', description: 'A recipe_id, as find_recipes or get_page_state give it (e.g. "paella-valenciana").' };
+const pageUrl = n => { const p = new URLSearchParams({ open: n.id }); return location.href.split(/[?#]/)[0] + '?' + p; };
+const brief = n => {
+  const sv = n.raw.serving || {};
+  return { recipe_id: n.id, name: n.name, cuisine: n.group, first_recorded: when(n.raw.origin || {}), summary: n.summary,
+    total_minutes: total(sv), servings: sv.servings, difficulty: sv.difficulty, courses: list(n.raw.courses), seasons: list(n.raw.seasons),
+    diets: list(n.raw.diets), liked: liked.has(n.id), shown: !n.off, url: pageUrl(n) };
+};
+function recipeOf(id) {
+  const n = byId.get(String(id ?? ''));
+  if (!n) throw new Error(`No recipe "${id}". Call find_recipes for recipe ids.`);
+  return n;
+}
+function pageState() {
+  const shown = nodes.filter(n => !n.off);
+  return {
+    view, views: VIEWS, sort, sorts: SORTS,
+    map_axes: { down: axes[0]?.scheme_id, across: axes[1]?.scheme_id }, map_facets: Object.fromEntries(schemes.map(s => [s.scheme_id, s.short_name])),
+    orbit_centre: view === 'orbit' ? (centre || focus || last || nodes[0])?.id : null,
+    search: query, diet: diet || null, diets: Object.fromEntries(Object.values(D.diet).map(d => [d.diet_id, d.name])),
+    occasions: Object.fromEntries(Object.entries(D.occasion).map(([id, o]) => [id, o.name])), allergens: Object.fromEntries(Object.entries(D.allergen).map(([id, x]) => [id, x.name])),
+    liked_only: likedOnly, liked: [...liked],
+    open_recipe: isOpen() ? immersed.id : null, open_servings: isOpen() ? (immersed.serves || immersed.raw.serving?.servings) : null,
+    focused_recipe: focus?.id || null, zoom: Math.round(cam.tz * 100) / 100,
+    reading: reading ? reading.n.id : null, voice: $('voice').value || null, voices: Object.fromEntries([...$('voice').options].map(o => [o.value, o.text])),
+    shown_count: shown.length, total_count: nodes.length, shown: shown.slice(0, 40).map(n => n.id),
+    url: location.href,
+  };
+}
+function findRecipes(a = {}) {
+  const has = (v, x) => !x || list(v).includes(x);
+  const q = String(a.text || '').trim().toLowerCase().replace(/[–—]/g, '-');
+  const ing = String(a.ingredient || '').trim().toLowerCase();
+  let hits = nodes.filter(n => (!q || n.search.includes(q)) && has(n.raw.diets, a.diet) && (!a.liked_only || liked.has(n.id))
+    && has(n.raw.courses, a.course) && (!a.season || list(n.raw.seasons).includes(a.season) || list(n.raw.seasons).includes('year_round'))
+    && has(n.raw.occasions, a.occasion)
+    && (!a.cuisine || [n.cuisine.cuisine_id, n.cuisine.name, n.group, n.root?.cuisine_id].some(c => String(c || '').toLowerCase() === String(a.cuisine).toLowerCase()))
+    && (!ing || n.ings.some(l => l.ingredient_id === ing || l.ing.name.toLowerCase().includes(ing)))
+    && (a.max_minutes == null || total(n.raw.serving || {}) <= a.max_minutes)
+    && (!a.exclude_allergens || !list(a.exclude_allergens).some(x => n.allergens.includes(x))));
+  if (a.sort && SORTS[a.sort]) { const s = sort; sort = a.sort; hits = sorted().filter(n => hits.includes(n)); sort = s; }
+  const limit = clamp(Math.floor(a.limit ?? 20), 1, nodes.length);
+  return { count: hits.length, recipes: hits.slice(0, limit).map(brief) };
+}
+function recipeText(n, servings) {
+  const r = n.raw, o = r.origin || {}, sv = r.serving || {}, serves = clamp(Math.round(servings || n.serves || sv.servings), 1, 50), k = serves / sv.servings;
+  const src = id => D.source[id] && { title: D.source[id].title, url: D.source[id].link?.url || null, verified: D.source[id].verified !== false };
+  return {
+    ...brief(n), native_names: list(r.native_names),
+    origin: { place: o.place, first_recorded: when(o), year: o.year ?? null, precision: o.year_precision, disputed: !!o.disputed, note: o.note,
+      story: o.story || null, first_record: r.first_record ? src(r.first_record) : null, historic_reconstruction: !!o.historic_reconstruction },
+    serves, portion: { grams: sv.portion_g, note: sv.portion_note || null }, minutes: { prep: sv.prep_minutes, cook: sv.cook_minutes, rest: sv.rest_minutes || 0 },
+    ingredients: n.ings.map(l => ({ amount: amount(l, k), ingredient: l.ing.name, preparation: l.preparation || null, group: l.group || null, optional: !!l.optional })),
+    steps: list(r.steps).map(s => ({ step: s.step_key?.step, instruction: s.instruction, minutes: s.minutes ?? null })),
+    allergens: n.allergens.map(a => D.allergen[a]?.name || a), techniques: list(r.techniques),
+    adapting: list(r.dietary_notes).map(d => ({ diet: D.diet[d.note_key.diet_id]?.name || d.note_key.diet_id, note: d.note })),
+    occasions: list(r.occasions).map(x => D.occasion[x]?.name || x),
+    wine: list(r.wine_pairings).map(w => ({ style: D.wine[w.pairing_key.wine_style_id]?.name || w.pairing_key.wine_style_id, basis: w.basis, why: w.rationale })),
+    without_alcohol: list(r.alcohol_free_pairings),
+    linked: n.links.map(l => ({ recipe_id: l.to.id, name: l.to.name, relation: l.rel.replace(/:$/, '') })),
+    shares_ingredients: n.kin.map(x => ({ recipe_id: x.to.id, name: x.to.name, via: x.via })),
+    photo: n.img ? { caption: n.img.caption, author: n.img.author, license: n.img.license, page: n.img.page } : null,
+    sources: list(r.sources).map(src).filter(Boolean),
+    contributions: list(r.contributions).map(c => ({ contributor: c.contributor || 'anonymous', date: c.date, change: c.change, note: c.note || null })),
+    note: 'Quantities, method, portions and pairings are this collection\'s own suggestions; origin claims come from the sources. Diet advice is general kitchen guidance, not medical advice.',
+  };
+}
+const after = then => { then(); sync(); return pageState(); };
+const TOOLS = [
+  { name: 'get_page_state', description: 'What the recipe browser shows now: the view, sort, map axes, search, diet and liked filters, the open recipe and the recipes shown, with every value each control accepts.',
+    inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true }, run: pageState },
+  { name: 'find_recipes', description: 'Look up recipes without changing the page. All criteria are optional and combine; a season also matches year-round dishes.',
+    inputSchema: { type: 'object', properties: {
+      text: { type: 'string', description: 'Words to find in the name, cuisine, ingredients, occasions, techniques, diets or wines, as the search box does.' },
+      diet: { type: 'string', description: 'A diet_id from get_page_state "diets", e.g. "vegan" or "gluten_free".' },
+      cuisine: { type: 'string', description: 'A cuisine name or id, e.g. "Italian" or "japanese".' },
+      ingredient: { type: 'string', description: 'An ingredient name or id the recipe must use, e.g. "saffron".' },
+      course: { type: 'string', enum: ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce'] },
+      season: { type: 'string', enum: ['spring', 'summer', 'autumn', 'winter', 'year_round'] },
+      occasion: { type: 'string', description: 'An occasion_id, from get_page_state "occasions", e.g. "lunar-new-year" or "weeknight-dinner".' },
+      max_minutes: { type: 'integer', minimum: 0, description: 'Most preparation plus cooking time, in minutes.' },
+      exclude_allergens: { type: 'array', items: { type: 'string' }, description: 'Allergen ids from get_page_state "allergens" to leave out, e.g. ["gluten", "milk"].' },
+      liked_only: { type: 'boolean', description: 'Only recipes liked in this browser.' },
+      sort: { type: 'string', enum: Object.keys(SORTS) },
+      limit: { type: 'integer', minimum: 1, description: 'Most recipes to return (default 20).' } } },
+    annotations: { readOnlyHint: true, untrustedContentHint: true }, run: findRecipes },
+  { name: 'get_recipe', description: 'A whole recipe: ingredients scaled to the servings asked for, method, times, origin and its story, diets and allergens, how to adapt it, drinks, linked dishes, photo credit, sources and contributors. Does not change the page.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, servings: { type: 'integer', minimum: 1, maximum: 50, description: 'Scale the ingredients for this many (default: as written).' } }, required: ['recipe_id'] },
+    annotations: { readOnlyHint: true, untrustedContentHint: true }, run: a => recipeText(recipeOf(a.recipe_id), a.servings) },
+  { name: 'set_view', description: 'Switch the view, as the tabs do: timeline (lanes by region, coloured by age), orbit (dishes around a centre), grid, spectrum (a sorted list) or map (two facets crossed). Sort applies to grid and spectrum; down and across to map; centre to orbit.',
+    inputSchema: { type: 'object', properties: { view: { type: 'string', enum: VIEWS }, sort: { type: 'string', enum: Object.keys(SORTS) },
+      down: { type: 'string', description: 'Map facet down the side, from get_page_state "map_facets", e.g. "region".' }, across: { type: 'string', description: 'Map facet across the top, e.g. "season".' },
+      centre: { ...recipeArg, description: 'Orbit around this recipe_id.' } }, required: ['view'] },
+    run: a => after(() => {
+      if (a.sort) { if (!SORTS[a.sort]) throw new Error(`Unknown sort "${a.sort}".`); sort = a.sort; $('sort').value = sort; }
+      for (const [k, i] of [['down', 0], ['across', 1]]) if (a[k]) {
+        const s = schemes.find(s => s.scheme_id === a[k]); if (!s) throw new Error(`Unknown map facet "${a[k]}".`);
+        if (s === axes[1 - i]) axes.reverse(); else axes[i] = s;
+      }
+      if (axes[0] === axes[1]) axes = [schemes[0], schemes.at(-1)];
+      $('down').value = axes[0].scheme_id; $('across').value = axes[1].scheme_id;
+      const middle = a.centre ? recipeOf(a.centre) : null;
+      if (!VIEWS.includes(a.view)) throw new Error(`Unknown view "${a.view}".`);
+      if (immersed && isOpen()) close();
+      if (a.view !== view) setView(a.view);
+      if (middle) centre = middle;
+      arrange();
+    }) },
+  { name: 'search', description: 'Type into the search box: recipes that do not match fade out. An empty text clears it.',
+    inputSchema: { type: 'object', properties: { text: { type: 'string' } }, required: ['text'] },
+    run: a => after(() => { $('q').value = String(a.text ?? ''); search($('q').value); }) },
+  { name: 'set_diet_filter', description: 'Choose a diet in the Diet menu: recipes that do not suit it fade out. Omit diet, or pass an empty string, for Any.',
+    inputSchema: { type: 'object', properties: { diet: { type: 'string', description: 'A diet_id from get_page_state "diets".' } } },
+    run: a => after(() => { const d = a.diet || ''; if (d && !D.diet[d]) throw new Error(`Unknown diet "${d}".`); diet = d; $('diet').value = d; search($('q').value); }) },
+  { name: 'set_liked_filter', description: 'Turn the Liked filter on or off: on shows only the recipes liked in this browser.',
+    inputSchema: { type: 'object', properties: { on: { type: 'boolean' } }, required: ['on'] },
+    run: a => after(() => { showLikedOnly(!!a.on); search($('q').value); }) },
+  { name: 'like_recipe', description: 'Like or unlike a recipe, as the green heart does. Likes are kept in this browser only.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, liked: { type: 'boolean', description: 'true to like, false to unlike.' } }, required: ['recipe_id', 'liked'] },
+    run: a => { const n = recipeOf(a.recipe_id); if (liked.has(n.id) !== !!a.liked) like(n); return { recipe_id: n.id, liked: liked.has(n.id), liked_count: liked.size }; } },
+  { name: 'open_recipe', description: 'Open a recipe full screen for the person to read, optionally with the ingredients scaled to a number of servings and the header compact.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, servings: { type: 'integer', minimum: 1, maximum: 50 }, compact: { type: 'boolean', description: 'Minimize the header to leave more room for the recipe.' } }, required: ['recipe_id'] },
+    run: a => after(() => {
+      const n = recipeOf(a.recipe_id); fillBody(n); open(n);
+      if (a.servings) reserve(n, a.servings - (n.serves || n.raw.serving.servings));
+      if (a.compact != null) minimize(!!a.compact);
+    }) },
+  { name: 'set_servings', description: 'Change how many the open recipe serves, as its − and + do; only the ingredient amounts change.',
+    inputSchema: { type: 'object', properties: { servings: { type: 'integer', minimum: 1, maximum: 50 } }, required: ['servings'] },
+    run: a => after(() => { if (!isOpen()) throw new Error('No recipe is open. Call open_recipe first.'); reserve(immersed, a.servings - (immersed.serves || immersed.raw.serving.servings)); }) },
+  { name: 'close_recipe', description: 'Close the open recipe and zoom back out, as Zoom out does.',
+    inputSchema: { type: 'object', properties: {} }, run: () => after(() => { if (isOpen()) close(); }) },
+  { name: 'focus_recipe', description: 'Point at a recipe in the current view: it is highlighted with its links, and the view moves to it when zoomed in.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg }, required: ['recipe_id'] },
+    run: a => after(() => { const n = recipeOf(a.recipe_id); setFocus(n, true); if (cam.tz > 1.02) centreOn(n); wake(); }) },
+  { name: 'read_out', description: 'Read a recipe aloud in the browser, as its Read out button does: name, summary, ingredients for the servings shown and method, marking each line. Opens the recipe first. The first read downloads the voice (about 30 MB), and the browser may play sound only after the person has used the page.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, voice: { type: 'string', description: 'A voice from get_page_state "voices" (default: the one chosen in the Voice menu).' } }, required: ['recipe_id'] },
+    run: a => after(() => {
+      const n = recipeOf(a.recipe_id);
+      if (a.voice) { if (![...$('voice').options].some(o => o.value === a.voice)) throw new Error(`Unknown voice "${a.voice}".`); $('voice').value = a.voice; }
+      fillBody(n); if (!isOpen() || immersed !== n) open(n);
+      readOut(n);
+    }) },
+  { name: 'stop_reading', description: 'Stop reading aloud, as the Stop button does.',
+    inputSchema: { type: 'object', properties: {} }, run: () => after(() => stopReading()) },
+  { name: 'set_voice', description: 'Choose the voice in the Voice menu; the browser remembers it. A recipe being read carries on in the new voice.',
+    inputSchema: { type: 'object', properties: { voice: { type: 'string', description: 'A voice from get_page_state "voices".' } }, required: ['voice'] },
+    run: a => after(() => {
+      const sel = $('voice'); if (![...sel.options].some(o => o.value === a.voice)) throw new Error(`Unknown voice "${a.voice}".`);
+      sel.value = a.voice; sel.dispatchEvent(new Event('change'));
+    }) },
+  { name: 'set_zoom', description: 'Zoom the view, as the slider does: 1 shows everything, 4 is closest.',
+    inputSchema: { type: 'object', properties: { zoom: { type: 'number', minimum: 1, maximum: ZMAX } }, required: ['zoom'] },
+    run: a => after(() => zoomTo(Number(a.zoom))) },
+];
+async function offerTools() {
+  const mc = document.modelContext || navigator.modelContext;
+  if (!mc?.registerTool) return;
+  const work = Promise.all(TOOLS.map(t => mc.registerTool({
+    name: t.name, description: t.description, inputSchema: t.inputSchema, annotations: t.annotations || {},
+    execute: async (input = {}) => {
+      try { return JSON.stringify(await t.run(typeof input === 'string' ? JSON.parse(input || '{}') : input || {}), null, 1); }
+      catch (err) { return JSON.stringify({ error: err.message }); }
+    },
+  }))).catch(err => console.warn('WebMCP tools were not registered:', err));
+  mc.waitForToolsUntil?.(work);
+  await work;
+}
+
 /* ================= Start ================= */
 (async () => {
   try {
     if (typeof getConsolidatedData !== 'function') throw new Error('data/consolidated_data.js did not load');
     build((await getConsolidatedData()).data);
+    liked = new Set([...liked].filter(id => byId.has(id)));
     nodes.forEach(makeCard);
+    countLiked();
     let mini = false; try { mini = !!localStorage.getItem('mini'); } catch { /* storage blocked */ }
     minimize(mini);
+    loadVoices();
     $('msg').hidden = true;
     readTheme();
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
     fromAddress(); mark();
+    offerTools();
     new ResizeObserver(() => { arrange(); if (immersed) centreOn(immersed); }).observe(stage);
   } catch (err) {
     console.error(err);
