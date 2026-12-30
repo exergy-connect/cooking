@@ -15,16 +15,18 @@
   Photos are loaded from Wikimedia Commons and credited on each open recipe.
 -->
 <style>
-<style>
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#ffffff, #121315);
-  --ink: light-dark(#14161a, #eceef0);
-  --soft: light-dark(#5a606a, #a2a8b0);
-  --line: light-dark(#d9dce0, #34373c);
-  --field: light-dark(#f1f2f4, #1e2023);
-  --dark-line: light-dark(#14161a, #000000);
-  --on-colour: #14161a;
+  /* A kitchen, not a clinic: linen and espresso, with terracotta for what is active */
+  --bg: light-dark(#f3eadc, #1b1410);
+  --paper: light-dark(#fbf5ec, #241a15);
+  --ink: light-dark(#2b1d14, #f2e6d6);
+  --soft: light-dark(#7a6150, #bba590);
+  --line: light-dark(#ddcdb8, #3d2f26);
+  --field: light-dark(#eadcc8, #2e231c);
+  --accent: light-dark(#b24a26, #e3804f);
+  --dark-line: light-dark(#2b1d14, #000000);
+  --on-colour: #2b1d14;
   --shade: linear-gradient(180deg, rgb(0 0 0 / 0) 30%, rgb(0 0 0 / .78) 100%);
 }
 * { box-sizing: border-box; min-width: 0; }
@@ -42,13 +44,13 @@ button { cursor: pointer; }
 
 /* ---- Bars ---- */
 header, footer { display: flex; align-items: center; gap: 8px 18px; padding: 8px 16px; }
-header { border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+header { border-bottom: 1px solid var(--line); flex-wrap: wrap; background: var(--paper); }
 h1 { font: 600 21px/1.2 var(--serif); margin: 0; white-space: nowrap; letter-spacing: .01em; }
 nav { display: flex; }
 nav button {
   background: none; border: 0; padding: 0 12px; height: 36px; color: var(--soft); border-radius: 4px;
 }
-nav button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+nav button[aria-pressed=true] { background: var(--accent); color: var(--paper); }
 #sortWrap, #axes, #axes label, #dietWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
 #axes { gap: 14px; }
 #sortWrap[hidden], #axes[hidden], nav button[hidden] { display: none; }
@@ -60,13 +62,13 @@ select, #q {
 #q { width: 230px; }
 #count { color: var(--soft); white-space: nowrap; font-size: 14px; }
 #count:empty { display: none; }
-footer { border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); }
+footer { border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); background: var(--paper); }
 #legend { display: flex; align-items: center; gap: 8px; }
 #ramp { width: clamp(70px, 14vw, 190px); height: 10px; }
 #hint { flex: 1; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #zoomer { display: flex; align-items: center; gap: 6px; }
 #zoomer button { width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); font-size: 18px; line-height: 1; }
-#zoom { width: 120px; accent-color: var(--ink); }
+#zoom { width: 120px; accent-color: var(--accent); }
 footer a { color: inherit; }
 
 /* ---- Stage ---- */
@@ -141,21 +143,22 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .val { display: none !important; }
   .sum {
     margin: 6px 0 0; padding: 0 clamp(8px, 2.4cqw, 34px); max-width: 74ch;
-    font-size: clamp(13px, calc(11px + .8cqh), 17px); line-height: 1.4; overflow: hidden; flex: none;
+    font-size: clamp(13px, calc(11px + .8cqh), 19px); line-height: 1.4; overflow: hidden; flex: none;
     display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4;
   }
 }
 @container card (min-height: 170px) {
-  .mid { display: block; flex: none; padding: 8px clamp(8px, 2.4cqw, 34px) 12px; font-size: 13px; }
+  .mid { display: block; flex: none; padding: 8px clamp(8px, 2.4cqw, 34px) 12px; font-size: clamp(13px, calc(10px + 1.2cqh), 16px); }
   .badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
 }
 .badges span { font-size: 11.5px; line-height: 1; padding: 4px 7px; border-radius: 99px; background: rgb(255 255 255 / .2); backdrop-filter: blur(4px); text-shadow: none; }
 @container card (min-height: 400px) {
   .mid, .pic, .shade, .tint { display: none; }
   .in { color: var(--on-colour); text-shadow: none; justify-content: flex-start; background: var(--c); }
-  .sum { display: block; margin-bottom: 18px; }
+  .sum { display: block; margin-bottom: 18px; font-size: clamp(17px, calc(12px + .62cqw), 23px); max-width: 64ch; }
   .acts { display: flex; gap: 8px; grid-column: 1 / -1; margin-bottom: 14px; }
-  .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--bg); color: var(--ink); user-select: text; -webkit-user-select: text; }
+  .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--paper); color: var(--ink); user-select: text; -webkit-user-select: text;
+    font-size: clamp(17px, calc(12px + .62cqw), 23px); line-height: 1.55; }
 }
 .acts button {
   height: 36px; padding: 0 14px; border: 1px solid currentColor; border-radius: 4px; background: none;
@@ -169,32 +172,32 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 /* ---- Dossier ---- */
 .hero { position: relative; height: clamp(220px, 42cqh, 520px); background: color-mix(in srgb, var(--c) 60%, #000); overflow: hidden; }
 .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.hero figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px clamp(12px, 2.4cqw, 34px) 10px; background: var(--shade); color: #fff; font-size: 12.5px; }
+.hero figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px clamp(12px, 2.4cqw, 34px) 10px; background: var(--shade); color: #fff; font-size: .8em; }
 .hero figcaption a { color: inherit; }
-.facts { display: flex; flex-wrap: wrap; gap: 10px 28px; padding: 18px clamp(12px, 2.4cqw, 34px) 0; }
+.facts { display: flex; flex-wrap: wrap; gap: .6em 1.8em; padding: 18px clamp(12px, 2.4cqw, 34px) 0; }
 .facts div { display: grid; }
-.facts b { font: 600 22px/1.15 var(--serif); }
-.facts span { font-size: 12.5px; color: var(--soft); text-transform: uppercase; letter-spacing: .04em; }
+.facts b { font: 600 1.45em/1.15 var(--serif); }
+.facts span { font-size: .8em; color: var(--soft); text-transform: uppercase; letter-spacing: .04em; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chips span { font-size: 13px; padding: 3px 10px; border-radius: 99px; background: var(--field); }
+.chips span { font-size: .86em; padding: .2em .7em; border-radius: 99px; background: var(--field); }
 .chips .no { background: none; box-shadow: inset 0 0 0 1px var(--line); color: var(--soft); }
 .qty { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.ing li { display: grid; grid-template-columns: minmax(78px, auto) minmax(0, 1fr); gap: 0 12px; }
-.ing h3, .cols h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); margin: 14px 0 4px; font-weight: 600; }
+.ing li { display: grid; grid-template-columns: minmax(5em, auto) minmax(0, 1fr); gap: 0 .8em; }
+.ing h3, .cols h3 { font-size: .84em; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); margin: 14px 0 4px; font-weight: 600; }
 .steps { counter-reset: step; }
-.steps li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 0 8px; }
-.steps li::before { counter-increment: step; content: counter(step); font: 600 20px/1.1 var(--serif); color: var(--soft); }
+.steps li { display: grid; grid-template-columns: 1.9em minmax(0, 1fr); gap: 0 .5em; }
+.steps li::before { counter-increment: step; content: counter(step); font: 600 1.3em/1.1 var(--serif); color: var(--accent); }
 .serves { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 6px; }
-.serves button { width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); line-height: 1; font-size: 17px; }
-.disputed { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--dark-line); color: #fff; margin-left: 6px; vertical-align: 2px; }
-.cols { display: grid; gap: 28px 44px; padding: 24px clamp(12px, 2.4cqw, 34px) 48px; max-width: 1500px; }
+.serves button { width: 1.8em; height: 1.8em; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); line-height: 1; font-size: 1.05em; }
+.disputed { display: inline-block; font-size: .76em; padding: 2px 8px; border-radius: 99px; background: var(--dark-line); color: #fff; margin-left: 6px; vertical-align: 2px; }
+.cols { display: grid; gap: 1.6em 2.4em; padding: 24px clamp(12px, 2.4cqw, 34px) 48px; max-width: 1800px; }
 @container card (min-width: 820px) { .cols { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.25fr) minmax(0, 1fr); } }
-.cols section + section { margin-top: 28px; }
-.cols h2 { font: 600 21px/1.2 var(--serif); margin: 0 0 10px; }
+.cols section + section { margin-top: 1.6em; }
+.cols h2 { font: 600 1.4em/1.2 var(--serif); margin: 0 0 .5em; padding-bottom: .25em; border-bottom: 2px solid var(--accent); display: inline-block; }
 .cols ul { list-style: none; margin: 0; padding: 0; }
-.cols li { padding: 9px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.cols li { padding: .5em 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .cols p { margin: 0; max-width: 68ch; }
-.cols small { display: block; font-size: 13.5px; color: var(--soft); margin-top: 3px; }
+.cols small { display: block; font-size: .88em; color: var(--soft); margin-top: 3px; }
 .cols a { color: inherit; text-underline-offset: 3px; }
 .go {
   all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 0 10px;
@@ -206,7 +209,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 .go:hover span { text-decoration: underline; text-underline-offset: 3px; }
 .go:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .hit { display: inline-block; margin-top: 6px; }
-.hit .go { background: var(--dark-line); color: #fff; padding: 3px 10px; border-radius: 3px; display: block; font-size: 13.5px; box-shadow: inset 0 0 0 1px light-dark(transparent, #6d737c); }
+.hit .go { background: var(--dark-line); color: #fff; padding: 3px 10px; border-radius: 3px; display: block; font-size: .88em; box-shadow: inset 0 0 0 1px light-dark(transparent, #6d737c); }
 
 @media (max-width: 760px) {
   header { padding: 6px 10px; gap: 6px 10px; }
@@ -227,11 +230,9 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .card.open .acts { display: flex; gap: 8px; margin: 0 0 10px; }
   .card.open .acts button { height: 40px; padding: 0 12px; white-space: nowrap; }
   .card.open .acts [data-act=mini] { display: block; margin-left: auto; }
-  .card.open .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--bg); color: var(--ink); font-size: 18px; line-height: 1.5; }
+  .card.open .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--paper); color: var(--ink); font-size: 18px; line-height: 1.5; }
   .cols { padding: 18px 16px 40px; }
   .cols .lead { display: block; grid-column: 1 / -1; }
-  .cols h2 { font-size: 22px; }
-  .cols small, .hit .go { font-size: 16px; }
   .mini .card.open .head { display: flex; align-items: center; gap: 10px; padding: 4px 16px; }
   .mini .card.open .title { order: -1; flex: 1; font-size: 16px; line-height: 1.15; padding: 0; -webkit-line-clamp: 2; }
   .mini .card.open .kind, .mini .card.open [data-act=orbit] { display: none; }
@@ -390,10 +391,10 @@ function build(d) {
   // Colour: half calendar, half order, so the crowded last two centuries still separate; undated dishes stay neutral
   const years = [...new Set(nodes.map(n => n.year).filter(y => y != null))].sort((a, b) => a - b), y0 = years[0], y1 = years.at(-1);
   const pos = y => mix((y - y0) / (y1 - y0), years.indexOf(y) / (years.length - 1), .5);
-  const colour = f => `oklch(0.8 0.125 ${mix(22, 300, f).toFixed(1)})`;
+  const colour = f => `oklch(0.79 0.12 ${mix(28, 150, f).toFixed(1)})`; // paprika, saffron, mustard, olive, herbs
   for (const n of nodes) {
     n.yk = n.year ?? y1 + Math.max(25, (y1 - y0) * .004); // undated sit after the newest
-    n.colour = n.year == null ? 'oklch(0.86 0.02 85)' : colour(pos(n.year));
+    n.colour = n.year == null ? 'oklch(0.84 0.035 70)' : colour(pos(n.year));
   }
   $('y0').textContent = fmtYear(y0); $('y1').textContent = fmtYear(y1);
   const rr = $('ramp'); rr.width = 200; rr.height = 1;
@@ -442,7 +443,7 @@ function amount(l, k) {
   if (u === 'kg' && q < 1) { q *= 1000; u = 'g'; } if (u === 'l' && q < 1) { q *= 1000; u = 'ml'; }
   const fr = { .25: '¼', .5: '½', .75: '¾' }, r4 = u === 'piece' && q >= 4 ? Math.round(q) : Math.max(.25, Math.round(q * 4) / 4);
   const whole = Math.floor(r4), part = r4 - whole;
-  const nice = ['g', 'ml'].includes(u) ? String(Math.round(q >= 50 ? q / 5 : q) * (q >= 50 ? 5 : 1))
+  const nice = ['g', 'ml'].includes(u) ? (q < 10 ? String(Math.round(q * 10) / 10) : String(Math.round(q >= 50 ? q / 5 : q) * (q >= 50 ? 5 : 1)))
     : part ? (whole || '') + fr[part] : String(whole);
   const name = UNIT[u] ?? u, many = u === 'clove' && q > 1 ? 'cloves' : u === 'pinch' && q > 1 ? 'pinches' : name;
   return `${nice}${many ? (['g', 'kg', 'ml', 'l'].includes(u) ? ' ' : ' ') + many : ''}`;
