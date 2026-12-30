@@ -1,6 +1,6 @@
 {
   "name": "Recipe Model",
-  "version": "26.12.30.1",
+  "version": "26.12.30.2",
   "author": "Exergy ∞ LLC",
   "description": "Recipes with their origin and dates, ingredients with quantities, steps, portion sizes, seasons, occasions, diets, dietary adaptations and wine pairings. Each recipe belongs to a cuisine and carries an origin year (negative for BCE) so a browser can place it on a timeline and colour it by age, the way the Physics browser does for theories. Quantities are for the recipe's stated servings.",
   "entities": [
@@ -120,6 +120,14 @@
                   "primitive": "boolean"
                 },
                 "required": true
+              },
+              {
+                "name": "story",
+                "description": "Optional origin story in the contributor's own words: where they learned the dish, who cooked it, what it means to them. A personal account, not a sourced claim; place, year and note stay with the sources.",
+                "type": {
+                  "primitive": "string"
+                },
+                "required": false
               }
             ]
           }
@@ -350,6 +358,16 @@
             }
           },
           "required": true
+        },
+        {
+          "name": "contributions",
+          "description": "Who contributed the recipe and when, oldest first: one record for the pull request that added it and one for each later pull request that changed it.",
+          "type": {
+            "array": {
+              "entity": "recipe_contribution"
+            }
+          },
+          "required": false
         }
       ]
     },
@@ -744,6 +762,89 @@
             "primitive": "string"
           },
           "required": true
+        }
+      ]
+    },
+    {
+      "name": "recipe_contribution",
+      "brief": "Who contributed a recipe, and when",
+      "description": "One pull request's contribution to a recipe. Contributors are anonymous unless they ask to be named. Nests under recipe.contributions.",
+      "primary_key": "contribution_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "contributions"
+        }
+      ],
+      "fields": [
+        {
+          "name": "contribution_key",
+          "description": "Composite key: owning recipe plus the contribution's position, from 1 (the one that added the recipe).",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "position",
+                "description": "Position of the contribution, from 1.",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "contributor",
+          "description": "How the contributor asked to be credited (a name or a GitHub handle), or 'anonymous', which it is unless they ask otherwise.",
+          "type": {
+            "primitive": "string"
+          },
+          "default": "anonymous",
+          "required": false
+        },
+        {
+          "name": "date",
+          "description": "Date of the contribution: the day its pull request was opened, as YYYY-MM-DD (UTC).",
+          "type": {
+            "primitive": "date"
+          },
+          "required": true
+        },
+        {
+          "name": "change",
+          "description": "What the contribution did.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "added",
+              "corrected",
+              "extended"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "note",
+          "description": "A short description of a change after the first, e.g. 'fixed the rice quantity'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
         }
       ]
     }
