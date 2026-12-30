@@ -249,7 +249,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   header { padding: 6px 10px; gap: 6px 10px; }
   h1 { font-size: 16px; }
   nav { order: 3; width: 100%; } nav button { flex: 1 1 auto; padding: 0 4px; height: 40px; font-size: 14px; }
-  #find { flex: 1; } #q { width: 100%; font-size: 16px; }
+  #voiceWrap, #likedOnly { order: 1; } #find { flex: 1 1 130px; } #q { width: 100%; font-size: 16px; } /* the search beside the language, where there is room for it */
   #sortWrap, #axes { order: 4; width: 100%; } #axes label { flex: 1; } select { flex: 1; font-size: 16px; }
   footer { padding: 6px 10px; } #hint { display: none; } #zoomer { margin-left: auto; }
   #src, #bgcredit { display: none; }
@@ -642,8 +642,8 @@ function showLike(n) {
 function countLiked() { $('likedCount').textContent = liked.size ? `(${liked.size})` : ''; }
 function like(n) {
   if (liked.has(n.id)) liked.delete(n.id); else liked.add(n.id);
-  try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
-  showLike(n); countLiked();
+  if (!pair) try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
+  showLike(n); countLiked(); tell();
   if (liked.has(n.id)) for (const b of n.el.querySelectorAll('[data-act=like]')) { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); }
   if (likedOnly) search($('q').value);
 }
@@ -1305,8 +1305,9 @@ async function copyLink(n) {
 }
 function sync(push) {
   if (!ready) return;
+  tell();
   const a = address(), now = location.search || location.pathname;
-  if (a !== now) try { history[push ? 'pushState' : 'replaceState'](null, '', a); } catch { /* file:// in some browsers */ }
+  if (a !== now) try { history[push && !told ? 'pushState' : 'replaceState'](null, '', a); } catch { /* file:// in some browsers */ }
 }
 function fromAddress() {
   ready = false;
@@ -1327,8 +1328,60 @@ function fromAddress() {
   if (n && serves >= 1 && serves <= 50 && serves !== n.serves) { n.serves = serves; if (n.filled) fillBody(n, true); }
   if (n) open(n); else if (immersed) { cam.tz = 1; bound(); wake(); }
   ready = true;
+  tell();
 }
 addEventListener('popstate', () => nodes.length && fromAddress());
+
+/* ================= Paired: a page that has this one in a frame keeps it in step with another screen ================= */
+// The controller page of a kitchen screen that runs xRecipe (https://github.com/exergy-connect/micro-root) shows
+// this page in a frame. They talk with postMessage: { cooking: 'ready' } from here once the recipes are drawn,
+// { cooking: 'show', shows } from there, and { cooking: 'shows', shows, told } from here with what this page shows
+// now, `told` when it was the answer to a `show`. `shows` has any of view, down, across, language, liked (recipe
+// ids), liked_only and open ({ id, servings } or null). The first `show` begins the pairing: until then this page
+// tells nothing, and from then on the likes are the other screen's and are not kept in this browser.
+let pair = null, told = false, telling = 0;
+const shows = () => ({ view, down: axes[0]?.scheme_id, across: axes[1]?.scheme_id, language: lang, liked: [...liked], liked_only: likedOnly,
+  open: isOpen() ? { id: immersed.id, servings: immersed.serves || immersed.raw.serving?.servings } : null });
+const answer = told => { clearTimeout(telling); telling = 0; parent.postMessage({ cooking: 'shows', shows: shows(), told }, pair); };
+function tell() { if (pair && !told && !telling) telling = setTimeout(answer, 0, false); }
+function show(s) {
+  if (LANGS[s.language] && s.language !== lang) { // the page is drawn anew in it, and says it is ready again
+    const p = new URLSearchParams(location.search);
+    p.set('lang', s.language);
+    location.replace('?' + p);
+    return false;
+  }
+  if (Array.isArray(s.liked)) {
+    const was = liked;
+    liked = new Set(s.liked.filter(id => byId.has(id)));
+    for (const n of nodes) if (was.has(n.id) !== liked.has(n.id)) showLike(n);
+    countLiked();
+  }
+  if (typeof s.liked_only === 'boolean') showLikedOnly(s.liked_only);
+  if (s.liked || 'liked_only' in s) search($('q').value);
+  const by = [s.down, s.across].map((id, i) => schemes.find(f => f.scheme_id === id) || axes[i]);
+  const turned = by[0] !== by[1] && (by[0] !== axes[0] || by[1] !== axes[1]);
+  if (turned) axes = by;
+  if (VIEWS.includes(s.view) && s.view !== view) setView(s.view); else if (turned) arrange();
+  if (s.open === null && isOpen()) close();
+  const n = s.open && byId.get(s.open.id);
+  if (n) {
+    fillBody(n);
+    if (!isOpen() || immersed !== n) open(n);
+    const many = Math.round(s.open.servings) - (n.serves || n.raw.serving?.servings);
+    if (many) reserve(n, many);
+  }
+  return true;
+}
+if (parent !== self) addEventListener('message', e => {
+  if (e.source !== parent || e.data?.cooking !== 'show' || !e.data.shows || !nodes.length) return;
+  if (telling) answer(false);             // what the person here did last goes first
+  const s = pair ? e.data.shows : { liked: [], ...e.data.shows };
+  pair = e.origin; told = true;
+  let here = true;
+  try { here = show(s); } finally { told = false; }
+  if (here) answer(true);
+});
 
 /* ================= Read out, with piper-wasm ================= */
 // Speech runs locally in the browser with piper-wasm (https://github.com/exergy-connect/piper-wasm), loaded
@@ -1366,6 +1419,7 @@ function setLanguage(L) {        // the page is drawn in its language, so a chan
     localStorage.setItem(LANG_KEY, L);
     localStorage.setItem(VOICE_KEY, voiceFor(L));
   } catch { /* storage blocked: the choice lasts for this page only */ }
+  if (pair) parent.postMessage({ cooking: 'shows', shows: { language: L }, told: false }, pair);
   location.reload();
   return true;
 }
@@ -1852,6 +1906,7 @@ async function offerTools() {
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
     fromAddress(); mark();
     offerTools();
+    if (parent !== self) parent.postMessage({ cooking: 'ready' }, '*');
     new ResizeObserver(() => { arrange(); if (immersed) centreOn(immersed); }).observe(stage);
   } catch (err) {
     console.error(err);
