@@ -28,6 +28,24 @@ Model constraints the consolidator enforces, which shaped this model:
 - Enums on arrays of primitives (`type.array.enum`, used for allergens, diet exclusions, courses and seasons) need a consolidator with the fix for exergy-connect/xFrame#4 (PR #5). Older bundles put the enum on the array itself and every row fails. The `allergen` and `season` tables hold display names, descriptions and months for those values.
 - A foreign key inside a non-key composite field is checked against the whole composite, so keep foreign keys as top-level fields (e.g. `recipe.first_record`).
 
+## Continuous integration and Pages
+
+`.github/workflows/consolidate-and-publish.yml` runs on every push to `main` and `recipe-model` and on manual dispatch:
+
+1. If files under `xframe/model/` or `xframe/data/` were added or changed, it runs the xFrame consolidate action (`exergy-connect/xFrame.ai/actions/consolidate@main`, with `js: true`), runs `tools/check_diets.py`, and commits the refreshed `xframe/output/` back to the branch.
+2. It then publishes the repository root (with `continuous.html` and `index.html`) to GitHub Pages using the official Pages actions.
+
+Pages must use "GitHub Actions" as its source (Settings > Pages), and the `github-pages` environment must allow the branch being deployed. Do not edit `xframe/output/` by hand; push input changes and let the workflow regenerate it.
+
+## Content rules
+
+- Every origin place, date and attribution must come from a source listed in `recipe.sources`, read when the data was written. Put sources cited only second-hand (e.g. a historical cookbook named by Wikipedia) in `source` with `verified: false`.
+- Use `origin.year_precision` honestly: `legend` for traditional stories the sources do not confirm, `unknown` with no year when no source gives a date. Set `origin.disputed` and explain in `origin.note` when sources disagree.
+- `recipe.diets` must match what `tools/check_diets.py` derives from the ingredients; optional ingredients are ignored.
+- Photos come from Wikimedia Commons only, with author, licence and Commons page copied from the file page itself. `continuous.html` shows the credit on every open recipe.
+- Wine pairings, portions, quantities and methods are this collection's own suggestions, not claims from the sources.
+- Allergens follow the 14 EU allergens (Regulation (EU) No 1169/2011, Annex II). Diet advice is general kitchen guidance, not medical advice.
+
 ## Agents on the site (WebMCP)
 
 `continuous.html` offers every control people have as [WebMCP](https://webmachinelearning.github.io/webmcp/) tools, registered with `document.modelContext.registerTool()` once the recipes have loaded (and `navigator.modelContext` in older browsers that only have that). A browser agent on the page, at https://exergy-connect.github.io/cooking/continuous.html or a local copy, can call them. Each tool returns JSON text; an error comes back as `{"error": "..."}`. Page-changing tools return the page state afterwards, and the address updates as it does for people, so every result can be linked.
@@ -51,24 +69,6 @@ Model constraints the consolidator enforces, which shaped this model:
 The read-only tools carry `readOnlyHint`; `find_recipes` and `get_recipe` also carry `untrustedContentHint`, because contributors write recipe text, including origin stories. No tool sends anything off the page: likes stay in the browser.
 
 When you add a control to the page, add its tool in the "Agents" block of `continuous.html` and a row here. Tools call the same functions as the buttons, menus and keys, so a person watching sees what the agent does.
-
-## Continuous integration and Pages
-
-`.github/workflows/consolidate-and-publish.yml` runs on every push to `main` and `recipe-model` and on manual dispatch:
-
-1. If files under `xframe/model/` or `xframe/data/` were added or changed, it runs the xFrame consolidate action (`exergy-connect/xFrame.ai/actions/consolidate@main`, with `js: true`), runs `tools/check_diets.py`, and commits the refreshed `xframe/output/` back to the branch.
-2. It then publishes the repository root (with `continuous.html` and `index.html`) to GitHub Pages using the official Pages actions.
-
-Pages must use "GitHub Actions" as its source (Settings > Pages), and the `github-pages` environment must allow the branch being deployed. Do not edit `xframe/output/` by hand; push input changes and let the workflow regenerate it.
-
-## Content rules
-
-- Every origin place, date and attribution must come from a source listed in `recipe.sources`, read when the data was written. Put sources cited only second-hand (e.g. a historical cookbook named by Wikipedia) in `source` with `verified: false`.
-- Use `origin.year_precision` honestly: `legend` for traditional stories the sources do not confirm, `unknown` with no year when no source gives a date. Set `origin.disputed` and explain in `origin.note` when sources disagree.
-- `recipe.diets` must match what `tools/check_diets.py` derives from the ingredients; optional ingredients are ignored.
-- Photos come from Wikimedia Commons only, with author, licence and Commons page copied from the file page itself. `continuous.html` shows the credit on every open recipe.
-- Wine pairings, portions, quantities and methods are this collection's own suggestions, not claims from the sources.
-- Allergens follow the 14 EU allergens (Regulation (EU) No 1169/2011, Annex II). Diet advice is general kitchen guidance, not medical advice.
 
 ## Git
 
