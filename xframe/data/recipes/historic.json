@@ -330,6 +330,77 @@
               "group": "per finire"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tuh'u (guiso babilónico de cordero y remolacha)",
+          "summary": "Un guiso de cordero con cerveza, remolacha, puerro y hierbas frescas, procedente de una de las colecciones de recetas escritas más antiguas que se conservan.",
+          "portion_note": "un cuenco de guiso con su caldo",
+          "steps": [
+            "Calienta la grasa en una olla de fondo grueso y dora el cordero por todos los lados.",
+            "Añade el agua, la sal, la cerveza, la cebolla, la chalota, el comino y la remolacha, y lleva a ebullición suave.",
+            "Cuece a fuego lento, parcialmente tapado, hasta que el cordero esté tierno.",
+            "Machaca juntos el puerro y el ajo, incorpóralos con la rúcula y el cilantro fresco, y cuece a fuego lento unos minutos más.",
+            "Sirve espolvoreado con las semillas de cilantro molidas y la parte verde del puerro en rodajas (el kurrat de la tablilla, un puerro egipcio)."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cortada en trozos de 3 cm"
+            },
+            {
+              "position": 2,
+              "preparation": "o aceite de oliva"
+            },
+            {
+              "position": 5,
+              "preparation": "una cerveza turbia de trigo o de cebada"
+            },
+            {
+              "position": 6,
+              "preparation": "picada"
+            },
+            {
+              "position": 7,
+              "preparation": "picada"
+            },
+            {
+              "position": 8,
+              "preparation": "molido"
+            },
+            {
+              "position": 9,
+              "preparation": "pelada y cortada en dados"
+            },
+            {
+              "position": 10,
+              "preparation": "picada"
+            },
+            {
+              "position": 11,
+              "preparation": "picado"
+            },
+            {
+              "position": 12,
+              "preparation": "solo la parte blanca, picado finamente"
+            },
+            {
+              "position": 13,
+              "preparation": "machacado"
+            },
+            {
+              "position": 14,
+              "preparation": "molidas",
+              "group": "para terminar"
+            },
+            {
+              "position": 15,
+              "preparation": "solo la parte verde, cortado en rodajas finas, en lugar de kurrat",
+              "group": "para terminar"
+            }
+          ]
         }
       ]
     },
@@ -544,6 +615,43 @@
             {
               "position": 5,
               "preparation": "scaldato, da versare sopra"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Libum (pastel romano de queso)",
+          "summary": "Un pequeño pastel horneado de queso fresco, harina y huevo, cocido sobre hojas de laurel y ofrecido a los dioses del hogar.",
+          "portion_note": "un pastelito",
+          "steps": [
+            "Calienta el horno a 200 °C.",
+            "Aplasta el queso hasta que quede liso y luego incorpora la harina y el huevo hasta obtener una masa blanda.",
+            "Divide la masa en cuatro, forma panecillos redondos y coloca cada uno sobre dos hojas de laurel en una bandeja de horno.",
+            "Hornea hasta que estén dorados y firmes, unos 35 a 40 minutos.",
+            "Sírvelos tibios, solos como los presenta Catón, o con miel tibia por encima."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "escurrida, o queso fresco de cuajada"
+            },
+            {
+              "position": 2,
+              "preparation": "harina de trigo común"
+            },
+            {
+              "position": 3,
+              "preparation": "batidos"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco"
+            },
+            {
+              "position": 5,
+              "preparation": "tibia, para verter por encima"
             }
           ]
         }
@@ -804,6 +912,49 @@
               "position": 9,
               "preparation": "confetti all'anice, se si trovano",
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Manjar blanco (blank maunger medieval)",
+          "summary": "Un plato blanco de capón desmenuzado y arroz cocidos a fuego lento en leche de almendras con azúcar, decorado con almendras fritas y grageas de anís.",
+          "portion_note": "un cuenco",
+          "steps": [
+            "Escalfa el pollo en el caldo hasta que esté hecho; luego sácalo y desmenúzalo lo más fino posible.",
+            "Muele las almendras peladas, vierte por encima 600 ml del caldo caliente, déjalas reposar una hora y luego cuélalas por un paño para obtener leche de almendras.",
+            "Cuece el arroz en la leche de almendras a fuego lento, removiendo, hasta que esté blando y espeso.",
+            "Incorpora el pollo desmenuzado, la manteca, el azúcar y la sal, y cuece hasta que esté muy espeso.",
+            "Sirve en cuencos con almendras fritas y grageas de anís por encima."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o un capón, escalfada y desmenuzada finamente"
+            },
+            {
+              "position": 3,
+              "preparation": "peladas"
+            },
+            {
+              "position": 4,
+              "preparation": "de grano corto"
+            },
+            {
+              "position": 5,
+              "preparation": "la «grasa blanca» de la receta"
+            },
+            {
+              "position": 8,
+              "preparation": "peladas, fritas en un poco de manteca",
+              "group": "para decorar"
+            },
+            {
+              "position": 9,
+              "preparation": "grageas de anís recubiertas de azúcar, si las encuentras",
+              "group": "para decorar"
             }
           ]
         }

@@ -1,9 +1,9 @@
 {
-  "version": 8,
-  "timestamp": "2026-12-30T17:21:08Z",
+  "version": 9,
+  "timestamp": "2026-12-30T22:03:46Z",
   "model": {
     "name": "Cuisine Model",
-    "version": "26.12.30.2",
+    "version": "26.12.30.3",
     "author": "Exergy ∞ LLC",
     "description": "Culinary traditions, living and historical. A cuisine can sit under a broader one (Sichuan under Chinese) through parent_cuisine_id, so a browser can show cuisines as a tree, the way the Physics browser shows theories.",
     "include_x_fields": true,
@@ -134,6 +134,12 @@
         "timestamp": "2026-12-30T17:21:08Z",
         "author": "J vanBemmel",
         "note": "Add Italian translations of recipes, ingredients and cuisines"
+      },
+      "000000000009": {
+        "id": 9,
+        "timestamp": "2026-12-30T22:03:46Z",
+        "author": "J vanBemmel",
+        "note": "Spanish translations of every recipe, ingredient and cuisine name"
       }
     },
     "cuisine": {
@@ -150,13 +156,18 @@
           {
             "language": "it",
             "name": "Cucina paleobabilonese"
+          },
+          {
+            "language": "es",
+            "name": "Cocina paleobabilónica"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ancient-roman": {
         "cuisine_id": "ancient-roman",
@@ -172,13 +183,18 @@
           {
             "language": "it",
             "name": "Cucina dell'antica Roma"
+          },
+          {
+            "language": "es",
+            "name": "Cocina de la antigua Roma"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "medieval-english": {
         "cuisine_id": "medieval-english",
@@ -194,13 +210,18 @@
           {
             "language": "it",
             "name": "Cucina inglese medievale"
+          },
+          {
+            "language": "es",
+            "name": "Cocina inglesa medieval"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "italian": {
         "cuisine_id": "italian",
@@ -212,13 +233,18 @@
           {
             "language": "it",
             "name": "Cucina italiana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina italiana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "french": {
         "cuisine_id": "french",
@@ -230,13 +256,18 @@
           {
             "language": "it",
             "name": "Cucina francese"
+          },
+          {
+            "language": "es",
+            "name": "Cocina francesa"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "spanish": {
         "cuisine_id": "spanish",
@@ -248,13 +279,18 @@
           {
             "language": "it",
             "name": "Cucina spagnola"
+          },
+          {
+            "language": "es",
+            "name": "Cocina española"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "valencian": {
         "cuisine_id": "valencian",
@@ -267,13 +303,18 @@
           {
             "language": "it",
             "name": "Cucina valenciana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina valenciana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "greek": {
         "cuisine_id": "greek",
@@ -285,13 +326,18 @@
           {
             "language": "it",
             "name": "Cucina greca"
+          },
+          {
+            "language": "es",
+            "name": "Cocina griega"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "british": {
         "cuisine_id": "british",
@@ -303,13 +349,18 @@
           {
             "language": "it",
             "name": "Cucina britannica"
+          },
+          {
+            "language": "es",
+            "name": "Cocina británica"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ashkenazi-jewish": {
         "cuisine_id": "ashkenazi-jewish",
@@ -321,13 +372,18 @@
           {
             "language": "it",
             "name": "Cucina ebraica aschenazita"
+          },
+          {
+            "language": "es",
+            "name": "Cocina judía asquenazí"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "moroccan": {
         "cuisine_id": "moroccan",
@@ -339,13 +395,18 @@
           {
             "language": "it",
             "name": "Cucina marocchina"
+          },
+          {
+            "language": "es",
+            "name": "Cocina marroquí"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ethiopian": {
         "cuisine_id": "ethiopian",
@@ -357,13 +418,18 @@
           {
             "language": "it",
             "name": "Cucina etiope"
+          },
+          {
+            "language": "es",
+            "name": "Cocina etíope"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "west-african": {
         "cuisine_id": "west-african",
@@ -375,13 +441,18 @@
           {
             "language": "it",
             "name": "Cucina dell'Africa occidentale"
+          },
+          {
+            "language": "es",
+            "name": "Cocina de África occidental"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "levantine": {
         "cuisine_id": "levantine",
@@ -393,13 +464,18 @@
           {
             "language": "it",
             "name": "Cucina levantina"
+          },
+          {
+            "language": "es",
+            "name": "Cocina levantina"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "indian": {
         "cuisine_id": "indian",
@@ -411,13 +487,18 @@
           {
             "language": "it",
             "name": "Cucina indiana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina india"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chinese": {
         "cuisine_id": "chinese",
@@ -429,13 +510,18 @@
           {
             "language": "it",
             "name": "Cucina cinese"
+          },
+          {
+            "language": "es",
+            "name": "Cocina china"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sichuan": {
         "cuisine_id": "sichuan",
@@ -448,13 +534,18 @@
           {
             "language": "it",
             "name": "Cucina del Sichuan"
+          },
+          {
+            "language": "es",
+            "name": "Cocina de Sichuan"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "japanese": {
         "cuisine_id": "japanese",
@@ -466,13 +557,18 @@
           {
             "language": "it",
             "name": "Cucina giapponese"
+          },
+          {
+            "language": "es",
+            "name": "Cocina japonesa"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "korean": {
         "cuisine_id": "korean",
@@ -484,13 +580,18 @@
           {
             "language": "it",
             "name": "Cucina coreana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina coreana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "thai": {
         "cuisine_id": "thai",
@@ -502,13 +603,18 @@
           {
             "language": "it",
             "name": "Cucina thailandese"
+          },
+          {
+            "language": "es",
+            "name": "Cocina tailandesa"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "vietnamese": {
         "cuisine_id": "vietnamese",
@@ -520,13 +626,18 @@
           {
             "language": "it",
             "name": "Cucina vietnamita"
+          },
+          {
+            "language": "es",
+            "name": "Cocina vietnamita"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mexican": {
         "cuisine_id": "mexican",
@@ -538,13 +649,18 @@
           {
             "language": "it",
             "name": "Cucina messicana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina mexicana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "peruvian": {
         "cuisine_id": "peruvian",
@@ -556,13 +672,18 @@
           {
             "language": "it",
             "name": "Cucina peruviana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina peruana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "american": {
         "cuisine_id": "american",
@@ -574,13 +695,18 @@
           {
             "language": "it",
             "name": "Cucina americana"
+          },
+          {
+            "language": "es",
+            "name": "Cocina estadounidense"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       }
     },
     "diet": {
@@ -894,13 +1020,18 @@
           {
             "language": "it",
             "name": "Peperoncino ají limo"
+          },
+          {
+            "language": "es",
+            "name": "Ají limo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "allspice": {
         "ingredient_id": "allspice",
@@ -911,13 +1042,18 @@
           {
             "language": "it",
             "name": "Pimento (pepe della Giamaica)"
+          },
+          {
+            "language": "es",
+            "name": "Pimienta de Jamaica"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "almond": {
         "ingredient_id": "almond",
@@ -931,13 +1067,18 @@
           {
             "language": "it",
             "name": "Mandorle"
+          },
+          {
+            "language": "es",
+            "name": "Almendras"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "amchur": {
         "ingredient_id": "amchur",
@@ -948,13 +1089,18 @@
           {
             "language": "it",
             "name": "Amchur (polvere di mango essiccato)"
+          },
+          {
+            "language": "es",
+            "name": "Amchur (mango seco en polvo)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ancho-chili": {
         "ingredient_id": "ancho-chili",
@@ -965,13 +1111,18 @@
           {
             "language": "it",
             "name": "Peperoncino ancho (poblano essiccato)"
+          },
+          {
+            "language": "es",
+            "name": "Chile ancho (poblano seco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "aniseed": {
         "ingredient_id": "aniseed",
@@ -982,13 +1133,18 @@
           {
             "language": "it",
             "name": "Semi di anice"
+          },
+          {
+            "language": "es",
+            "name": "Anís en grano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "applesauce": {
         "ingredient_id": "applesauce",
@@ -999,13 +1155,18 @@
           {
             "language": "it",
             "name": "Purea di mele"
+          },
+          {
+            "language": "es",
+            "name": "Compota de manzana"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "arugula": {
         "ingredient_id": "arugula",
@@ -1024,13 +1185,18 @@
           {
             "language": "it",
             "name": "Rucola"
+          },
+          {
+            "language": "es",
+            "name": "Rúcula"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "aubergine": {
         "ingredient_id": "aubergine",
@@ -1046,13 +1212,18 @@
           {
             "language": "it",
             "name": "Melanzane"
+          },
+          {
+            "language": "es",
+            "name": "Berenjena"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "avocado": {
         "ingredient_id": "avocado",
@@ -1063,13 +1234,18 @@
           {
             "language": "it",
             "name": "Avocado"
+          },
+          {
+            "language": "es",
+            "name": "Aguacate (palta)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bacon-lardons": {
         "ingredient_id": "bacon-lardons",
@@ -1080,13 +1256,18 @@
           {
             "language": "it",
             "name": "Pancetta a cubetti"
+          },
+          {
+            "language": "es",
+            "name": "Panceta en dados"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "baking-powder": {
         "ingredient_id": "baking-powder",
@@ -1097,13 +1278,18 @@
           {
             "language": "it",
             "name": "Lievito in polvere"
+          },
+          {
+            "language": "es",
+            "name": "Levadura química en polvo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "baking-soda": {
         "ingredient_id": "baking-soda",
@@ -1114,13 +1300,18 @@
           {
             "language": "it",
             "name": "Bicarbonato di sodio"
+          },
+          {
+            "language": "es",
+            "name": "Bicarbonato de sodio"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "basil": {
         "ingredient_id": "basil",
@@ -1137,13 +1328,18 @@
           {
             "language": "it",
             "name": "Basilico"
+          },
+          {
+            "language": "es",
+            "name": "Albahaca"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bay-leaf": {
         "ingredient_id": "bay-leaf",
@@ -1154,13 +1350,18 @@
           {
             "language": "it",
             "name": "Alloro"
+          },
+          {
+            "language": "es",
+            "name": "Laurel"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bean-sprout": {
         "ingredient_id": "bean-sprout",
@@ -1171,13 +1372,18 @@
           {
             "language": "it",
             "name": "Germogli di soia verde (mung)"
+          },
+          {
+            "language": "es",
+            "name": "Brotes de soja verde (mungo)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-bone": {
         "ingredient_id": "beef-bone",
@@ -1188,13 +1394,18 @@
           {
             "language": "it",
             "name": "Ossa di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Huesos de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-brisket": {
         "ingredient_id": "beef-brisket",
@@ -1205,13 +1416,18 @@
           {
             "language": "it",
             "name": "Punta di petto di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Pecho de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-chuck": {
         "ingredient_id": "beef-chuck",
@@ -1222,13 +1438,18 @@
           {
             "language": "it",
             "name": "Spalla di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Aguja de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-mince": {
         "ingredient_id": "beef-mince",
@@ -1239,13 +1460,18 @@
           {
             "language": "it",
             "name": "Carne macinata di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Carne picada de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-sirloin": {
         "ingredient_id": "beef-sirloin",
@@ -1256,13 +1482,18 @@
           {
             "language": "it",
             "name": "Controfiletto di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Solomillo bajo de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-stock": {
         "ingredient_id": "beef-stock",
@@ -1276,13 +1507,18 @@
           {
             "language": "it",
             "name": "Brodo di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Caldo de carne"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beef-suet": {
         "ingredient_id": "beef-suet",
@@ -1296,13 +1532,18 @@
           {
             "language": "it",
             "name": "Grasso di rognone di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Sebo de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beer": {
         "ingredient_id": "beer",
@@ -1317,13 +1558,18 @@
           {
             "language": "it",
             "name": "Birra"
+          },
+          {
+            "language": "es",
+            "name": "Cerveza"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "beetroot": {
         "ingredient_id": "beetroot",
@@ -1341,13 +1587,18 @@
           {
             "language": "it",
             "name": "Barbabietola"
+          },
+          {
+            "language": "es",
+            "name": "Remolacha"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "berbere": {
         "ingredient_id": "berbere",
@@ -1358,13 +1609,18 @@
           {
             "language": "it",
             "name": "Berbere (miscela di spezie)"
+          },
+          {
+            "language": "es",
+            "name": "Berbere (mezcla de especias)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "black-cardamom": {
         "ingredient_id": "black-cardamom",
@@ -1375,13 +1631,18 @@
           {
             "language": "it",
             "name": "Cardamomo nero"
+          },
+          {
+            "language": "es",
+            "name": "Cardamomo negro"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "black-pepper": {
         "ingredient_id": "black-pepper",
@@ -1392,13 +1653,18 @@
           {
             "language": "it",
             "name": "Pepe nero"
+          },
+          {
+            "language": "es",
+            "name": "Pimienta negra"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "black-treacle": {
         "ingredient_id": "black-treacle",
@@ -1409,13 +1675,18 @@
           {
             "language": "it",
             "name": "Melassa nera"
+          },
+          {
+            "language": "es",
+            "name": "Melaza negra"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "black-vinegar": {
         "ingredient_id": "black-vinegar",
@@ -1429,13 +1700,18 @@
           {
             "language": "it",
             "name": "Aceto nero di Zhenjiang"
+          },
+          {
+            "language": "es",
+            "name": "Vinagre negro de Zhenjiang"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bomba-rice": {
         "ingredient_id": "bomba-rice",
@@ -1446,13 +1722,18 @@
           {
             "language": "it",
             "name": "Riso bomba"
+          },
+          {
+            "language": "es",
+            "name": "Arroz bomba"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bone-marrow": {
         "ingredient_id": "bone-marrow",
@@ -1463,13 +1744,18 @@
           {
             "language": "it",
             "name": "Midollo di manzo"
+          },
+          {
+            "language": "es",
+            "name": "Tuétano de ternera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "brandy": {
         "ingredient_id": "brandy",
@@ -1481,13 +1767,18 @@
           {
             "language": "it",
             "name": "Brandy"
+          },
+          {
+            "language": "es",
+            "name": "Brandy"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "bread": {
         "ingredient_id": "bread",
@@ -1501,13 +1792,18 @@
           {
             "language": "it",
             "name": "Pane bianco"
+          },
+          {
+            "language": "es",
+            "name": "Pan blanco"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "breadcrumb": {
         "ingredient_id": "breadcrumb",
@@ -1521,13 +1817,18 @@
           {
             "language": "it",
             "name": "Pangrattato fresco"
+          },
+          {
+            "language": "es",
+            "name": "Miga de pan fresca"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "brown-lentil": {
         "ingredient_id": "brown-lentil",
@@ -1538,13 +1839,18 @@
           {
             "language": "it",
             "name": "Lenticchie marroni"
+          },
+          {
+            "language": "es",
+            "name": "Lentejas pardinas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "brown-sugar": {
         "ingredient_id": "brown-sugar",
@@ -1555,13 +1861,18 @@
           {
             "language": "it",
             "name": "Zucchero di canna chiaro"
+          },
+          {
+            "language": "es",
+            "name": "Azúcar moreno claro"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "butter": {
         "ingredient_id": "butter",
@@ -1575,13 +1886,18 @@
           {
             "language": "it",
             "name": "Burro"
+          },
+          {
+            "language": "es",
+            "name": "Mantequilla"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "butter-bean": {
         "ingredient_id": "butter-bean",
@@ -1597,13 +1913,18 @@
           {
             "language": "it",
             "name": "Fagioli di Lima (garrofó)"
+          },
+          {
+            "language": "es",
+            "name": "Garrofón (judías de Lima)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "carnaroli-rice": {
         "ingredient_id": "carnaroli-rice",
@@ -1614,13 +1935,18 @@
           {
             "language": "it",
             "name": "Riso Carnaroli"
+          },
+          {
+            "language": "es",
+            "name": "Arroz carnaroli"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "carrot": {
         "ingredient_id": "carrot",
@@ -1631,13 +1957,18 @@
           {
             "language": "it",
             "name": "Carota"
+          },
+          {
+            "language": "es",
+            "name": "Zanahoria"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cashew": {
         "ingredient_id": "cashew",
@@ -1651,13 +1982,18 @@
           {
             "language": "it",
             "name": "Anacardi"
+          },
+          {
+            "language": "es",
+            "name": "Anacardos"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "celery": {
         "ingredient_id": "celery",
@@ -1677,13 +2013,18 @@
           {
             "language": "it",
             "name": "Sedano"
+          },
+          {
+            "language": "es",
+            "name": "Apio"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chicken": {
         "ingredient_id": "chicken",
@@ -1694,13 +2035,18 @@
           {
             "language": "it",
             "name": "Pollo (intero, a pezzi)"
+          },
+          {
+            "language": "es",
+            "name": "Pollo (entero, troceado)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chicken-breast": {
         "ingredient_id": "chicken-breast",
@@ -1711,13 +2057,18 @@
           {
             "language": "it",
             "name": "Petto di pollo"
+          },
+          {
+            "language": "es",
+            "name": "Pechuga de pollo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chicken-stock": {
         "ingredient_id": "chicken-stock",
@@ -1731,13 +2082,18 @@
           {
             "language": "it",
             "name": "Brodo di pollo"
+          },
+          {
+            "language": "es",
+            "name": "Caldo de pollo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chicken-thigh": {
         "ingredient_id": "chicken-thigh",
@@ -1748,13 +2104,18 @@
           {
             "language": "it",
             "name": "Sovracosce di pollo"
+          },
+          {
+            "language": "es",
+            "name": "Muslos de pollo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chickpea": {
         "ingredient_id": "chickpea",
@@ -1765,13 +2126,18 @@
           {
             "language": "it",
             "name": "Ceci"
+          },
+          {
+            "language": "es",
+            "name": "Garbanzos"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chili-flake": {
         "ingredient_id": "chili-flake",
@@ -1782,13 +2148,18 @@
           {
             "language": "it",
             "name": "Peperoncino secco in fiocchi"
+          },
+          {
+            "language": "es",
+            "name": "Copos de guindilla seca"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chili-oil": {
         "ingredient_id": "chili-oil",
@@ -1799,13 +2170,18 @@
           {
             "language": "it",
             "name": "Olio al peperoncino"
+          },
+          {
+            "language": "es",
+            "name": "Aceite de chile"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chipotle-chili": {
         "ingredient_id": "chipotle-chili",
@@ -1816,13 +2192,18 @@
           {
             "language": "it",
             "name": "Peperoncino chipotle (jalapeño affumicato)"
+          },
+          {
+            "language": "es",
+            "name": "Chile chipotle (jalapeño seco ahumado)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "chopped-tomato": {
         "ingredient_id": "chopped-tomato",
@@ -1833,13 +2214,18 @@
           {
             "language": "it",
             "name": "Pomodori a pezzi (in scatola)"
+          },
+          {
+            "language": "es",
+            "name": "Tomate troceado (en lata)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cinnamon": {
         "ingredient_id": "cinnamon",
@@ -1850,13 +2236,18 @@
           {
             "language": "it",
             "name": "Cannella"
+          },
+          {
+            "language": "es",
+            "name": "Canela"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "clove": {
         "ingredient_id": "clove",
@@ -1867,13 +2258,18 @@
           {
             "language": "it",
             "name": "Chiodi di garofano"
+          },
+          {
+            "language": "es",
+            "name": "Clavo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "coriander-leaf": {
         "ingredient_id": "coriander-leaf",
@@ -1884,13 +2280,18 @@
           {
             "language": "it",
             "name": "Coriandolo fresco"
+          },
+          {
+            "language": "es",
+            "name": "Cilantro fresco"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "coriander-seed": {
         "ingredient_id": "coriander-seed",
@@ -1901,13 +2302,18 @@
           {
             "language": "it",
             "name": "Semi di coriandolo"
+          },
+          {
+            "language": "es",
+            "name": "Semillas de cilantro"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "corn-cob": {
         "ingredient_id": "corn-cob",
@@ -1923,13 +2329,18 @@
           {
             "language": "it",
             "name": "Pannocchia di mais"
+          },
+          {
+            "language": "es",
+            "name": "Mazorca de maíz"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "corn-husk": {
         "ingredient_id": "corn-husk",
@@ -1940,13 +2351,18 @@
           {
             "language": "it",
             "name": "Foglie di mais essiccate"
+          },
+          {
+            "language": "es",
+            "name": "Hojas secas de maíz"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "corn-tortilla": {
         "ingredient_id": "corn-tortilla",
@@ -1957,13 +2373,18 @@
           {
             "language": "it",
             "name": "Tortilla di mais"
+          },
+          {
+            "language": "es",
+            "name": "Tortilla de maíz"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cornflour": {
         "ingredient_id": "cornflour",
@@ -1974,13 +2395,18 @@
           {
             "language": "it",
             "name": "Amido di mais"
+          },
+          {
+            "language": "es",
+            "name": "Maicena (almidón de maíz)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "courgette": {
         "ingredient_id": "courgette",
@@ -1997,13 +2423,18 @@
           {
             "language": "it",
             "name": "Zucchine"
+          },
+          {
+            "language": "es",
+            "name": "Calabacín (zucchini)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cream": {
         "ingredient_id": "cream",
@@ -2017,13 +2448,18 @@
           {
             "language": "it",
             "name": "Panna da montare"
+          },
+          {
+            "language": "es",
+            "name": "Nata para montar"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cucumber": {
         "ingredient_id": "cucumber",
@@ -2040,13 +2476,18 @@
           {
             "language": "it",
             "name": "Cetriolo"
+          },
+          {
+            "language": "es",
+            "name": "Pepino"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "cumin": {
         "ingredient_id": "cumin",
@@ -2057,13 +2498,18 @@
           {
             "language": "it",
             "name": "Cumino"
+          },
+          {
+            "language": "es",
+            "name": "Comino"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "currant": {
         "ingredient_id": "currant",
@@ -2074,13 +2520,18 @@
           {
             "language": "it",
             "name": "Uvetta di Corinto"
+          },
+          {
+            "language": "es",
+            "name": "Pasas de Corinto"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "curry-powder": {
         "ingredient_id": "curry-powder",
@@ -2091,13 +2542,18 @@
           {
             "language": "it",
             "name": "Curry in polvere"
+          },
+          {
+            "language": "es",
+            "name": "Curry en polvo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "dark-brown-sugar": {
         "ingredient_id": "dark-brown-sugar",
@@ -2108,13 +2564,18 @@
           {
             "language": "it",
             "name": "Zucchero muscovado scuro"
+          },
+          {
+            "language": "es",
+            "name": "Azúcar mascabado oscuro"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "date": {
         "ingredient_id": "date",
@@ -2125,13 +2586,18 @@
           {
             "language": "it",
             "name": "Datteri"
+          },
+          {
+            "language": "es",
+            "name": "Dátiles"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "doubanjiang": {
         "ingredient_id": "doubanjiang",
@@ -2146,13 +2612,18 @@
           {
             "language": "it",
             "name": "Doubanjiang (pasta di fave e peperoncino di Pixian)"
+          },
+          {
+            "language": "es",
+            "name": "Doubanjiang (pasta de habas y chile de Pixian)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "douchi": {
         "ingredient_id": "douchi",
@@ -2166,13 +2637,18 @@
           {
             "language": "it",
             "name": "Douchi (fagioli neri fermentati)"
+          },
+          {
+            "language": "es",
+            "name": "Douchi (soja negra fermentada)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "dried-shrimp": {
         "ingredient_id": "dried-shrimp",
@@ -2186,13 +2662,18 @@
           {
             "language": "it",
             "name": "Gamberetti essiccati"
+          },
+          {
+            "language": "es",
+            "name": "Gambas secas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "egg": {
         "ingredient_id": "egg",
@@ -2206,13 +2687,18 @@
           {
             "language": "it",
             "name": "Uova"
+          },
+          {
+            "language": "es",
+            "name": "Huevos"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "egg-yolk": {
         "ingredient_id": "egg-yolk",
@@ -2226,13 +2712,18 @@
           {
             "language": "it",
             "name": "Tuorli d'uovo"
+          },
+          {
+            "language": "es",
+            "name": "Yemas de huevo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "evaporated-milk": {
         "ingredient_id": "evaporated-milk",
@@ -2246,13 +2737,18 @@
           {
             "language": "it",
             "name": "Latte evaporato"
+          },
+          {
+            "language": "es",
+            "name": "Leche evaporada"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "fish-sauce": {
         "ingredient_id": "fish-sauce",
@@ -2266,13 +2762,18 @@
           {
             "language": "it",
             "name": "Salsa di pesce"
+          },
+          {
+            "language": "es",
+            "name": "Salsa de pescado"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "flat-green-bean": {
         "ingredient_id": "flat-green-bean",
@@ -2289,13 +2790,18 @@
           {
             "language": "it",
             "name": "Fagiolini piatti (ferraura)"
+          },
+          {
+            "language": "es",
+            "name": "Judías verdes planas (ferraura)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "flour": {
         "ingredient_id": "flour",
@@ -2309,13 +2815,18 @@
           {
             "language": "it",
             "name": "Farina di frumento"
+          },
+          {
+            "language": "es",
+            "name": "Harina de trigo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "garaetteok": {
         "ingredient_id": "garaetteok",
@@ -2326,13 +2837,18 @@
           {
             "language": "it",
             "name": "Garaetteok (cilindri di riso)"
+          },
+          {
+            "language": "es",
+            "name": "Garaetteok (cilindros de pasta de arroz)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "garam-masala": {
         "ingredient_id": "garam-masala",
@@ -2343,13 +2859,18 @@
           {
             "language": "it",
             "name": "Garam masala"
+          },
+          {
+            "language": "es",
+            "name": "Garam masala"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "garlic": {
         "ingredient_id": "garlic",
@@ -2360,13 +2881,18 @@
           {
             "language": "it",
             "name": "Aglio"
+          },
+          {
+            "language": "es",
+            "name": "Ajo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "garlic-chive": {
         "ingredient_id": "garlic-chive",
@@ -2384,13 +2910,18 @@
           {
             "language": "it",
             "name": "Erba cipollina cinese"
+          },
+          {
+            "language": "es",
+            "name": "Cebollino chino"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "gim": {
         "ingredient_id": "gim",
@@ -2401,13 +2932,18 @@
           {
             "language": "it",
             "name": "Gim (alga nori coreana)"
+          },
+          {
+            "language": "es",
+            "name": "Gim (alga nori coreana)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ginger": {
         "ingredient_id": "ginger",
@@ -2418,13 +2954,18 @@
           {
             "language": "it",
             "name": "Zenzero"
+          },
+          {
+            "language": "es",
+            "name": "Jengibre"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "gochujang": {
         "ingredient_id": "gochujang",
@@ -2439,13 +2980,18 @@
           {
             "language": "it",
             "name": "Gochujang (pasta di peperoncino)"
+          },
+          {
+            "language": "es",
+            "name": "Gochujang (pasta de chile)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "green-bell-pepper": {
         "ingredient_id": "green-bell-pepper",
@@ -2461,13 +3007,18 @@
           {
             "language": "it",
             "name": "Peperone verde"
+          },
+          {
+            "language": "es",
+            "name": "Pimiento verde"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "green-chili": {
         "ingredient_id": "green-chili",
@@ -2478,13 +3029,18 @@
           {
             "language": "it",
             "name": "Peperoncino verde"
+          },
+          {
+            "language": "es",
+            "name": "Chile verde"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "green-olive": {
         "ingredient_id": "green-olive",
@@ -2495,13 +3051,18 @@
           {
             "language": "it",
             "name": "Olive verdi"
+          },
+          {
+            "language": "es",
+            "name": "Aceitunas verdes"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "guajillo-chili": {
         "ingredient_id": "guajillo-chili",
@@ -2512,13 +3073,18 @@
           {
             "language": "it",
             "name": "Peperoncino guajillo (secco)"
+          },
+          {
+            "language": "es",
+            "name": "Chile guajillo (seco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "guanciale": {
         "ingredient_id": "guanciale",
@@ -2529,13 +3095,18 @@
           {
             "language": "it",
             "name": "Guanciale"
+          },
+          {
+            "language": "es",
+            "name": "Guanciale (carrillada de cerdo curada)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "honey": {
         "ingredient_id": "honey",
@@ -2546,13 +3117,18 @@
           {
             "language": "it",
             "name": "Miele"
+          },
+          {
+            "language": "es",
+            "name": "Miel"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "injera": {
         "ingredient_id": "injera",
@@ -2566,13 +3142,18 @@
           {
             "language": "it",
             "name": "Injera (pane di teff)"
+          },
+          {
+            "language": "es",
+            "name": "Injera (pan plano de teff)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "kamaboko": {
         "ingredient_id": "kamaboko",
@@ -2587,13 +3168,18 @@
           {
             "language": "it",
             "name": "Kamaboko (pasta di pesce)"
+          },
+          {
+            "language": "es",
+            "name": "Kamaboko (pasta de pescado)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "kashmiri-chili": {
         "ingredient_id": "kashmiri-chili",
@@ -2604,13 +3190,18 @@
           {
             "language": "it",
             "name": "Peperoncino del Kashmir in polvere"
+          },
+          {
+            "language": "es",
+            "name": "Chile de Cachemira en polvo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "kasuri-methi": {
         "ingredient_id": "kasuri-methi",
@@ -2621,13 +3212,18 @@
           {
             "language": "it",
             "name": "Kasuri methi (foglie di fieno greco essiccate)"
+          },
+          {
+            "language": "es",
+            "name": "Kasuri methi (hojas secas de fenogreco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "katsuobushi": {
         "ingredient_id": "katsuobushi",
@@ -2641,13 +3237,18 @@
           {
             "language": "it",
             "name": "Katsuobushi (scaglie di tonnetto essiccato)"
+          },
+          {
+            "language": "es",
+            "name": "Katsuobushi (copos de bonito seco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "kefalotyri": {
         "ingredient_id": "kefalotyri",
@@ -2661,13 +3262,18 @@
           {
             "language": "it",
             "name": "Formaggio kefalotyri"
+          },
+          {
+            "language": "es",
+            "name": "Queso kefalotyri"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "komatsuna": {
         "ingredient_id": "komatsuna",
@@ -2684,13 +3290,18 @@
           {
             "language": "it",
             "name": "Komatsuna (spinacio senape giapponese)"
+          },
+          {
+            "language": "es",
+            "name": "Komatsuna (espinaca mostaza japonesa)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "kombu": {
         "ingredient_id": "kombu",
@@ -2701,13 +3312,18 @@
           {
             "language": "it",
             "name": "Kombu (alga)"
+          },
+          {
+            "language": "es",
+            "name": "Kombu (alga)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lamb-fat": {
         "ingredient_id": "lamb-fat",
@@ -2718,13 +3334,18 @@
           {
             "language": "it",
             "name": "Grasso d'agnello"
+          },
+          {
+            "language": "es",
+            "name": "Grasa de cordero"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lamb-leg": {
         "ingredient_id": "lamb-leg",
@@ -2735,13 +3356,18 @@
           {
             "language": "it",
             "name": "Cosciotto d'agnello"
+          },
+          {
+            "language": "es",
+            "name": "Pierna de cordero"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lamb-mince": {
         "ingredient_id": "lamb-mince",
@@ -2752,13 +3378,18 @@
           {
             "language": "it",
             "name": "Carne macinata d'agnello"
+          },
+          {
+            "language": "es",
+            "name": "Carne picada de cordero"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lamb-shoulder": {
         "ingredient_id": "lamb-shoulder",
@@ -2769,13 +3400,18 @@
           {
             "language": "it",
             "name": "Spalla d'agnello"
+          },
+          {
+            "language": "es",
+            "name": "Paletilla de cordero"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lard": {
         "ingredient_id": "lard",
@@ -2786,13 +3422,18 @@
           {
             "language": "it",
             "name": "Strutto"
+          },
+          {
+            "language": "es",
+            "name": "Manteca de cerdo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "leek": {
         "ingredient_id": "leek",
@@ -2811,13 +3452,18 @@
           {
             "language": "it",
             "name": "Porro"
+          },
+          {
+            "language": "es",
+            "name": "Puerro"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lemon": {
         "ingredient_id": "lemon",
@@ -2828,13 +3474,18 @@
           {
             "language": "it",
             "name": "Limone"
+          },
+          {
+            "language": "es",
+            "name": "Limón"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "lime": {
         "ingredient_id": "lime",
@@ -2845,13 +3496,18 @@
           {
             "language": "it",
             "name": "Lime"
+          },
+          {
+            "language": "es",
+            "name": "Lima"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "masa-harina": {
         "ingredient_id": "masa-harina",
@@ -2862,13 +3518,18 @@
           {
             "language": "it",
             "name": "Masa harina (farina di mais nixtamalizzato)"
+          },
+          {
+            "language": "es",
+            "name": "Masa harina (harina de maíz nixtamalizado)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "matzo-meal": {
         "ingredient_id": "matzo-meal",
@@ -2882,13 +3543,18 @@
           {
             "language": "it",
             "name": "Farina di matzah"
+          },
+          {
+            "language": "es",
+            "name": "Harina de matzá"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mexican-chocolate": {
         "ingredient_id": "mexican-chocolate",
@@ -2899,13 +3565,18 @@
           {
             "language": "it",
             "name": "Cioccolato messicano da tavola"
+          },
+          {
+            "language": "es",
+            "name": "Chocolate de mesa mexicano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mexican-oregano": {
         "ingredient_id": "mexican-oregano",
@@ -2916,13 +3587,18 @@
           {
             "language": "it",
             "name": "Origano messicano"
+          },
+          {
+            "language": "es",
+            "name": "Orégano mexicano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "milk": {
         "ingredient_id": "milk",
@@ -2936,13 +3612,18 @@
           {
             "language": "it",
             "name": "Latte intero"
+          },
+          {
+            "language": "es",
+            "name": "Leche entera"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "miso": {
         "ingredient_id": "miso",
@@ -2956,13 +3637,18 @@
           {
             "language": "it",
             "name": "Miso (di riso)"
+          },
+          {
+            "language": "es",
+            "name": "Miso (de arroz)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mixed-peel": {
         "ingredient_id": "mixed-peel",
@@ -2973,13 +3659,18 @@
           {
             "language": "it",
             "name": "Scorze d'agrumi candite"
+          },
+          {
+            "language": "es",
+            "name": "Piel de cítricos confitada"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mixed-spice": {
         "ingredient_id": "mixed-spice",
@@ -2990,13 +3681,18 @@
           {
             "language": "it",
             "name": "Spezie miste"
+          },
+          {
+            "language": "es",
+            "name": "Mezcla de especias dulces"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mochi": {
         "ingredient_id": "mochi",
@@ -3007,13 +3703,18 @@
           {
             "language": "it",
             "name": "Mochi (kirimochi)"
+          },
+          {
+            "language": "es",
+            "name": "Mochi (kirimochi)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mulato-chili": {
         "ingredient_id": "mulato-chili",
@@ -3024,13 +3725,18 @@
           {
             "language": "it",
             "name": "Peperoncino mulato (secco)"
+          },
+          {
+            "language": "es",
+            "name": "Chile mulato (seco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "mushroom": {
         "ingredient_id": "mushroom",
@@ -3046,13 +3752,18 @@
           {
             "language": "it",
             "name": "Funghi champignon"
+          },
+          {
+            "language": "es",
+            "name": "Champiñones"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "napa-cabbage": {
         "ingredient_id": "napa-cabbage",
@@ -3070,13 +3781,18 @@
           {
             "language": "it",
             "name": "Cavolo cinese"
+          },
+          {
+            "language": "es",
+            "name": "Col china"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "niter-kibbeh": {
         "ingredient_id": "niter-kibbeh",
@@ -3090,13 +3806,18 @@
           {
             "language": "it",
             "name": "Niter kibbeh (burro chiarificato speziato)"
+          },
+          {
+            "language": "es",
+            "name": "Niter kibbeh (mantequilla clarificada especiada)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "nutmeg": {
         "ingredient_id": "nutmeg",
@@ -3107,13 +3828,18 @@
           {
             "language": "it",
             "name": "Noce moscata"
+          },
+          {
+            "language": "es",
+            "name": "Nuez moscada"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "olive-oil": {
         "ingredient_id": "olive-oil",
@@ -3124,13 +3850,18 @@
           {
             "language": "it",
             "name": "Olio d'oliva"
+          },
+          {
+            "language": "es",
+            "name": "Aceite de oliva"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "onion": {
         "ingredient_id": "onion",
@@ -3141,13 +3872,18 @@
           {
             "language": "it",
             "name": "Cipolla"
+          },
+          {
+            "language": "es",
+            "name": "Cebolla"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "orange": {
         "ingredient_id": "orange",
@@ -3164,13 +3900,18 @@
           {
             "language": "it",
             "name": "Arancia"
+          },
+          {
+            "language": "es",
+            "name": "Naranja"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "palm-sugar": {
         "ingredient_id": "palm-sugar",
@@ -3181,13 +3922,18 @@
           {
             "language": "it",
             "name": "Zucchero di palma"
+          },
+          {
+            "language": "es",
+            "name": "Azúcar de palma"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "parboiled-rice": {
         "ingredient_id": "parboiled-rice",
@@ -3198,13 +3944,18 @@
           {
             "language": "it",
             "name": "Riso parboiled a chicco lungo"
+          },
+          {
+            "language": "es",
+            "name": "Arroz vaporizado de grano largo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "parmigiano-reggiano": {
         "ingredient_id": "parmigiano-reggiano",
@@ -3218,13 +3969,18 @@
           {
             "language": "it",
             "name": "Parmigiano Reggiano"
+          },
+          {
+            "language": "es",
+            "name": "Parmigiano Reggiano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "parsley": {
         "ingredient_id": "parsley",
@@ -3235,13 +3991,18 @@
           {
             "language": "it",
             "name": "Prezzemolo a foglia piatta"
+          },
+          {
+            "language": "es",
+            "name": "Perejil liso"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pasilla-chili": {
         "ingredient_id": "pasilla-chili",
@@ -3252,13 +4013,18 @@
           {
             "language": "it",
             "name": "Peperoncino pasilla (secco)"
+          },
+          {
+            "language": "es",
+            "name": "Chile pasilla (seco)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "peanut": {
         "ingredient_id": "peanut",
@@ -3272,13 +4038,18 @@
           {
             "language": "it",
             "name": "Arachidi"
+          },
+          {
+            "language": "es",
+            "name": "Cacahuetes (maní)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pearl-onion": {
         "ingredient_id": "pearl-onion",
@@ -3289,13 +4060,18 @@
           {
             "language": "it",
             "name": "Cipolline"
+          },
+          {
+            "language": "es",
+            "name": "Cebollitas francesas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pecorino-romano": {
         "ingredient_id": "pecorino-romano",
@@ -3309,13 +4085,18 @@
           {
             "language": "it",
             "name": "Pecorino romano"
+          },
+          {
+            "language": "es",
+            "name": "Pecorino romano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pork-mince": {
         "ingredient_id": "pork-mince",
@@ -3326,13 +4107,18 @@
           {
             "language": "it",
             "name": "Carne macinata di maiale"
+          },
+          {
+            "language": "es",
+            "name": "Carne picada de cerdo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pork-shoulder": {
         "ingredient_id": "pork-shoulder",
@@ -3343,13 +4129,18 @@
           {
             "language": "it",
             "name": "Spalla di maiale"
+          },
+          {
+            "language": "es",
+            "name": "Paleta de cerdo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "potato": {
         "ingredient_id": "potato",
@@ -3365,13 +4156,18 @@
           {
             "language": "it",
             "name": "Patate farinose"
+          },
+          {
+            "language": "es",
+            "name": "Patatas harinosas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "prawn": {
         "ingredient_id": "prawn",
@@ -3385,13 +4181,18 @@
           {
             "language": "it",
             "name": "Gamberi"
+          },
+          {
+            "language": "es",
+            "name": "Gambas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "preserved-lemon": {
         "ingredient_id": "preserved-lemon",
@@ -3402,13 +4203,18 @@
           {
             "language": "it",
             "name": "Limone conservato sotto sale"
+          },
+          {
+            "language": "es",
+            "name": "Limón en conserva"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "pumpkin-puree": {
         "ingredient_id": "pumpkin-puree",
@@ -3424,13 +4230,18 @@
           {
             "language": "it",
             "name": "Purea di zucca"
+          },
+          {
+            "language": "es",
+            "name": "Puré de calabaza"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "rabbit": {
         "ingredient_id": "rabbit",
@@ -3441,13 +4252,18 @@
           {
             "language": "it",
             "name": "Coniglio"
+          },
+          {
+            "language": "es",
+            "name": "Conejo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "raisin": {
         "ingredient_id": "raisin",
@@ -3458,13 +4274,18 @@
           {
             "language": "it",
             "name": "Uvetta"
+          },
+          {
+            "language": "es",
+            "name": "Pasas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "red-bell-pepper": {
         "ingredient_id": "red-bell-pepper",
@@ -3480,13 +4301,18 @@
           {
             "language": "it",
             "name": "Peperone rosso"
+          },
+          {
+            "language": "es",
+            "name": "Pimiento rojo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "red-chili": {
         "ingredient_id": "red-chili",
@@ -3497,13 +4323,18 @@
           {
             "language": "it",
             "name": "Peperoncino rosso fresco"
+          },
+          {
+            "language": "es",
+            "name": "Chile rojo fresco"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "red-onion": {
         "ingredient_id": "red-onion",
@@ -3514,13 +4345,18 @@
           {
             "language": "it",
             "name": "Cipolla rossa"
+          },
+          {
+            "language": "es",
+            "name": "Cebolla morada"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "red-wine": {
         "ingredient_id": "red-wine",
@@ -3535,13 +4371,18 @@
           {
             "language": "it",
             "name": "Vino rosso"
+          },
+          {
+            "language": "es",
+            "name": "Vino tinto"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "rice": {
         "ingredient_id": "rice",
@@ -3552,13 +4393,18 @@
           {
             "language": "it",
             "name": "Riso bianco a chicco corto"
+          },
+          {
+            "language": "es",
+            "name": "Arroz blanco de grano corto"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "rice-noodle": {
         "ingredient_id": "rice-noodle",
@@ -3569,13 +4415,18 @@
           {
             "language": "it",
             "name": "Spaghetti di riso piatti"
+          },
+          {
+            "language": "es",
+            "name": "Fideos de arroz planos"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "ricotta": {
         "ingredient_id": "ricotta",
@@ -3589,13 +4440,18 @@
           {
             "language": "it",
             "name": "Ricotta"
+          },
+          {
+            "language": "es",
+            "name": "Ricotta"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "rock-sugar": {
         "ingredient_id": "rock-sugar",
@@ -3606,13 +4462,18 @@
           {
             "language": "it",
             "name": "Zucchero cristallizzato"
+          },
+          {
+            "language": "es",
+            "name": "Azúcar cande"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "rosemary": {
         "ingredient_id": "rosemary",
@@ -3623,13 +4484,18 @@
           {
             "language": "it",
             "name": "Rosmarino"
+          },
+          {
+            "language": "es",
+            "name": "Romero"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "saffron": {
         "ingredient_id": "saffron",
@@ -3640,13 +4506,18 @@
           {
             "language": "it",
             "name": "Zafferano"
+          },
+          {
+            "language": "es",
+            "name": "Azafrán"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "salt": {
         "ingredient_id": "salt",
@@ -3657,13 +4528,18 @@
           {
             "language": "it",
             "name": "Sale"
+          },
+          {
+            "language": "es",
+            "name": "Sal"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "scotch-bonnet": {
         "ingredient_id": "scotch-bonnet",
@@ -3674,13 +4550,18 @@
           {
             "language": "it",
             "name": "Peperoncino scotch bonnet"
+          },
+          {
+            "language": "es",
+            "name": "Chile scotch bonnet"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "serrano-chili": {
         "ingredient_id": "serrano-chili",
@@ -3691,13 +4572,18 @@
           {
             "language": "it",
             "name": "Peperoncino serrano"
+          },
+          {
+            "language": "es",
+            "name": "Chile serrano"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sesame-oil": {
         "ingredient_id": "sesame-oil",
@@ -3711,13 +4597,18 @@
           {
             "language": "it",
             "name": "Olio di sesamo tostato"
+          },
+          {
+            "language": "es",
+            "name": "Aceite de sésamo tostado"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sesame-seed": {
         "ingredient_id": "sesame-seed",
@@ -3731,13 +4622,18 @@
           {
             "language": "it",
             "name": "Semi di sesamo"
+          },
+          {
+            "language": "es",
+            "name": "Semillas de sésamo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "shallot": {
         "ingredient_id": "shallot",
@@ -3748,13 +4644,18 @@
           {
             "language": "it",
             "name": "Scalogno"
+          },
+          {
+            "language": "es",
+            "name": "Chalota"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "shaoxing-wine": {
         "ingredient_id": "shaoxing-wine",
@@ -3770,13 +4671,18 @@
           {
             "language": "it",
             "name": "Vino di riso Shaoxing"
+          },
+          {
+            "language": "es",
+            "name": "Vino de arroz Shaoxing"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sherry-vinegar": {
         "ingredient_id": "sherry-vinegar",
@@ -3790,13 +4696,18 @@
           {
             "language": "it",
             "name": "Aceto di Jerez"
+          },
+          {
+            "language": "es",
+            "name": "Vinagre de Jerez"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "shiitake": {
         "ingredient_id": "shiitake",
@@ -3807,13 +4718,18 @@
           {
             "language": "it",
             "name": "Funghi shiitake"
+          },
+          {
+            "language": "es",
+            "name": "Setas shiitake"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "short-grain-rice": {
         "ingredient_id": "short-grain-rice",
@@ -3824,13 +4740,18 @@
           {
             "language": "it",
             "name": "Riso a chicco corto"
+          },
+          {
+            "language": "es",
+            "name": "Arroz de grano corto"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sichuan-pepper": {
         "ingredient_id": "sichuan-pepper",
@@ -3841,13 +4762,18 @@
           {
             "language": "it",
             "name": "Pepe di Sichuan"
+          },
+          {
+            "language": "es",
+            "name": "Pimienta de Sichuan"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "snail": {
         "ingredient_id": "snail",
@@ -3861,13 +4787,18 @@
           {
             "language": "it",
             "name": "Lumache"
+          },
+          {
+            "language": "es",
+            "name": "Caracoles"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "soup-soy-sauce": {
         "ingredient_id": "soup-soy-sauce",
@@ -3881,13 +4812,18 @@
           {
             "language": "it",
             "name": "Guk-ganjang (salsa di soia coreana per zuppe)"
+          },
+          {
+            "language": "es",
+            "name": "Guk-ganjang (salsa de soja coreana para sopas)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sour-cream": {
         "ingredient_id": "sour-cream",
@@ -3901,13 +4837,18 @@
           {
             "language": "it",
             "name": "Panna acida"
+          },
+          {
+            "language": "es",
+            "name": "Nata agria"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "soy-sauce": {
         "ingredient_id": "soy-sauce",
@@ -3922,13 +4863,18 @@
           {
             "language": "it",
             "name": "Salsa di soia"
+          },
+          {
+            "language": "es",
+            "name": "Salsa de soja"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "soybean-sprout": {
         "ingredient_id": "soybean-sprout",
@@ -3942,13 +4888,18 @@
           {
             "language": "it",
             "name": "Germogli di soia gialla"
+          },
+          {
+            "language": "es",
+            "name": "Brotes de soja amarilla"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "spaghetti": {
         "ingredient_id": "spaghetti",
@@ -3962,13 +4913,18 @@
           {
             "language": "it",
             "name": "Spaghetti"
+          },
+          {
+            "language": "es",
+            "name": "Espaguetis"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "spinach": {
         "ingredient_id": "spinach",
@@ -3986,13 +4942,18 @@
           {
             "language": "it",
             "name": "Spinaci"
+          },
+          {
+            "language": "es",
+            "name": "Espinacas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "spring-onion": {
         "ingredient_id": "spring-onion",
@@ -4011,13 +4972,18 @@
           {
             "language": "it",
             "name": "Cipollotti"
+          },
+          {
+            "language": "es",
+            "name": "Cebolletas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "star-anise": {
         "ingredient_id": "star-anise",
@@ -4028,13 +4994,18 @@
           {
             "language": "it",
             "name": "Anice stellato"
+          },
+          {
+            "language": "es",
+            "name": "Anís estrellado"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "stout": {
         "ingredient_id": "stout",
@@ -4049,13 +5020,18 @@
           {
             "language": "it",
             "name": "Birra stout"
+          },
+          {
+            "language": "es",
+            "name": "Cerveza stout"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sugar": {
         "ingredient_id": "sugar",
@@ -4066,13 +5042,18 @@
           {
             "language": "it",
             "name": "Zucchero bianco"
+          },
+          {
+            "language": "es",
+            "name": "Azúcar blanco"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sultana": {
         "ingredient_id": "sultana",
@@ -4083,13 +5064,18 @@
           {
             "language": "it",
             "name": "Uva sultanina"
+          },
+          {
+            "language": "es",
+            "name": "Pasas sultanas"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sweet-paprika": {
         "ingredient_id": "sweet-paprika",
@@ -4100,13 +5086,18 @@
           {
             "language": "it",
             "name": "Paprika dolce"
+          },
+          {
+            "language": "es",
+            "name": "Pimentón dulce"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "sweet-potato": {
         "ingredient_id": "sweet-potato",
@@ -4122,13 +5113,18 @@
           {
             "language": "it",
             "name": "Patata dolce"
+          },
+          {
+            "language": "es",
+            "name": "Boniato (batata)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tahini": {
         "ingredient_id": "tahini",
@@ -4142,13 +5138,18 @@
           {
             "language": "it",
             "name": "Tahina"
+          },
+          {
+            "language": "es",
+            "name": "Tahini"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tamarind-paste": {
         "ingredient_id": "tamarind-paste",
@@ -4159,13 +5160,18 @@
           {
             "language": "it",
             "name": "Pasta di tamarindo"
+          },
+          {
+            "language": "es",
+            "name": "Pasta de tamarindo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "thai-basil": {
         "ingredient_id": "thai-basil",
@@ -4176,13 +5182,18 @@
           {
             "language": "it",
             "name": "Basilico thai"
+          },
+          {
+            "language": "es",
+            "name": "Albahaca tailandesa"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "thyme": {
         "ingredient_id": "thyme",
@@ -4193,13 +5204,18 @@
           {
             "language": "it",
             "name": "Timo"
+          },
+          {
+            "language": "es",
+            "name": "Tomillo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tofu": {
         "ingredient_id": "tofu",
@@ -4213,13 +5229,18 @@
           {
             "language": "it",
             "name": "Tofu"
+          },
+          {
+            "language": "es",
+            "name": "Tofu"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tomatillo": {
         "ingredient_id": "tomatillo",
@@ -4235,13 +5256,18 @@
           {
             "language": "it",
             "name": "Tomatillo"
+          },
+          {
+            "language": "es",
+            "name": "Tomatillo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tomato": {
         "ingredient_id": "tomato",
@@ -4257,13 +5283,18 @@
           {
             "language": "it",
             "name": "Pomodori"
+          },
+          {
+            "language": "es",
+            "name": "Tomates"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "tomato-paste": {
         "ingredient_id": "tomato-paste",
@@ -4274,13 +5305,18 @@
           {
             "language": "it",
             "name": "Concentrato di pomodoro"
+          },
+          {
+            "language": "es",
+            "name": "Concentrado de tomate"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "turkey": {
         "ingredient_id": "turkey",
@@ -4291,13 +5327,18 @@
           {
             "language": "it",
             "name": "Tacchino"
+          },
+          {
+            "language": "es",
+            "name": "Pavo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "turmeric": {
         "ingredient_id": "turmeric",
@@ -4308,13 +5349,18 @@
           {
             "language": "it",
             "name": "Curcuma"
+          },
+          {
+            "language": "es",
+            "name": "Cúrcuma"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "vegetable-oil": {
         "ingredient_id": "vegetable-oil",
@@ -4325,13 +5371,18 @@
           {
             "language": "it",
             "name": "Olio di semi"
+          },
+          {
+            "language": "es",
+            "name": "Aceite vegetal"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "vermicelli": {
         "ingredient_id": "vermicelli",
@@ -4345,13 +5396,18 @@
           {
             "language": "it",
             "name": "Vermicelli di grano"
+          },
+          {
+            "language": "es",
+            "name": "Fideos finos de trigo"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "wakame": {
         "ingredient_id": "wakame",
@@ -4362,13 +5418,18 @@
           {
             "language": "it",
             "name": "Wakame (alga)"
+          },
+          {
+            "language": "es",
+            "name": "Wakame (alga)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "water": {
         "ingredient_id": "water",
@@ -4379,13 +5440,18 @@
           {
             "language": "it",
             "name": "Acqua"
+          },
+          {
+            "language": "es",
+            "name": "Agua"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "white-fish": {
         "ingredient_id": "white-fish",
@@ -4399,13 +5465,18 @@
           {
             "language": "it",
             "name": "Pesce bianco sodo (corvina o branzino)"
+          },
+          {
+            "language": "es",
+            "name": "Pescado blanco firme (corvina o lubina)"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "white-onion": {
         "ingredient_id": "white-onion",
@@ -4416,13 +5487,18 @@
           {
             "language": "it",
             "name": "Cipolla bianca"
+          },
+          {
+            "language": "es",
+            "name": "Cebolla blanca"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "white-wine": {
         "ingredient_id": "white-wine",
@@ -4437,13 +5513,18 @@
           {
             "language": "it",
             "name": "Vino bianco secco"
+          },
+          {
+            "language": "es",
+            "name": "Vino blanco seco"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "yogurt": {
         "ingredient_id": "yogurt",
@@ -4457,13 +5538,18 @@
           {
             "language": "it",
             "name": "Yogurt bianco"
+          },
+          {
+            "language": "es",
+            "name": "Yogur natural"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       },
       "yuzu": {
         "ingredient_id": "yuzu",
@@ -4478,13 +5564,18 @@
           {
             "language": "it",
             "name": "Yuzu"
+          },
+          {
+            "language": "es",
+            "name": "Yuzu"
           }
         ],
         "c": 1,
         "m": [
-          6
+          6,
+          9
         ],
-        "v": 6
+        "v": 9
       }
     },
     "occasion": {
@@ -5146,6 +6237,65 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Tajín de pollo con limón en conserva y aceitunas",
+            "summary": "Pollo guisado a fuego lento con cebolla, jengibre, azafrán y cúrcuma, terminado con limón en conserva y aceitunas verdes.",
+            "portion_note": "dos muslos con salsa, servidos con pan o cuscús",
+            "steps": [
+              "Unta el pollo con el aceite, la cebolla, el ajo y las especias, y déjalo reposar 30 minutos si puedes.",
+              "Pon todo, excepto el limón, las aceitunas y las hierbas, en un tajín o una olla de fondo grueso con el agua, tapa y cocina a fuego lento.",
+              "Dale la vuelta al pollo de vez en cuando; añade un chorrito de agua si se queda seco.",
+              "Añade el limón en conserva y las aceitunas, y cocina sin tapar hasta que la salsa espese.",
+              "Espolvorea con el cilantro y el perejil, y sirve en la misma olla."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "con hueso, sin piel"
+              },
+              {
+                "position": 3,
+                "preparation": "rallada"
+              },
+              {
+                "position": 4,
+                "preparation": "machacado"
+              },
+              {
+                "position": 5,
+                "preparation": "molido"
+              },
+              {
+                "position": 6,
+                "preparation": "molida"
+              },
+              {
+                "position": 7,
+                "preparation": "desmenuzado"
+              },
+              {
+                "position": 8,
+                "preparation": "en rama"
+              },
+              {
+                "position": 10,
+                "preparation": "solo la piel, cortada en tiras"
+              },
+              {
+                "position": 12,
+                "preparation": "picado"
+              },
+              {
+                "position": 13,
+                "preparation": "picado"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -5536,6 +6686,87 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Harira",
+            "summary": "Sopa de tomate con lentejas, garbanzos, un poco de cordero, hierbas y especias, espesada al final con harina; la sopa con la que se rompe el ayuno del Ramadán en Marruecos.",
+            "portion_note": "un cuenco, tradicionalmente con dátiles y un huevo duro",
+            "steps": [
+              "Pon los garbanzos en remojo durante toda la noche.",
+              "Dora el cordero en el aceite con la cebolla, el apio, las hierbas y las especias.",
+              "Añade el tomate, el concentrado de tomate, las lentejas, los garbanzos escurridos y el agua; lleva a ebullición y cuece a fuego lento hasta que los garbanzos estén tiernos.",
+              "Añade los fideos y cuécelos hasta que estén blandos.",
+              "Incorpora poco a poco la pasta de harina y agua y cuece a fuego lento, sin dejar de remover, hasta que la sopa quede fina y sedosa.",
+              "Sirve con gajos de limón y dátiles."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cortada en dados de 1 cm"
+              },
+              {
+                "position": 3,
+                "preparation": "picada finamente"
+              },
+              {
+                "position": 4,
+                "preparation": "en ramas con sus hojas, picado"
+              },
+              {
+                "position": 5,
+                "preparation": "picado"
+              },
+              {
+                "position": 6,
+                "preparation": "picado"
+              },
+              {
+                "position": 7,
+                "preparation": "molido"
+              },
+              {
+                "position": 8,
+                "preparation": "molida"
+              },
+              {
+                "position": 9,
+                "preparation": "molida"
+              },
+              {
+                "position": 11,
+                "preparation": "triturados"
+              },
+              {
+                "position": 13,
+                "preparation": "lavadas"
+              },
+              {
+                "position": 14,
+                "preparation": "secos, en remojo desde la noche anterior"
+              },
+              {
+                "position": 16,
+                "preparation": "partidos"
+              },
+              {
+                "position": 17,
+                "preparation": "batida con 250 ml de agua (tadouira)"
+              },
+              {
+                "position": 18,
+                "preparation": "en gajos",
+                "group": "para servir"
+              },
+              {
+                "position": 19,
+                "group": "para servir"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -5826,6 +7057,54 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Doro wat",
+            "summary": "Pollo y huevos duros en un guiso de color rojo intenso hecho con cebolla cocinada a fuego lento, berbere y mantequilla especiada, que se come con injera.",
+            "portion_note": "dos trozos de pollo y un huevo, sobre injera",
+            "steps": [
+              "Lava el pollo en agua con el zumo de limón y escúrrelo.",
+              "Cocina las cebollas en una olla sin grasa a fuego lento, removiendo, hasta que se deshagan y se doren; añade un chorrito de agua si se pegan.",
+              "Añade el niter kibbeh y el berbere, y cocina hasta que la grasa tome un color rojo intenso.",
+              "Añade el ajo y el jengibre, luego el pollo y el agua, y cuece a fuego lento con la olla tapada hasta que esté tierno.",
+              "Añade los huevos y cuece a fuego lento para que se impregnen de la salsa.",
+              "Sirve sobre injera."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cortado en 12 trozos, sin piel"
+              },
+              {
+                "position": 2,
+                "preparation": "el zumo, para lavar el pollo"
+              },
+              {
+                "position": 3,
+                "preparation": "picada muy finamente"
+              },
+              {
+                "position": 6,
+                "preparation": "machacado"
+              },
+              {
+                "position": 7,
+                "preparation": "fresco, rallado"
+              },
+              {
+                "position": 9,
+                "preparation": "duros, pelados y con cortes superficiales"
+              },
+              {
+                "position": 11,
+                "group": "para servir"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -6143,6 +7422,62 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Chana masala",
+            "summary": "Garbanzos cocidos a fuego lento en una salsa ácida de tomate, cebolla y jengibre con comino, cilantro, garam masala y mango seco en polvo.",
+            "portion_note": "un cuenco, con arroz o dos bhature",
+            "steps": [
+              "Pon los garbanzos en remojo durante toda la noche y después cuécelos en agua limpia con sal hasta que estén muy blandos.",
+              "Fríe las semillas de comino en el aceite hasta que chisporroteen, luego añade la cebolla y cocínala hasta que esté dorada.",
+              "Añade el jengibre, el ajo y el chile, y después los tomates y las especias molidas, excepto el garam masala y el amchur; cocina hasta que el aceite se separe.",
+              "Añade los garbanzos con un poco de su agua de cocción, aplasta unos cuantos y cuece a fuego lento hasta que espese.",
+              "Incorpora el garam masala y el amchur, y espolvorea con el cilantro."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "secos, en remojo desde la noche anterior"
+              },
+              {
+                "position": 3,
+                "preparation": "en grano"
+              },
+              {
+                "position": 4,
+                "preparation": "picada finamente"
+              },
+              {
+                "position": 5,
+                "preparation": "fresco, rallado"
+              },
+              {
+                "position": 6,
+                "preparation": "machacado"
+              },
+              {
+                "position": 7,
+                "preparation": "abierto a lo largo"
+              },
+              {
+                "position": 8,
+                "preparation": "picados"
+              },
+              {
+                "position": 9,
+                "preparation": "molidas"
+              },
+              {
+                "position": 15,
+                "preparation": "picado",
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -6473,6 +7808,72 @@
               7
             ],
             "v": 7
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Pollo a la mantequilla (murgh makhani)",
+            "summary": "Pollo al estilo tandoori en una salsa suave y cremosa de tomate y mantequilla con hojas secas de fenogreco.",
+            "portion_note": "un cuenco con salsa, servido con naan o arroz",
+            "steps": [
+              "Marina el pollo en el yogur, el zumo de limón, el jengibre, el ajo, el chile, el garam masala y la sal durante al menos 4 horas.",
+              "Asa el pollo a la parrilla o en el horno a temperatura muy alta hasta que se tueste por los bordes.",
+              "Derrite la mantequilla, añade el tomate triturado y cuece a fuego lento hasta que espese; incorpora la pasta de anacardos.",
+              "Añade el pollo, la nata, el kasuri methi y el azúcar, y cuece a fuego suave unos minutos."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "deshuesados, cortados en trozos grandes"
+              },
+              {
+                "position": 2,
+                "preparation": "espeso"
+              },
+              {
+                "position": 3,
+                "preparation": "el zumo"
+              },
+              {
+                "position": 4,
+                "preparation": "fresco, rallado"
+              },
+              {
+                "position": 5,
+                "preparation": "machacado"
+              },
+              {
+                "position": 9,
+                "group": "salsa"
+              },
+              {
+                "position": 10,
+                "preparation": "triturados",
+                "group": "salsa"
+              },
+              {
+                "position": 11,
+                "preparation": "remojados y molidos hasta formar una pasta",
+                "group": "salsa"
+              },
+              {
+                "position": 12,
+                "preparation": "espesa",
+                "group": "salsa"
+              },
+              {
+                "position": 13,
+                "preparation": "desmenuzado",
+                "group": "salsa"
+              },
+              {
+                "position": 14,
+                "group": "salsa"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -6741,6 +8142,50 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Hummus",
+            "summary": "Puré fino de garbanzos con tahini, limón y ajo, cubierto con aceite de oliva.",
+            "portion_note": "un plato pequeño como parte de una mesa de meze",
+            "steps": [
+              "Pon los garbanzos en remojo durante toda la noche y después cuécelos a fuego lento con el bicarbonato hasta que se deshagan.",
+              "Tritura el ajo, el zumo de limón y la sal, y luego el tahini, añadiendo agua helada hasta que quede claro y cremoso.",
+              "Añade los garbanzos calientes y escurridos, y tritura durante varios minutos hasta que quede muy fino.",
+              "Extiéndelo en un plato y termina con aceite de oliva, unos cuantos garbanzos enteros, pimentón y perejil."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "secos, en remojo desde la noche anterior"
+              },
+              {
+                "position": 4,
+                "preparation": "el zumo"
+              },
+              {
+                "position": 7,
+                "preparation": "helada"
+              },
+              {
+                "position": 8,
+                "preparation": "virgen extra",
+                "group": "cobertura"
+              },
+              {
+                "position": 9,
+                "group": "cobertura"
+              },
+              {
+                "position": 10,
+                "preparation": "picado",
+                "group": "cobertura"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -7039,6 +8484,41 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Arroz jollof",
+            "summary": "Arroz cocinado en una salsa rica y ahumada de tomate y pimiento con tomillo y laurel, el plato estrella de las fiestas de África Occidental.",
+            "portion_note": "un plato de arroz, servido con plátano macho frito y pollo",
+            "steps": [
+              "Tritura los tomates, los pimientos, el chile scotch bonnet, una cebolla, el ajo y el jengibre hasta obtener una salsa fina.",
+              "Fríe la cebolla en rodajas en el aceite, añade el concentrado de tomate y fríelo hasta que se oscurezca; después añade la salsa triturada, el curry en polvo, el tomillo y el laurel.",
+              "Cuece a fuego lento hasta que la salsa se reduzca a la mitad y el aceite suba a la superficie.",
+              "Incorpora el arroz y el caldo, tapa bien (con papel de aluminio bajo la tapa) y cocina a fuego lento hasta que el arroz esté hecho; deja que el fondo se agarre un poco para conseguir el sabor ahumado «de fiesta».",
+              "Incorpora la mantequilla, si la usas, y sirve."
+            ],
+            "lines": [
+              {
+                "position": 4,
+                "preparation": "1 triturada, 1 en rodajas"
+              },
+              {
+                "position": 6,
+                "preparation": "fresco"
+              },
+              {
+                "position": 10,
+                "preparation": "seco"
+              },
+              {
+                "position": 13,
+                "preparation": "de grano largo, lavado"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -7473,6 +8953,74 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Mole poblano",
+            "summary": "Pavo en una salsa oscura y compleja de varios chiles secos, frutos secos, semillas, especias, fruta deshidratada y chocolate.",
+            "portion_note": "una pieza de pavo con salsa, arroz y tortillas",
+            "steps": [
+              "Cuece el pavo a fuego lento en agua con sal hasta que esté tierno y reserva el caldo.",
+              "Tuesta brevemente los chiles en una sartén sin aceite, ponlos en remojo en agua caliente durante 20 minutos y escúrrelos.",
+              "En la manteca de cerdo, fríe por turnos los frutos secos, el sésamo, las pasas, la tortilla, el pan, las especias, la cebolla y el ajo; asa los tomates y los tomatillos hasta que se tuesten por fuera.",
+              "Tritura todo con los chiles y un poco de caldo hasta obtener una pasta homogénea, y pásala por un colador si hace falta.",
+              "Fríe la pasta en un poco de manteca, removiendo, hasta que se oscurezca; añade el chocolate, el azúcar y el caldo, y cuece a fuego lento hasta obtener una salsa que cubra bien.",
+              "Añade el pavo y deja que se caliente bien. Sirve espolvoreado con semillas de sésamo."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "en trozos, o pollo"
+              },
+              {
+                "position": 2,
+                "preparation": "seco, sin semillas"
+              },
+              {
+                "position": 3,
+                "preparation": "seco, sin semillas"
+              },
+              {
+                "position": 4,
+                "preparation": "seco, sin semillas"
+              },
+              {
+                "position": 5,
+                "preparation": "seco"
+              },
+              {
+                "position": 9,
+                "preparation": "cortada en rodajas"
+              },
+              {
+                "position": 13,
+                "preparation": "y unas cuantas más para decorar"
+              },
+              {
+                "position": 15,
+                "preparation": "dura"
+              },
+              {
+                "position": 16,
+                "preparation": "una rebanada, duro"
+              },
+              {
+                "position": 17,
+                "preparation": "en rama"
+              },
+              {
+                "position": 20,
+                "preparation": "en grano"
+              },
+              {
+                "position": 21,
+                "preparation": "en grano"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -7688,6 +9236,47 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Guacamole",
+            "summary": "Aguacate maduro machacado con lima, cebolla, chile, cilantro y sal.",
+            "portion_note": "un cuenco pequeño para mojar, con totopos",
+            "steps": [
+              "Machaca en un molcajete la cebolla, el chile, la mitad del cilantro y una pizca de sal hasta formar una pasta (o aplástalos con un tenedor).",
+              "Añade el aguacate y aplástalo, dejando algo de textura.",
+              "Incorpora el zumo de lima, el tomate y el resto del cilantro; prueba de sal y sirve enseguida."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "maduro"
+              },
+              {
+                "position": 2,
+                "preparation": "exprimida"
+              },
+              {
+                "position": 3,
+                "preparation": "picada finamente"
+              },
+              {
+                "position": 4,
+                "preparation": "picado finamente"
+              },
+              {
+                "position": 5,
+                "preparation": "picado"
+              },
+              {
+                "position": 6,
+                "preparation": "sin semillas y cortados en dados"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -8015,6 +9604,75 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Tamales rojos (tamales de cerdo en chile rojo)",
+            "summary": "Masa de maíz batida con manteca de cerdo, rellena de cerdo en salsa de chile rojo, envuelta en hojas de maíz y cocida al vapor.",
+            "portion_note": "tres tamales",
+            "steps": [
+              "Cuece el cerdo a fuego lento en agua con sal hasta que se deshebre con facilidad; reserva el caldo.",
+              "Pon los chiles en remojo en agua caliente, tritúralos con el ajo, el comino, el orégano y caldo, y luego cuécelos a fuego lento con el cerdo deshebrado hasta que espese.",
+              "Bate la manteca hasta que esté esponjosa y luego incorpora, sin dejar de batir, la masa harina, la levadura química, la sal y el caldo tibio, hasta que una cucharada de masa flote en el agua.",
+              "Extiende masa sobre cada hoja ablandada, añade una cucharada de relleno, dobla la hoja y coloca los tamales de pie en una vaporera.",
+              "Cuece al vapor hasta que la masa se despegue limpiamente de la hoja."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "en trozos grandes",
+                "group": "relleno"
+              },
+              {
+                "position": 2,
+                "preparation": "seco, sin semillas",
+                "group": "relleno"
+              },
+              {
+                "position": 3,
+                "preparation": "seco, sin semillas",
+                "group": "relleno"
+              },
+              {
+                "position": 4,
+                "group": "relleno"
+              },
+              {
+                "position": 5,
+                "preparation": "molido",
+                "group": "relleno"
+              },
+              {
+                "position": 6,
+                "group": "relleno"
+              },
+              {
+                "position": 8,
+                "group": "masa"
+              },
+              {
+                "position": 9,
+                "preparation": "blanda",
+                "group": "masa"
+              },
+              {
+                "position": 10,
+                "group": "masa"
+              },
+              {
+                "position": 11,
+                "preparation": "tibio",
+                "group": "masa"
+              },
+              {
+                "position": 12,
+                "preparation": "remojadas en agua caliente"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -8285,6 +9943,58 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Ceviche peruano",
+            "summary": "Pescado blanco crudo marinado brevemente en zumo de lima con cebolla morada, ají y sal, servido con boniato y maíz.",
+            "portion_note": "un plato con boniato y maíz",
+            "steps": [
+              "Hierve el boniato y el maíz y déjalos enfriar.",
+              "Sazona el pescado con la sal, el ajo y el ají.",
+              "Vierte por encima el zumo de lima y mezcla durante dos minutos, hasta que el exterior se vuelva opaco.",
+              "Añade la cebolla y el cilantro y sirve enseguida con el boniato y el maíz; el jugo (leche de tigre) se puede beber en un vaso."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "muy fresco, corvina o lubina, en dados de 2 cm"
+              },
+              {
+                "position": 2,
+                "preparation": "exprimida (unos 250 ml de zumo)"
+              },
+              {
+                "position": 3,
+                "preparation": "cortada en rodajas muy finas, enjuagada"
+              },
+              {
+                "position": 4,
+                "preparation": "picado finamente, o habanero"
+              },
+              {
+                "position": 5,
+                "preparation": "rallado"
+              },
+              {
+                "position": 6,
+                "preparation": "picado"
+              },
+              {
+                "position": 8,
+                "preparation": "hervido y cortado en rodajas",
+                "group": "para servir"
+              },
+              {
+                "position": 9,
+                "preparation": "hervida, cortada en rodajas",
+                "group": "para servir"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -8616,6 +10326,79 @@
               7
             ],
             "v": 7
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Tarta de calabaza",
+            "summary": "Crema especiada de calabaza, huevos y leche evaporada horneada sobre una base de masa quebrada, que se sirve después de la cena de Acción de Gracias.",
+            "portion_note": "una porción, 1/8 de una tarta de 23 cm",
+            "steps": [
+              "Integra la mantequilla en la harina y la sal frotando con los dedos, liga con agua helada, envuelve la masa y refrigérala durante 30 minutos.",
+              "Estira la masa, forra con ella un molde para tarta de 23 cm y hornéala en blanco a 200 °C durante 15 minutos.",
+              "Bate la calabaza, la leche evaporada, los huevos, el azúcar y las especias hasta obtener una mezcla homogénea.",
+              "Vierte la mezcla en la base y hornea a 180 °C hasta que los bordes estén cuajados y el centro aún tiemble ligeramente.",
+              "Deja enfriar por completo, al menos dos horas, antes de cortar."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "group": "masa"
+              },
+              {
+                "position": 2,
+                "preparation": "fría, en dados",
+                "group": "masa"
+              },
+              {
+                "position": 3,
+                "group": "masa"
+              },
+              {
+                "position": 4,
+                "preparation": "helada",
+                "group": "masa"
+              },
+              {
+                "position": 5,
+                "group": "relleno"
+              },
+              {
+                "position": 6,
+                "group": "relleno"
+              },
+              {
+                "position": 7,
+                "group": "relleno"
+              },
+              {
+                "position": 8,
+                "group": "relleno"
+              },
+              {
+                "position": 9,
+                "preparation": "molida",
+                "group": "relleno"
+              },
+              {
+                "position": 10,
+                "preparation": "molido",
+                "group": "relleno"
+              },
+              {
+                "position": 11,
+                "preparation": "rallada",
+                "group": "relleno"
+              },
+              {
+                "position": 12,
+                "preparation": "molido",
+                "group": "relleno"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -8914,6 +10697,58 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Mapo tofu",
+            "summary": "Tofu tierno y carne picada de ternera en una salsa muy picante, que adormece la boca, de pasta de habas y chile, soja negra fermentada y pimienta de Sichuan.",
+            "portion_note": "una ración con arroz, como uno de varios platos para compartir",
+            "steps": [
+              "Escalda los dados de tofu en agua con sal a fuego suave durante dos minutos y escúrrelos.",
+              "Fríe la carne en el aceite hasta que esté crujiente y dorada.",
+              "Añade el doubanjiang y sofríe hasta que el aceite se vuelva rojo; después añade la soja negra fermentada, el aceite de chile, el ajo y el jengibre.",
+              "Incorpora el caldo, la salsa de soja y el tofu y cuece a fuego suave, empujando en lugar de remover para que el tofu se mantenga entero.",
+              "Espesa con la maicena disuelta, añadiéndola en dos o tres veces; sirve con pimienta de Sichuan y cebolleta esparcidas por encima."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "blando, cortado en dados de 2 cm"
+              },
+              {
+                "position": 4,
+                "preparation": "pasta de habas y chile de Pixian"
+              },
+              {
+                "position": 5,
+                "preparation": "soja negra fermentada, picada"
+              },
+              {
+                "position": 7,
+                "preparation": "picado"
+              },
+              {
+                "position": 8,
+                "preparation": "fresco, picado"
+              },
+              {
+                "position": 11,
+                "preparation": "disuelta en 3 cucharadas de agua"
+              },
+              {
+                "position": 12,
+                "preparation": "tostada y molida"
+              },
+              {
+                "position": 13,
+                "preparation": "cortadas en rodajas",
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -9244,6 +11079,77 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Jiaozi (empanadillas de cerdo y col)",
+            "summary": "Empanadillas hervidas en forma de media luna, de masa fina de trigo rellena de cerdo, col china, jengibre y cebolleta, que se comen en el Año Nuevo chino.",
+            "portion_note": "diez empanadillas",
+            "steps": [
+              "Mezcla la harina y el agua hasta obtener una masa firme, amásala hasta que quede lisa y déjala reposar tapada durante 30 minutos.",
+              "Mezcla los ingredientes del relleno, removiendo siempre en el mismo sentido hasta que la mezcla quede pegajosa.",
+              "Forma un cilindro con la masa, córtalo en 40 trozos y estira cada uno en un disco fino de unos 8 cm de diámetro.",
+              "Pon una cucharadita de relleno en cada disco, dóblalo en forma de media luna y pliega el borde para sellarlo.",
+              "Hierve las empanadillas por tandas; cada vez que el agua vuelva a hervir, añade una taza de agua fría, y cuando hierva por tercera vez, las empanadillas estarán listas.",
+              "Sírvelas con la salsa para mojar de vinagre y soja. Esconder una moneda en una de las empanadillas es una costumbre de Año Nuevo."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "común"
+              },
+              {
+                "position": 2,
+                "preparation": "fría"
+              },
+              {
+                "position": 3,
+                "group": "relleno"
+              },
+              {
+                "position": 4,
+                "preparation": "picada finamente, salada y exprimida",
+                "group": "relleno"
+              },
+              {
+                "position": 5,
+                "preparation": "fresco, rallado",
+                "group": "relleno"
+              },
+              {
+                "position": 6,
+                "preparation": "picadas finamente",
+                "group": "relleno"
+              },
+              {
+                "position": 7,
+                "group": "relleno"
+              },
+              {
+                "position": 8,
+                "group": "relleno"
+              },
+              {
+                "position": 9,
+                "group": "relleno"
+              },
+              {
+                "position": 10,
+                "group": "relleno"
+              },
+              {
+                "position": 11,
+                "group": "para mojar"
+              },
+              {
+                "position": 12,
+                "group": "para mojar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -9484,6 +11390,54 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Sopa de miso",
+            "summary": "Caldo dashi con miso, tofu sedoso, wakame y cebolleta, parte de la comida diaria japonesa de una sopa y tres platos.",
+            "portion_note": "un cuenco lacado pequeño",
+            "steps": [
+              "Prepara el dashi: deja el kombu en remojo en el agua durante 30 minutos, caliéntalo hasta justo antes de que empiece a hervir y retíralo, añade el katsuobushi, cuece a fuego suave un minuto, deja reposar y cuela.",
+              "Lleva 800 ml de dashi a un hervor suave y añade el tofu y el wakame.",
+              "Disuelve el miso en un cucharón de dashi caliente y vuelve a incorporarlo removiendo; no dejes que vuelva a hervir.",
+              "Sirve enseguida con la cebolleta."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "group": "dashi"
+              },
+              {
+                "position": 2,
+                "preparation": "un trozo de 10 cm",
+                "group": "dashi"
+              },
+              {
+                "position": 3,
+                "group": "dashi"
+              },
+              {
+                "position": 4,
+                "preparation": "seco, rehidratado en remojo"
+              },
+              {
+                "position": 5,
+                "preparation": "sedoso, en dados"
+              },
+              {
+                "position": 6,
+                "preparation": "blanco o mixto"
+              },
+              {
+                "position": 7,
+                "preparation": "cortadas en rodajas finas",
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -9758,6 +11712,62 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Ozōni (sopa de Año Nuevo al estilo de Kantō)",
+            "summary": "Sopa clara de dashi con mochi a la parrilla, pollo, kamaboko y verduras de hoja, que se toma la mañana de Año Nuevo.",
+            "portion_note": "un cuenco con uno o dos mochi",
+            "steps": [
+              "Prepara el dashi: deja el kombu en remojo en el agua durante 30 minutos, caliéntalo hasta justo antes de que empiece a hervir y retíralo, añade el katsuobushi, cuece a fuego suave un minuto, deja reposar y cuela.",
+              "Cuece el pollo en el dashi a fuego suave hasta que esté hecho; sazona con la salsa de soja y la sal.",
+              "Asa o tuesta los mochi hasta que se inflen y se doren ligeramente.",
+              "Pon mochi, kamaboko y komatsuna en cada cuenco, vierte por encima el caldo caliente con el pollo y termina con la piel de yuzu."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "group": "dashi"
+              },
+              {
+                "position": 2,
+                "preparation": "un trozo de 10 cm",
+                "group": "dashi"
+              },
+              {
+                "position": 3,
+                "group": "dashi"
+              },
+              {
+                "position": 4,
+                "preparation": "deshuesados, en trozos de un bocado"
+              },
+              {
+                "position": 5,
+                "preparation": "clara (usukuchi)"
+              },
+              {
+                "position": 7,
+                "preparation": "kirimochi cuadrado"
+              },
+              {
+                "position": 8,
+                "preparation": "en lonchas"
+              },
+              {
+                "position": 9,
+                "preparation": "escaldada, cortada en trozos de 4 cm"
+              },
+              {
+                "position": 10,
+                "preparation": "la piel, en tiras finas",
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -10094,6 +12104,69 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Bibimbap",
+            "summary": "Arroz cubierto de verduras aliñadas, ternera, un huevo frito y gochujang, que se mezcla en la mesa.",
+            "portion_note": "un cuenco grande",
+            "steps": [
+              "Marina la ternera en la mitad de la salsa de soja con el azúcar, un diente de ajo y un poco de aceite de sésamo.",
+              "Aliña por separado las espinacas escaldadas y los brotes con aceite de sésamo, ajo y sal.",
+              "Saltea la zanahoria, el calabacín y las setas de uno en uno en un poco de aceite, y después saltea la ternera.",
+              "Fríe los huevos por un solo lado, con la yema hacia arriba.",
+              "Pon arroz en cada cuenco, coloca las verduras y la ternera alrededor por encima, y añade un huevo, gochujang y semillas de sésamo; mézclalo todo bien antes de comer."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cocido"
+              },
+              {
+                "position": 2,
+                "preparation": "en tiras finas"
+              },
+              {
+                "position": 3,
+                "preparation": "para la ternera y las verduras"
+              },
+              {
+                "position": 5,
+                "preparation": "machacado"
+              },
+              {
+                "position": 7,
+                "preparation": "escaldadas y escurridas"
+              },
+              {
+                "position": 8,
+                "preparation": "escaldados"
+              },
+              {
+                "position": 9,
+                "preparation": "en juliana"
+              },
+              {
+                "position": 10,
+                "preparation": "en juliana"
+              },
+              {
+                "position": 11,
+                "preparation": "laminadas"
+              },
+              {
+                "position": 14,
+                "preparation": "aligerado con un poco de aceite de sésamo y agua"
+              },
+              {
+                "position": 15,
+                "preparation": "tostadas"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -10361,6 +12434,51 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Tteokguk (sopa de pasta de arroz)",
+            "summary": "Rodajas de pasta de arroz en un caldo claro de ternera con tiras de huevo, alga nori y cebolleta, que se toma en el Año Nuevo coreano.",
+            "portion_note": "un cuenco grande",
+            "steps": [
+              "Cuece el pecho de ternera a fuego suave en el agua con el ajo hasta que esté tierno; sácalo, desmenúzalo y reserva el caldo.",
+              "Sazona el caldo con la salsa de soja para sopas y la sal y llévalo a ebullición.",
+              "Añade las rodajas de pasta de arroz y cuécelas hasta que estén blandas y floten.",
+              "Reparte la sopa en cuencos con un cucharón y cubre con la ternera, las tiras de huevo, el gim, la cebolleta, el aceite de sésamo y la pimienta."
+            ],
+            "lines": [
+              {
+                "position": 3,
+                "preparation": "machacado"
+              },
+              {
+                "position": 4,
+                "preparation": "cortados en diagonal, en remojo 30 minutos"
+              },
+              {
+                "position": 7,
+                "preparation": "con la clara y la yema separadas, fritos en láminas finas y cortados en tiras",
+                "group": "para decorar"
+              },
+              {
+                "position": 8,
+                "preparation": "en lámina, tostado y desmenuzado",
+                "group": "para decorar"
+              },
+              {
+                "position": 9,
+                "preparation": "cortadas en rodajas",
+                "group": "para decorar"
+              },
+              {
+                "position": 10,
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -10710,6 +12828,75 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Pad thai",
+            "summary": "Fideos de arroz salteados con tamarindo, salsa de pescado, azúcar de palma, huevo, tofu y gambas secas, cubiertos de cacahuetes y lima.",
+            "portion_note": "un plato",
+            "steps": [
+              "Cuece a fuego suave el tamarindo, la salsa de pescado y el azúcar de palma hasta que el azúcar se disuelva.",
+              "Saltea el ajo, la chalota, el tofu, las gambas secas y las gambas peladas en el aceite en un wok bien caliente.",
+              "Añade los fideos escurridos y la salsa y mezcla hasta que los fideos estén blandos.",
+              "Aparta todo a un lado, revuelve los huevos y después mézclalo todo con los brotes de soja y el cebollino.",
+              "Sirve con cacahuetes, lima y copos de guindilla."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "planos y secos (sen lek), remojados en agua tibia"
+              },
+              {
+                "position": 2,
+                "group": "salsa"
+              },
+              {
+                "position": 3,
+                "group": "salsa"
+              },
+              {
+                "position": 4,
+                "group": "salsa"
+              },
+              {
+                "position": 6,
+                "preparation": "picado"
+              },
+              {
+                "position": 7,
+                "preparation": "picada"
+              },
+              {
+                "position": 8,
+                "preparation": "firme, en dados pequeños"
+              },
+              {
+                "position": 10,
+                "preparation": "peladas"
+              },
+              {
+                "position": 13,
+                "preparation": "en trozos de 4 cm"
+              },
+              {
+                "position": 14,
+                "preparation": "tostados, picados",
+                "group": "para decorar"
+              },
+              {
+                "position": 15,
+                "preparation": "en gajos",
+                "group": "para decorar"
+              },
+              {
+                "position": 16,
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -11111,6 +13298,78 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Phở bò (sopa de fideos con ternera)",
+            "summary": "Caldo claro de ternera especiado con cebolla y jengibre tostados al fuego, anís estrellado y canela, sobre fideos de arroz planos con ternera en lonchas y hierbas frescas.",
+            "portion_note": "un cuenco grande con caldo",
+            "steps": [
+              "Escalda los huesos en agua hirviendo durante 5 minutos, escúrrelos y acláralos para que el caldo quede claro.",
+              "Tuesta la cebolla y el jengibre directamente sobre la llama o bajo el grill hasta que se chamusquen; tuesta las especias en una sartén sin aceite.",
+              "Cuece a fuego suave en el agua los huesos, el pecho, la cebolla, el jengibre, las especias y el azúcar cande, espumando; saca el pecho cuando esté tierno, al cabo de unas 2 horas.",
+              "Cuela el caldo y sazónalo con la salsa de pescado y la sal.",
+              "Cuece los fideos, ponlos en cuencos con el pecho en lonchas y el solomillo crudo, y vierte encima el caldo hirviendo para que se cocine la carne.",
+              "Sirve con las hierbas, los brotes, la lima y el chile aparte."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "de caña con tuétano y de rodilla, escaldados"
+              },
+              {
+                "position": 4,
+                "preparation": "partida por la mitad, chamuscada"
+              },
+              {
+                "position": 5,
+                "preparation": "fresco, partido por la mitad, chamuscado"
+              },
+              {
+                "position": 7,
+                "preparation": "en rama"
+              },
+              {
+                "position": 14,
+                "preparation": "planos (bánh phở)"
+              },
+              {
+                "position": 15,
+                "preparation": "en lonchas muy finas, crudo",
+                "group": "para servir"
+              },
+              {
+                "position": 16,
+                "group": "para servir"
+              },
+              {
+                "position": 17,
+                "group": "para servir"
+              },
+              {
+                "position": 18,
+                "preparation": "cortadas en rodajas",
+                "group": "para servir"
+              },
+              {
+                "position": 19,
+                "group": "para servir"
+              },
+              {
+                "position": 20,
+                "preparation": "en gajos",
+                "group": "para servir"
+              },
+              {
+                "position": 21,
+                "preparation": "cortado en rodajas",
+                "group": "para servir"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -11403,6 +13662,56 @@
               8
             ],
             "v": 8
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Risotto alla milanese",
+            "summary": "Risotto de Milán de color amarillo azafrán, cocinado con mantequilla, tuétano y caldo, y terminado con parmesano.",
+            "portion_note": "un cuenco poco profundo",
+            "steps": [
+              "Derrite la mantequilla con el tuétano y rehoga la cebolla sin que tome color.",
+              "Añade el arroz y remueve hasta que los granos estén calientes y bien impregnados.",
+              "Vierte el vino y deja que se evapore.",
+              "Añade el caldo caliente cazo a cazo, sin dejar de remover, y espera a que cada cazo se absorba antes de añadir el siguiente.",
+              "Incorpora el azafrán con su líquido y cocina hasta que el arroz esté cremoso pero todavía firme al morderlo.",
+              "Fuera del fuego, incorpora batiendo la mantequilla fría y el parmesano, tapa y deja reposar dos minutos antes de servir."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "mantenido caliente"
+              },
+              {
+                "position": 2,
+                "preparation": "en hebras, remojado en un cazo del caldo caliente"
+              },
+              {
+                "position": 4,
+                "preparation": "de vacuno, picado"
+              },
+              {
+                "position": 5,
+                "preparation": "picada finamente"
+              },
+              {
+                "position": 7,
+                "preparation": "seco"
+              },
+              {
+                "position": 8,
+                "preparation": "fría, en dados",
+                "group": "para terminar"
+              },
+              {
+                "position": 9,
+                "preparation": "rallado fino",
+                "group": "para terminar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -11635,6 +13944,41 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Spaghetti alla carbonara",
+            "summary": "Pasta romana con guanciale crujiente, yemas de huevo, pecorino romano y abundante pimienta negra, cremosa sin necesidad de nata.",
+            "portion_note": "un plato, 100 g de pasta seca",
+            "steps": [
+              "Cuece los espaguetis en agua hirviendo bien salada hasta que estén justo al dente.",
+              "Mientras tanto, dora el guanciale en una sartén sin aceite a fuego medio hasta que suelte la grasa y quede crujiente; después apaga el fuego.",
+              "Bate las yemas, el huevo, el pecorino y la mayor parte de la pimienta hasta obtener una pasta espesa.",
+              "Escurre la pasta, reservando una taza del agua de cocción, y mézclala en la sartén del guanciale fuera del fuego.",
+              "Añade la mezcla de huevo con un chorrito del agua de la pasta y mezcla rápidamente hasta que quede cremosa; no dejes que el huevo se cuaje. Sirve con más pecorino y pimienta."
+            ],
+            "lines": [
+              {
+                "position": 2,
+                "preparation": "cortado en tiras cortas"
+              },
+              {
+                "position": 5,
+                "preparation": "rallado fino, y un poco más para servir"
+              },
+              {
+                "position": 6,
+                "preparation": "molida gruesa"
+              },
+              {
+                "position": 7,
+                "preparation": "para el agua de la pasta"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -12005,6 +14349,68 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Bœuf bourguignon",
+            "summary": "Ternera guisada lentamente en vino tinto con dados de panceta, cebollitas y champiñones.",
+            "portion_note": "un cucharón de guiso con verduras, acompañado de patatas o pan",
+            "steps": [
+              "Precalienta el horno a 160 °C. Dora la panceta en el aceite en una cazuela y luego retírala.",
+              "Seca bien la ternera y dórala por tandas en la grasa; resérvala.",
+              "Rehoga la cebolla y la zanahoria en la misma cazuela y luego incorpora el ajo, la harina y el concentrado de tomate.",
+              "Devuelve la ternera y la panceta a la cazuela, añade el vino, el caldo y las hierbas atadas en un manojo, y lleva a ebullición suave.",
+              "Tapa y guisa en el horno hasta que la ternera esté muy tierna.",
+              "Mientras tanto, dora las cebollitas y los champiñones en mantequilla; añádelos al guiso durante los últimos 20 minutos. Salpimienta y retira las hierbas."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cortada en dados de 5 cm"
+              },
+              {
+                "position": 4,
+                "preparation": "cortada en rodajas"
+              },
+              {
+                "position": 5,
+                "preparation": "cortada en rodajas"
+              },
+              {
+                "position": 6,
+                "preparation": "machacado"
+              },
+              {
+                "position": 9,
+                "preparation": "un tinto joven de Borgoña"
+              },
+              {
+                "position": 11,
+                "preparation": "en ramitas"
+              },
+              {
+                "position": 13,
+                "preparation": "solo los tallos"
+              },
+              {
+                "position": 14,
+                "preparation": "peladas",
+                "group": "para decorar"
+              },
+              {
+                "position": 15,
+                "preparation": "pequeños, cortados en cuartos",
+                "group": "para decorar"
+              },
+              {
+                "position": 16,
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -12293,6 +14699,57 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Ratatouille",
+            "summary": "Guiso provenzal de berenjena, calabacín, pimientos y tomate en aceite de oliva con hierbas, la forma clásica de aprovechar la abundancia de finales del verano.",
+            "portion_note": "un cucharón generoso como plato principal, la mitad como guarnición",
+            "steps": [
+              "Fríe la berenjena en la mitad del aceite hasta que esté dorada; resérvala. Haz lo mismo con el calabacín.",
+              "Rehoga la cebolla y los pimientos en el aceite restante y luego añade el ajo.",
+              "Añade los tomates, el tomillo y el laurel, y cuece a fuego lento hasta que espese.",
+              "Devuelve la berenjena y el calabacín a la cazuela y cuece a fuego suave hasta que todo esté tierno pero sin deshacerse.",
+              "Salpimienta, retira el laurel y el tomillo, y termina con la albahaca troceada. Sirve caliente, templado o frío."
+            ],
+            "lines": [
+              {
+                "position": 2,
+                "preparation": "cortada en rodajas"
+              },
+              {
+                "position": 3,
+                "preparation": "cortado en tiras"
+              },
+              {
+                "position": 4,
+                "preparation": "cortada en dados de 2 cm"
+              },
+              {
+                "position": 5,
+                "preparation": "cortado en dados de 2 cm"
+              },
+              {
+                "position": 6,
+                "preparation": "laminado"
+              },
+              {
+                "position": 7,
+                "preparation": "pelados y picados"
+              },
+              {
+                "position": 8,
+                "preparation": "en ramitas"
+              },
+              {
+                "position": 10,
+                "preparation": "troceada con las manos"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -12593,6 +15050,53 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Paella valenciana",
+            "summary": "Arroz cocinado en una paellera ancha y poco profunda con pollo, conejo, judías verdes y garrofón, aromatizado con azafrán y romero.",
+            "portion_note": "un plato servido de la paellera, con algo de socarrat",
+            "steps": [
+              "Calienta el aceite en una paellera de 40 cm y dora el pollo y el conejo lentamente con un poco de sal.",
+              "Añade las judías verdes y el garrofón y sofríe unos minutos; luego, el tomate y el pimentón.",
+              "Vierte el agua, añade el azafrán y los caracoles, y cuece a fuego lento para hacer un caldo; prueba de sal.",
+              "Reparte el arroz de manera uniforme por toda la paellera y no vuelvas a removerlo. Cocina a fuego fuerte y luego bájalo a medida que el arroz absorbe el caldo.",
+              "Pon el romero por encima durante los últimos minutos, deja que se tueste el fondo (socarrat) y luego deja reposar la paellera fuera del fuego antes de servir."
+            ],
+            "lines": [
+              {
+                "position": 2,
+                "preparation": "troceado en piezas pequeñas"
+              },
+              {
+                "position": 3,
+                "preparation": "troceado en piezas pequeñas"
+              },
+              {
+                "position": 4,
+                "preparation": "despuntadas y cortadas por la mitad"
+              },
+              {
+                "position": 5,
+                "preparation": "fresco, o seco y remojado (garrofó)"
+              },
+              {
+                "position": 6,
+                "preparation": "rallados"
+              },
+              {
+                "position": 11,
+                "preparation": "una ramita"
+              },
+              {
+                "position": 12,
+                "preparation": "limpios y cocidos"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -12838,6 +15342,48 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Gazpacho",
+            "summary": "Sopa fría andaluza de tomate crudo, pepino, pimiento, ajo, pan, aceite de oliva y vinagre.",
+            "portion_note": "un cuenco o dos vasos altos",
+            "steps": [
+              "Tritura el tomate, el pepino, el pimiento, el ajo y el pan remojado hasta que quede muy fino.",
+              "Con la batidora en marcha, añade el aceite de oliva y después el vinagre y la sal.",
+              "Pásalo por un colador para que quede fino, aligéralo con agua fría y prueba.",
+              "Enfría en la nevera al menos dos horas y sirve muy frío."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "muy maduros, picados"
+              },
+              {
+                "position": 2,
+                "preparation": "pelado y picado"
+              },
+              {
+                "position": 3,
+                "preparation": "picado"
+              },
+              {
+                "position": 5,
+                "preparation": "del día anterior, remojado en agua"
+              },
+              {
+                "position": 6,
+                "preparation": "virgen extra"
+              },
+              {
+                "position": 8,
+                "preparation": "fría"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -13198,6 +15744,76 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Musaca",
+            "summary": "Capas horneadas de berenjena frita y cordero especiado en tomate, bajo una gruesa capa gratinada de bechamel.",
+            "portion_note": "un cuadrado, 1/6 de una fuente de 23 x 30 cm",
+            "steps": [
+              "Enjuaga y seca la berenjena salada y fríela (o úntala con aceite y ásala en el horno) hasta que esté dorada.",
+              "Dora el cordero con la cebolla y el ajo, añade el vino, los tomates, la canela y la pimienta de Jamaica, y cuece a fuego lento hasta que espese.",
+              "Para la bechamel, cocina juntas la mantequilla y la harina, incorpora la leche batiendo con unas varillas y cuece a fuego lento hasta que espese; fuera del fuego, incorpora batiendo las yemas, la nuez moscada y la mitad del queso.",
+              "En una fuente, coloca por capas la mitad de la berenjena, toda la carne y el resto de la berenjena; extiende la bechamel por encima y espolvorea el queso restante.",
+              "Hornea a 180 °C hasta que esté muy dorada y luego deja reposar 20 minutos antes de cortar."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cortada en rodajas de 1 cm de grosor y salada"
+              },
+              {
+                "position": 4,
+                "preparation": "picada finamente"
+              },
+              {
+                "position": 5,
+                "preparation": "machacado"
+              },
+              {
+                "position": 7,
+                "preparation": "de lata"
+              },
+              {
+                "position": 8,
+                "preparation": "molida"
+              },
+              {
+                "position": 9,
+                "preparation": "molida"
+              },
+              {
+                "position": 10,
+                "group": "bechamel"
+              },
+              {
+                "position": 11,
+                "group": "bechamel"
+              },
+              {
+                "position": 12,
+                "preparation": "tibia",
+                "group": "bechamel"
+              },
+              {
+                "position": 13,
+                "group": "bechamel"
+              },
+              {
+                "position": 14,
+                "preparation": "rallada",
+                "group": "bechamel"
+              },
+              {
+                "position": 15,
+                "preparation": "rallado, o parmesano",
+                "group": "bechamel"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -13516,6 +16132,53 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Pudin de Navidad",
+            "summary": "Pudin oscuro y contundente cocido al vapor, de fruta desecada, sebo, miga de pan, especias y brandy, que se prepara con semanas de antelación y se sirve flambeado.",
+            "portion_note": "una porción, 1/8 de un pudin de 1,2 litros",
+            "steps": [
+              "Deja la fruta desecada y la piel confitada en remojo toda la noche en el brandy, la cerveza stout y el zumo de naranja.",
+              "Mezcla todos los ingredientes restantes con la fruta remojada; tradicionalmente esto se hace el Stir-up Sunday, y todos los de la casa participan removiendo.",
+              "Pasa la mezcla a un molde para pudin de 1,2 litros untado con mantequilla, presionándola bien, cúbrelo con papel de horno plisado y papel de aluminio, y átalo con cordel.",
+              "Cuece al vapor durante 6 horas, reponiendo el agua hirviendo. Deja enfriar, vuelve a cubrirlo y guárdalo en un lugar fresco de 4 a 8 semanas.",
+              "El día de Navidad, vuelve a cocerlo al vapor durante 2 horas, desmóldalo y, si quieres, flambéalo con brandy templado."
+            ],
+            "lines": [
+              {
+                "position": 4,
+                "preparation": "picada"
+              },
+              {
+                "position": 7,
+                "preparation": "la ralladura y el zumo"
+              },
+              {
+                "position": 8,
+                "preparation": "rallado"
+              },
+              {
+                "position": 9,
+                "preparation": "blanca y fresca"
+              },
+              {
+                "position": 10,
+                "preparation": "con levadura incorporada"
+              },
+              {
+                "position": 14,
+                "preparation": "batidos"
+              },
+              {
+                "position": 15,
+                "preparation": "para untar el molde"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -13770,6 +16433,44 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Latkes de patata",
+            "summary": "Tortitas fritas y crujientes de patata y cebolla ralladas, que se comen en Janucá con nata agria o compota de manzana.",
+            "portion_note": "cuatro latkes",
+            "steps": [
+              "Escurre con fuerza la patata y la cebolla ralladas en un paño para eliminar todo el líquido posible; conserva el almidón que se deposita en el fondo del líquido.",
+              "Mezcla la patata, la cebolla y el almidón con los huevos, la harina de matzá, la sal y la pimienta.",
+              "Calienta 1 cm de aceite en una sartén de fondo grueso y fríe cucharadas aplanadas de la mezcla hasta que estén muy doradas y crujientes por ambos lados.",
+              "Escúrrelas sobre papel absorbente y sírvelas calientes con nata agria o compota de manzana."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "harinosas, peladas y ralladas en tiras gruesas"
+              },
+              {
+                "position": 2,
+                "preparation": "rallada"
+              },
+              {
+                "position": 7,
+                "preparation": "para freír"
+              },
+              {
+                "position": 8,
+                "group": "para servir"
+              },
+              {
+                "position": 9,
+                "group": "para servir"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -14107,6 +16808,79 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Tuh'u (guiso babilónico de cordero y remolacha)",
+            "summary": "Un guiso de cordero con cerveza, remolacha, puerro y hierbas frescas, procedente de una de las colecciones de recetas escritas más antiguas que se conservan.",
+            "portion_note": "un cuenco de guiso con su caldo",
+            "steps": [
+              "Calienta la grasa en una olla de fondo grueso y dora el cordero por todos los lados.",
+              "Añade el agua, la sal, la cerveza, la cebolla, la chalota, el comino y la remolacha, y lleva a ebullición suave.",
+              "Cuece a fuego lento, parcialmente tapado, hasta que el cordero esté tierno.",
+              "Machaca juntos el puerro y el ajo, incorpóralos con la rúcula y el cilantro fresco, y cuece a fuego lento unos minutos más.",
+              "Sirve espolvoreado con las semillas de cilantro molidas y la parte verde del puerro en rodajas (el kurrat de la tablilla, un puerro egipcio)."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "cortada en trozos de 3 cm"
+              },
+              {
+                "position": 2,
+                "preparation": "o aceite de oliva"
+              },
+              {
+                "position": 5,
+                "preparation": "una cerveza turbia de trigo o de cebada"
+              },
+              {
+                "position": 6,
+                "preparation": "picada"
+              },
+              {
+                "position": 7,
+                "preparation": "picada"
+              },
+              {
+                "position": 8,
+                "preparation": "molido"
+              },
+              {
+                "position": 9,
+                "preparation": "pelada y cortada en dados"
+              },
+              {
+                "position": 10,
+                "preparation": "picada"
+              },
+              {
+                "position": 11,
+                "preparation": "picado"
+              },
+              {
+                "position": 12,
+                "preparation": "solo la parte blanca, picado finamente"
+              },
+              {
+                "position": 13,
+                "preparation": "machacado"
+              },
+              {
+                "position": 14,
+                "preparation": "molidas",
+                "group": "para terminar"
+              },
+              {
+                "position": 15,
+                "preparation": "solo la parte verde, cortado en rodajas finas, en lugar de kurrat",
+                "group": "para terminar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -14327,6 +17101,45 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Libum (pastel romano de queso)",
+            "summary": "Un pequeño pastel horneado de queso fresco, harina y huevo, cocido sobre hojas de laurel y ofrecido a los dioses del hogar.",
+            "portion_note": "un pastelito",
+            "steps": [
+              "Calienta el horno a 200 °C.",
+              "Aplasta el queso hasta que quede liso y luego incorpora la harina y el huevo hasta obtener una masa blanda.",
+              "Divide la masa en cuatro, forma panecillos redondos y coloca cada uno sobre dos hojas de laurel en una bandeja de horno.",
+              "Hornea hasta que estén dorados y firmes, unos 35 a 40 minutos.",
+              "Sírvelos tibios, solos como los presenta Catón, o con miel tibia por encima."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "escurrida, o queso fresco de cuajada"
+              },
+              {
+                "position": 2,
+                "preparation": "harina de trigo común"
+              },
+              {
+                "position": 3,
+                "preparation": "batidos"
+              },
+              {
+                "position": 4,
+                "preparation": "fresco"
+              },
+              {
+                "position": 5,
+                "preparation": "tibia, para verter por encima"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,
@@ -14591,6 +17404,51 @@
             ],
             "c": 6,
             "v": 6
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Manjar blanco (blank maunger medieval)",
+            "summary": "Un plato blanco de capón desmenuzado y arroz cocidos a fuego lento en leche de almendras con azúcar, decorado con almendras fritas y grageas de anís.",
+            "portion_note": "un cuenco",
+            "steps": [
+              "Escalfa el pollo en el caldo hasta que esté hecho; luego sácalo y desmenúzalo lo más fino posible.",
+              "Muele las almendras peladas, vierte por encima 600 ml del caldo caliente, déjalas reposar una hora y luego cuélalas por un paño para obtener leche de almendras.",
+              "Cuece el arroz en la leche de almendras a fuego lento, removiendo, hasta que esté blando y espeso.",
+              "Incorpora el pollo desmenuzado, la manteca, el azúcar y la sal, y cuece hasta que esté muy espeso.",
+              "Sirve en cuencos con almendras fritas y grageas de anís por encima."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "o un capón, escalfada y desmenuzada finamente"
+              },
+              {
+                "position": 3,
+                "preparation": "peladas"
+              },
+              {
+                "position": 4,
+                "preparation": "de grano corto"
+              },
+              {
+                "position": 5,
+                "preparation": "la «grasa blanca» de la receta"
+              },
+              {
+                "position": 8,
+                "preparation": "peladas, fritas en un poco de manteca",
+                "group": "para decorar"
+              },
+              {
+                "position": 9,
+                "preparation": "grageas de anís recubiertas de azúcar, si las encuentras",
+                "group": "para decorar"
+              }
+            ],
+            "c": 9,
+            "v": 9
           }
         ],
         "c": 1,

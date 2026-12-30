@@ -249,7 +249,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   header { padding: 6px 10px; gap: 6px 10px; }
   h1 { font-size: 16px; }
   nav { order: 3; width: 100%; } nav button { flex: 1 1 auto; padding: 0 4px; height: 40px; font-size: 14px; }
-  #find { flex: 1; } #q { width: 100%; font-size: 16px; }
+  #voiceWrap, #likedOnly { order: 1; } #find { flex: 1 1 130px; } #q { width: 100%; font-size: 16px; } /* the search beside the language, where there is room for it */
   #sortWrap, #axes { order: 4; width: 100%; } #axes label { flex: 1; } select { flex: 1; font-size: 16px; }
   footer { padding: 6px 10px; } #hint { display: none; } #zoomer { margin-left: auto; }
   #src, #bgcredit { display: none; }
@@ -300,7 +300,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
     <label>Across <select id="across"></select></label>
   </span>
   <label id="dietWrap">Diet <select id="diet"><option value="">Any</option></select></label>
-  <label id="langWrap" title="Language of the recipes, remembered in this browser"><span>Language</span> <select id="lang"><option value="en">English</option><option value="it">Italiano</option></select></label>
+  <label id="langWrap" title="Language of the recipes, remembered in this browser"><span>Language</span> <select id="lang"><option value="en">English</option><option value="it">Italiano</option><option value="es">Español</option></select></label>
   <label id="voiceWrap" title="Voice for Read out, remembered in this browser">Voice <select id="voice"></select></label>
   <button id="likedOnly" aria-pressed="false" title="Show only the recipes you liked in this browser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg>Liked <span id="likedCount"></span></button>
   <div id="find">
@@ -402,7 +402,7 @@ function split(text) {
 'use strict';
 const $ = id => document.getElementById(id);
 /* Language: the recipes' own text in English, or a translation from recipe.translations; kept in this browser */
-const LANG_KEY = 'lang', LANGS = { en: 'English', it: 'Italiano' };
+const LANG_KEY = 'lang', LANGS = { en: 'English', it: 'Italiano', es: 'Español' };
 let lang = 'en';
 try { const v = localStorage.getItem(LANG_KEY); if (LANGS[v]) lang = v; } catch { /* storage blocked */ }
 // A shared link carries its language and voice: they win over this browser's and are kept, so the
@@ -418,7 +418,7 @@ const VOICE_FILE = /^piper-[a-z]{2,3}_[A-Z]{2}-[a-z0-9_]+(?:-[a-z0-9_]+)*-(?:x_l
   }
 }
 document.documentElement.lang = lang;
-// The page's own words in Italian; anything missing stays English
+// The page's own words in each language; anything missing stays English
 const IT = {
   Timeline: 'Linea del tempo', Orbit: 'Orbita', Grid: 'Griglia', Spectrum: 'Spettro', Map: 'Mappa', 'Sort by': 'Ordina per',
   'First recorded': 'Prima attestazione', 'Total time': 'Tempo totale', Ingredients: 'Ingredienti', 'Portion size': 'Porzione', 'Diets it suits': 'Diete adatte',
@@ -433,9 +433,26 @@ const IT = {
   'Without alcohol': 'Senza alcol', 'No matches': 'Nessun risultato', 'No liked recipes yet': 'Ancora nessun preferito', match: 'risultato', matches: 'risultati',
   easy: 'facile', medium: 'media', hard: 'difficile', serves: 'per', 'to taste': 'q.b.', 'Fewer servings': 'Meno porzioni', 'More servings': 'Più porzioni',
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
-  'not read directly': 'non letta direttamente', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
+  'not read directly': 'non letta direttamente', 'high quality': 'alta qualità', 'low quality': 'bassa qualità', 'x low quality': 'qualità molto bassa', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
 };
-const t = s => lang === 'it' ? IT[s] ?? s : s;
+const ES = {
+  Timeline: 'Cronología', Orbit: 'Órbita', Grid: 'Cuadrícula', Spectrum: 'Espectro', Map: 'Mapa', 'Sort by': 'Ordenar por',
+  'First recorded': 'Primera mención', 'Total time': 'Tiempo total', Ingredients: 'Ingredientes', 'Portion size': 'Tamaño de la ración', 'Diets it suits': 'Dietas adecuadas',
+  Down: 'Vertical', Across: 'Horizontal', Diet: 'Dieta', Any: 'Todas', Voice: 'Voz', Language: 'Idioma', Liked: 'Favoritas',
+  'Dish, ingredient, cuisine, occasion': 'Plato, ingrediente, cocina, ocasión', 'Loading the recipes…': 'Cargando las recetas…',
+  'Point to preview, scroll to zoom in, click to open. Colour shows when a dish was first recorded.': 'Señala para ver un avance, desplázate para acercar y haz clic para abrir. El color indica cuándo se menciona un plato por primera vez.',
+  'About the data': 'Sobre los datos', 'Zoom out': 'Alejar', 'Show in orbit': 'Ver en órbita', 'Read out': 'Leer en voz alta', Stop: 'Detener',
+  Minimize: 'Minimizar', Expand: 'Ampliar', 'Loading the voice…': 'Cargando la voz…', 'Could not read out: ': 'No se pudo leer en voz alta: ',
+  Serves: 'Raciones', Optional: 'Opcional', Method: 'Preparación', Portion: 'Ración', Origin: 'Origen', Diets: 'Dietas', 'Adapting it': 'Cómo adaptarla',
+  'To drink': 'Para beber', When: 'Cuándo', Linked: 'Relacionadas', 'Shares ingredients': 'Ingredientes en común', Sources: 'Fuentes', Cuisine: 'Cocina',
+  Prep: 'Preparación', Cook: 'Cocción', Resting: 'Reposo', 'Per portion': 'Por ración', Difficulty: 'Dificultad', Disputed: 'Discutido',
+  'Without alcohol': 'Sin alcohol', 'No matches': 'Sin resultados', 'No liked recipes yet': 'Aún no hay favoritas', match: 'resultado', matches: 'resultados',
+  easy: 'fácil', medium: 'media', hard: 'difícil', serves: 'para', 'to taste': 'al gusto', 'Fewer servings': 'Menos raciones', 'More servings': 'Más raciones',
+  Like: 'Me gusta', Unlike: 'Ya no me gusta', 'Photo: ': 'Foto: ', via: 'vía', 'About ': 'Unos ', ' g per portion': ' g por ración', 'First record: ': 'Primera mención: ',
+  'not read directly': 'no consultada directamente', 'high quality': 'alta calidad', 'low quality': 'baja calidad', 'x low quality': 'calidad muy baja', 'Copy link': 'Copiar enlace', Pause: 'Pausa', Continue: 'Continuar', Share: 'Compartir', 'Link copied': 'Enlace copiado', 'Could not copy the link': 'No se pudo copiar el enlace', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Sin alérgenos que declarar.',
+};
+const STRINGS = { it: IT, es: ES };
+const t = s => STRINGS[lang]?.[s] ?? s;
 const trOf = (r, L) => L === 'en' ? null : (Array.isArray(r?.translations) ? r.translations : []).find(x => x.translation_key?.language === L) || null;
 const nameIn = (x, L) => L === 'en' ? null : (Array.isArray(x?.names) ? x.names : []).find(v => v.language === L)?.name || null;
 // The recipe's words in language L, falling back to English where a translation is missing
@@ -463,11 +480,20 @@ const LANE_OF = { europe: 1, africa: 2, middle_east: 2, south_asia: 3, east_asia
 const REGION = { europe: 'Europe', africa: 'Africa', middle_east: 'Middle East', south_asia: 'South Asia', east_asia: 'East Asia', southeast_asia: 'Southeast Asia', north_america: 'North America', latin_america: 'Latin America' };
 // Staples say nothing about how two dishes relate
 const STAPLE = new Set(['salt', 'water', 'black-pepper', 'onion', 'garlic', 'olive-oil', 'vegetable-oil', 'sugar', 'flour', 'butter', 'egg', 'lemon', 'lime', 'tomato', 'tomato-paste', 'bay-leaf', 'chicken-stock']);
-const fmtYear = y => y == null ? (lang === 'it' ? 'Senza data' : 'Undated') : y < 0 ? `${-y} ${lang === 'it' ? 'a.C.' : 'BCE'}` : String(y);
+const ERA = { en: ['Undated', 'BCE'], it: ['Senza data', 'a.C.'], es: ['Sin fecha', 'a. C.'] };
+const fmtYear = y => y == null ? (ERA[lang] || ERA.en)[0] : y < 0 ? `${-y} ${(ERA[lang] || ERA.en)[1]}` : String(y);
+const roman = k => [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]
+  .reduce((out, [v, r]) => { while (k >= v) { out += r; k -= v; } return out; }, '');
 const ord = k => k + (k % 100 > 10 && k % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][k % 10] || 'th');
 const whenEn = o => o.year == null ? (o.year_precision === 'legend' ? 'Legend only' : 'Undated') : o.year_precision === 'century' ? (o.year < 0 ? `${ord(Math.floor(-o.year / 100) + 1)} century BCE` : `${ord(Math.floor(o.year / 100) + 1)} century`)
   : o.year_precision === 'decade' ? fmtYear(o.year) + 's' : (o.year_precision === 'approximate' ? 'c. ' : o.year_precision === 'legend' ? 'Legend: ' : '') + fmtYear(o.year);
 const when = o => {
+  if (lang === 'es') {
+    if (o.year == null) return o.year_precision === 'legend' ? 'Solo leyenda' : 'Sin fecha';
+    if (o.year_precision === 'century') return `siglo ${roman(Math.floor(Math.abs(o.year) / 100) + 1)}${o.year < 0 ? ' a. C.' : ''}`;
+    if (o.year_precision === 'decade') return `años ${o.year}`;
+    return (o.year_precision === 'approximate' ? 'h. ' : o.year_precision === 'legend' ? 'Leyenda: ' : '') + fmtYear(o.year);
+  }
   if (lang !== 'it') return whenEn(o);
   if (o.year == null) return o.year_precision === 'legend' ? 'Solo leggenda' : 'Senza data';
   if (o.year_precision === 'century') return `${Math.floor(Math.abs(o.year) / 100) + 1}° secolo${o.year < 0 ? ' a.C.' : ''}`;
@@ -500,7 +526,7 @@ function build(d) {
     const tr = trOf(r, lang), n = { id: r.recipe_id, type: 'recipe', name: tr?.name || r.name, year: o.year ?? null, summary: tr?.summary || r.summary, raw: r, cuisine: c, root: rootOf(c),
       lane: c.period ? 0 : LANE_OF[c.world_region] ?? 1, img: list(r.images)[0], links: [], kin: [] };
     const cn = nameIn(c, lang);
-    n.group = cn ? cn.replace(/^Cucina (dell[’'] ?|del |della )?/i, '').replace(/^./, x => x.toUpperCase()) : c.name.replace(/ cuisine$/, '');
+    n.group = cn ? cn.replace(/^Cucina (dell[’'] ?|del |della )?|^Cocina (de la |del |de )?/i, '').replace(/^./, x => x.toUpperCase()) : c.name.replace(/ cuisine$/, '');
     const en = list(r.ingredients).map(l => ({ ...l, ing: D.ingredient[l.ingredient_id] || { name: l.ingredient_id } }));
     const shown = textOf({ raw: r }, lang);
     n.src = en; // the English lines, for reading in another language
@@ -616,8 +642,8 @@ function showLike(n) {
 function countLiked() { $('likedCount').textContent = liked.size ? `(${liked.size})` : ''; }
 function like(n) {
   if (liked.has(n.id)) liked.delete(n.id); else liked.add(n.id);
-  try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
-  showLike(n); countLiked();
+  if (!pair) try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
+  showLike(n); countLiked(); tell();
   if (liked.has(n.id)) for (const b of n.el.querySelectorAll('[data-act=like]')) { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); }
   if (likedOnly) search($('q').value);
 }
@@ -625,9 +651,14 @@ const goBtn = (n, note) => `<button class="go" data-go="${esc(n.id)}"><i style="
 const section = (title, items, extra = '') => items.length ? `<section><h2>${title}</h2>${extra}<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul></section>` : '';
 const ext = (url, text) => /^https?:\/\//i.test(url || '') ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
 const UNIT = { g: 'g', kg: 'kg', ml: 'ml', l: 'l', tsp: 'tsp', tbsp: 'tbsp', piece: '', clove: 'clove', pinch: 'pinch', to_taste: '' };
-const UNIT_IT = { tsp: ['cucchiaino', 'cucchiaini'], tbsp: ['cucchiaio', 'cucchiai'], clove: ['spicchio', 'spicchi'], pinch: ['pizzico', 'pizzichi'] };
+// Units and "to taste" in the other languages; amounts there use a decimal comma
+const UNITS = {
+  it: { tsp: ['cucchiaino', 'cucchiaini'], tbsp: ['cucchiaio', 'cucchiai'], clove: ['spicchio', 'spicchi'], pinch: ['pizzico', 'pizzichi'] },
+  es: { tsp: ['cucharadita', 'cucharaditas'], tbsp: ['cucharada', 'cucharadas'], clove: ['diente', 'dientes'], pinch: ['pizca', 'pizcas'] },
+};
+const TO_TASTE = { en: 'to taste', it: 'q.b.', es: 'al gusto' };
 function amount(l, k, L = lang) {
-  if (l.unit === 'to_taste' || l.quantity == null) return L === 'it' ? 'q.b.' : 'to taste';
+  if (l.unit === 'to_taste' || l.quantity == null) return TO_TASTE[L] || TO_TASTE.en;
   let q = l.quantity * k, u = l.unit;
   if (u === 'g' && q >= 1000) { q /= 1000; u = 'kg'; } if (u === 'ml' && q >= 1000) { q /= 1000; u = 'l'; }
   if (u === 'kg' && q < 1) { q *= 1000; u = 'g'; } if (u === 'l' && q < 1) { q *= 1000; u = 'ml'; }
@@ -635,8 +666,8 @@ function amount(l, k, L = lang) {
   const whole = Math.floor(r4), part = r4 - whole;
   const nice = ['g', 'ml'].includes(u) ? (q < 10 ? String(Math.round(q * 10) / 10) : String(Math.round(q >= 50 ? q / 5 : q) * (q >= 50 ? 5 : 1)))
     : part ? (whole || '') + fr[part] : String(whole);
-  const name = UNIT[u] ?? u, many = L === 'it' && UNIT_IT[u] ? UNIT_IT[u][r4 > 1 ? 1 : 0] : u === 'clove' && q > 1 ? 'cloves' : u === 'pinch' && q > 1 ? 'pinches' : name;
-  return `${L === 'it' ? nice.replace('.', ',') : nice}${many ? (['g', 'kg', 'ml', 'l'].includes(u) ? ' ' : ' ') + many : ''}`;
+  const own = UNITS[L]?.[u], name = UNIT[u] ?? u, many = own ? own[r4 > 1 ? 1 : 0] : u === 'clove' && q > 1 ? 'cloves' : u === 'pinch' && q > 1 ? 'pinches' : name;
+  return `${UNITS[L] ? nice.replace('.', ',') : nice}${many ? ' ' + many : ''}`;
 }
 function groupsOf(n) {
   const groups = [];
@@ -825,6 +856,7 @@ function arrange() {
   $('sortWrap').hidden = !ranked; $('axes').hidden = view !== 'map';
   const roams = view === 'map' && (world.h > H + 1 || world.w > W + 1);
   $('hint').textContent = lang === 'it' ? `Passa sopra per l’anteprima, ${roams ? 'scorri o trascina per spostarti' : 'scorri per ingrandire'}, fai clic per aprire. Il colore indica quando un piatto è attestato per la prima volta.`
+    : lang === 'es' ? `Señala para ver un avance, ${roams ? 'desplázate o arrastra para moverte' : 'desplázate para acercar'} y haz clic para abrir. El color indica cuándo se menciona un plato por primera vez.`
     : `Point to preview, ${roams ? 'scroll or drag to move' : 'scroll to zoom in'}, click to open. Colour shows when a dish was first recorded.`;
   if (view === 'map') { $('down').value = axes[0].scheme_id; $('across').value = axes[1].scheme_id; }
   for (const n of nodes) {
@@ -1273,8 +1305,9 @@ async function copyLink(n) {
 }
 function sync(push) {
   if (!ready) return;
+  tell();
   const a = address(), now = location.search || location.pathname;
-  if (a !== now) try { history[push ? 'pushState' : 'replaceState'](null, '', a); } catch { /* file:// in some browsers */ }
+  if (a !== now) try { history[push && !told ? 'pushState' : 'replaceState'](null, '', a); } catch { /* file:// in some browsers */ }
 }
 function fromAddress() {
   ready = false;
@@ -1295,44 +1328,103 @@ function fromAddress() {
   if (n && serves >= 1 && serves <= 50 && serves !== n.serves) { n.serves = serves; if (n.filled) fillBody(n, true); }
   if (n) open(n); else if (immersed) { cam.tz = 1; bound(); wake(); }
   ready = true;
+  tell();
 }
 addEventListener('popstate', () => nodes.length && fromAddress());
 
+/* ================= Paired: a page that has this one in a frame keeps it in step with another screen ================= */
+// The controller page of a kitchen screen that runs xRecipe (https://github.com/exergy-connect/micro-root) shows
+// this page in a frame. They talk with postMessage: { cooking: 'ready' } from here once the recipes are drawn,
+// { cooking: 'show', shows } from there, and { cooking: 'shows', shows, told } from here with what this page shows
+// now, `told` when it was the answer to a `show`. `shows` has any of view, down, across, language, liked (recipe
+// ids), liked_only and open ({ id, servings } or null). The first `show` begins the pairing: until then this page
+// tells nothing, and from then on the likes are the other screen's and are not kept in this browser.
+let pair = null, told = false, telling = 0;
+const shows = () => ({ view, down: axes[0]?.scheme_id, across: axes[1]?.scheme_id, language: lang, liked: [...liked], liked_only: likedOnly,
+  open: isOpen() ? { id: immersed.id, servings: immersed.serves || immersed.raw.serving?.servings } : null });
+const answer = told => { clearTimeout(telling); telling = 0; parent.postMessage({ cooking: 'shows', shows: shows(), told }, pair); };
+function tell() { if (pair && !told && !telling) telling = setTimeout(answer, 0, false); }
+function show(s) {
+  if (LANGS[s.language] && s.language !== lang) { // the page is drawn anew in it, and says it is ready again
+    const p = new URLSearchParams(location.search);
+    p.set('lang', s.language);
+    location.replace('?' + p);
+    return false;
+  }
+  if (Array.isArray(s.liked)) {
+    const was = liked;
+    liked = new Set(s.liked.filter(id => byId.has(id)));
+    for (const n of nodes) if (was.has(n.id) !== liked.has(n.id)) showLike(n);
+    countLiked();
+  }
+  if (typeof s.liked_only === 'boolean') showLikedOnly(s.liked_only);
+  if (s.liked || 'liked_only' in s) search($('q').value);
+  const by = [s.down, s.across].map((id, i) => schemes.find(f => f.scheme_id === id) || axes[i]);
+  const turned = by[0] !== by[1] && (by[0] !== axes[0] || by[1] !== axes[1]);
+  if (turned) axes = by;
+  if (VIEWS.includes(s.view) && s.view !== view) setView(s.view); else if (turned) arrange();
+  if (s.open === null && isOpen()) close();
+  const n = s.open && byId.get(s.open.id);
+  if (n) {
+    fillBody(n);
+    if (!isOpen() || immersed !== n) open(n);
+    const many = Math.round(s.open.servings) - (n.serves || n.raw.serving?.servings);
+    if (many) reserve(n, many);
+  }
+  return true;
+}
+if (parent !== self) addEventListener('message', e => {
+  if (e.source !== parent || e.data?.cooking !== 'show' || !e.data.shows || !nodes.length) return;
+  if (telling) answer(false);             // what the person here did last goes first
+  const s = pair ? e.data.shows : { liked: [], ...e.data.shows };
+  pair = e.origin; told = true;
+  let here = true;
+  try { here = show(s); } finally { told = false; }
+  if (here) answer(true);
+});
+
 /* ================= Read out, with piper-wasm ================= */
 // Speech runs locally in the browser with piper-wasm (https://github.com/exergy-connect/piper-wasm), loaded
-// from its GitHub Pages site, which is the same host as this site's. Voices are that site's voices/index.json.
+// from its GitHub Pages site, which is the same host as this site's. The voices are that site's catalog,
+// voices/voices.json: file, name, language, quality, and the default voice for each language. A voice added
+// there shows up here with no change to this page.
 const PIPER = 'https://exergy-connect.github.io/piper-wasm/';
-const NICCI = 'piper-en_US-nikki-cain-medium.gguf';  // Nikki Cain, called Nicci here: the default voice
+const NICCI = 'piper-en_US-nikki-cain-medium.gguf';  // Nikki Cain, called Nicci: the default when the catalog cannot be read
 const VOICE_KEY = 'voice';
-const VOICE_NAMES = { 'nikki-cain': 'Nicci', ljspeech: 'LJSpeech', mls_1840: 'MLS 1840', siwis: 'Siwis', paola: 'Paola', serena: 'Serena' };
+let catalog = [];                                    // voices/voices.json entries that name a well-formed voice file
+const voiceLang = file => { const m = /^piper-([a-z]{2,3})_/.exec(file || ''); return m && LANGS[m[1]] ? m[1] : 'en'; };
+const catalogVoice = file => catalog.find(v => v.file === file);
 const describeVoice = file => {
-  const m = /^piper-([a-z]{2,3})_([A-Z]{2})-(.+)-(x_low|low|medium|high)\.gguf$/.exec(file);
+  const m = /^piper-([a-z]{2,3})_([A-Z]{2})-(.+)-(x_low|low|medium|high)\.gguf$/.exec(file || '');
   if (!m) return null;
-  let lang = `${m[1]}-${m[2]}`;
-  try { lang = new Intl.DisplayNames(['en'], { type: 'language', style: 'short' }).of(lang); } catch { /* keep the tag */ }
-  const name = VOICE_NAMES[m[3]] || words(m[3].replace(/[-_]/g, ' '));
-  return { file, label: `${name}, ${lang}${m[4] === 'medium' ? '' : ', ' + words(m[4]).toLowerCase() + ' quality'}` };
+  const c = catalogVoice(file), tag = typeof c?.language === 'string' && c.language ? c.language : `${m[1]}-${m[2]}`;
+  let shown = tag;
+  try { shown = new Intl.DisplayNames([lang, 'en'], { type: 'language', style: 'short' }).of(tag); } catch { /* keep the tag */ }
+  const name = typeof c?.name === 'string' && c.name ? c.name : file === NICCI ? 'Nicci' : words(m[3].replace(/[-_]/g, ' '));
+  const quality = c?.quality || m[4];
+  return { file, label: `${name}, ${shown}${quality === 'medium' ? '' : ', ' + t(words(quality).toLowerCase() + ' quality')}` };
 };
 const storedVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch { return ''; } };
-const PAOLA = 'piper-it_IT-paola-medium.gguf'; // Paola, the Italian voice picked when the language turns Italian
-function italianVoice() {
+// The voice to read language L in: the chosen one if it speaks L, else the catalog's default for L, else its first
+// voice for L. With no voice for L in the catalog the choice stays as it is, and Read out uses that voice's language.
+function voiceFor(L) {
   const sel = $('voice');
-  if (voiceLang(sel.value) === 'it') return sel.value;
-  const files = [...sel.options].map(o => o.value).filter(f => voiceLang(f) === 'it');
-  const pick = files.find(f => f === PAOLA) || files[0] || PAOLA;
-  if (![...sel.options].some(o => o.value === pick)) sel.add(new Option(describeVoice(pick)?.label || pick, pick));
-  return pick;
+  if (voiceLang(sel.value) === L) return sel.value;
+  const mine = catalog.filter(v => voiceLang(v.file) === L);
+  return (mine.find(v => v.default) || mine[0])?.file || (L === 'en' ? NICCI : sel.value || storedVoice() || NICCI);
 }
 function setLanguage(L) {        // the page is drawn in its language, so a change reloads it with the same address
   if (!LANGS[L] || L === lang) return false;
   try {
     localStorage.setItem(LANG_KEY, L);
-    if (L === 'it') localStorage.setItem(VOICE_KEY, italianVoice());
+    localStorage.setItem(VOICE_KEY, voiceFor(L));
   } catch { /* storage blocked: the choice lasts for this page only */ }
+  if (pair) parent.postMessage({ cooking: 'shows', shows: { language: L }, told: false }, pair);
   location.reload();
   return true;
 }
 function localizeChrome() {
+  $('lang').replaceChildren(...Object.entries(LANGS).map(([k, v]) => new Option(v, k)));
   $('lang').value = lang;
   $('lang').onchange = e => setLanguage(e.target.value);
   if (lang === 'en') return;
@@ -1348,23 +1440,30 @@ function localizeChrome() {
   $('src').textContent = t('About the data');
 }
 function voiceMenu(files) {
-  const sel = $('voice'), keep = sel.value || storedVoice() || NICCI;
+  const sel = $('voice'), keep = storedVoice();      // a pick is stored as it is made, so the stored voice is the choice
   const voices = files.map(describeVoice).filter(Boolean);
-  if (!voices.some(v => v.file === NICCI)) voices.unshift(describeVoice(NICCI));
+  if (!voices.some(v => v.file === NICCI) && !catalog.length) voices.unshift(describeVoice(NICCI));
   sel.replaceChildren(...voices.map(v => new Option(v.label, v.file)));
-  sel.value = voices.some(v => v.file === keep) ? keep : voiceLang(keep) === 'it' ? italianVoice() : NICCI;
+  sel.value = voices.some(v => v.file === keep) ? keep : voiceFor(keep ? voiceLang(keep) : lang);
+  if (!sel.value && voices.length) sel.value = voices[0].file;
 }
 async function loadVoices() {
   voiceMenu([storedVoice() || NICCI]);
+  const get = async path => { const r = await fetch(PIPER + path); if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`); return r.json(); };
   try {
-    const r = await fetch(PIPER + 'voices/index.json');
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const files = await r.json();
-    if (Array.isArray(files)) voiceMenu(files.filter(f => typeof f === 'string'));
-  } catch (err) { console.warn('Read out: could not list the piper-wasm voices, offering Nicci only.', err); }
+    const list = await get('voices/voices.json');
+    catalog = (Array.isArray(list) ? list : []).filter(v => VOICE_FILE.test(v?.file ?? ''));
+    voiceMenu(catalog.map(v => v.file));
+  } catch (err) {
+    try {                       // a piper-wasm site from before the catalog: a list of file names
+      const files = await get('voices/index.json');
+      if (Array.isArray(files)) voiceMenu(files.filter(f => typeof f === 'string' && VOICE_FILE.test(f)));
+    } catch { console.warn('Read out: could not list the piper-wasm voices, offering Nicci only.', err); }
+  }
 }
 
-// Spoken, not printed: whole words for units and fractions, so the voice does not spell "tbsp"
+// Spoken, not printed: whole words for units and fractions, so the voice does not spell "tbsp".
+// Each language has its words for the ingredients heading, the method, a step, and the line of an ingredient.
 const SAY_UNIT = { g: ['gram', 'grams'], kg: ['kilogram', 'kilograms'], ml: ['millilitre', 'millilitres'], l: ['litre', 'litres'],
   tsp: ['teaspoon', 'teaspoons'], tbsp: ['tablespoon', 'tablespoons'], clove: ['clove', 'cloves'], cloves: ['clove', 'cloves'], pinch: ['pinch', 'pinches'], pinches: ['pinch', 'pinches'] };
 const FRACTION = { '¼': [.25, 'a quarter', 'a quarter'], '½': [.5, 'half', 'a half'], '¾': [.75, 'three quarters', 'three quarters'] };
@@ -1375,6 +1474,19 @@ const spokenText = t => String(t || '')
     const w = { cm: ['centimetre', 'centimetres'], mm: ['millimetre', 'millimetres'], min: ['minute', 'minutes'] }[u] || SAY_UNIT[u];
     return `${d} ${w[d === '1' ? 0 : 1]}`;
   });
+function spokenIngredient(l, k, x) {
+  const name = x.name, a = amount(l, k, 'en');
+  let s;
+  if (a === 'to taste') s = `${name}, to taste`;
+  else {
+    const [, num, frac, unit = ''] = /^(\d+(?:\.\d+)?)?([¼½¾])?\s*(.*)$/.exec(a);
+    const whole = num ? Number(num) : 0, f = FRACTION[frac], value = whole + (f ? f[0] : 0), u = SAY_UNIT[unit];
+    const qty = whole && f ? `${num} and ${f[2]}` : f ? f[1] : num;
+    if (!u) s = whole ? `${qty} ${name}` : `${name}, ${qty}`;
+    else s = !whole && f ? `${f[0] === .5 ? 'half a' : f[1] + ' of a'} ${u[0]} of ${name}` : `${qty} ${u[value === 1 ? 0 : 1]} ${name}`;
+  }
+  return s + (x.preparation ? `, ${x.preparation}` : '') + (l.optional ? ', optional' : '') + '.';
+}
 const SAY_UNIT_IT = { g: ['grammo', 'grammi'], kg: ['chilo', 'chili'], ml: ['millilitro', 'millilitri'], l: ['litro', 'litri'], cucchiaino: ['cucchiaino', 'cucchiaini'],
   cucchiaini: ['cucchiaino', 'cucchiaini'], cucchiaio: ['cucchiaio', 'cucchiai'], cucchiai: ['cucchiaio', 'cucchiai'], spicchio: ['spicchio', 'spicchi'], spicchi: ['spicchio', 'spicchi'],
   pizzico: ['pizzico', 'pizzichi'], pizzichi: ['pizzico', 'pizzichi'] };
@@ -1386,8 +1498,9 @@ const spokenTextIt = t => String(t || '')
     const w = { cm: ['centimetro', 'centimetri'], mm: ['millimetro', 'millimetri'], min: ['minuto', 'minuti'] }[u] || SAY_UNIT_IT[u]; d = d.replace('.', ',');
     return `${d} ${w[d === '1' ? 0 : 1]}`;
   });
+const lowerFirst = s => /^.[a-zà-ÿ]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
 function spokenIngredientIt(l, k, x) {
-  const name = /^.[a-zà-ù]/.test(x.name) ? x.name[0].toLowerCase() + x.name.slice(1) : x.name, a = amount(l, k, 'it');
+  const name = lowerFirst(x.name), a = amount(l, k, 'it');
   let s;
   if (a === 'q.b.') s = `${x.name}, quanto basta`;
   else {
@@ -1400,27 +1513,46 @@ function spokenIngredientIt(l, k, x) {
   }
   return s + (x.preparation ? `, ${x.preparation}` : '') + (l.optional ? ', facoltativo' : '') + '.';
 }
-const voiceLang = file => /^piper-it_/.test(file || '') ? 'it' : 'en';
-function spokenIngredient(l, k) {
-  const name = l.ing.name, a = amount(l, k);
+// Spanish: "una cucharada", "un gramo"; a lone 1 before a unit takes the unit's gender
+const SAY_UNIT_ES = { g: ['gramo', 'gramos'], kg: ['kilo', 'kilos'], ml: ['mililitro', 'mililitros'], l: ['litro', 'litros'], cucharadita: ['cucharadita', 'cucharaditas'],
+  cucharaditas: ['cucharadita', 'cucharaditas'], cucharada: ['cucharada', 'cucharadas'], cucharadas: ['cucharada', 'cucharadas'], diente: ['diente', 'dientes'], dientes: ['diente', 'dientes'],
+  pizca: ['pizca', 'pizcas'], pizcas: ['pizca', 'pizcas'] };
+const FEMININE_ES = new Set(['cucharadita', 'cucharada', 'pizca', 'hora']);
+const FRACTION_ES = { '¼': [.25, 'un cuarto', 'cuarto'], '½': [.5, 'media', 'media'], '¾': [.75, 'tres cuartos', 'tres cuartos'] };
+const oneEs = s => s.replace(/(^|[^\d,.])1 ([a-záéíóúñ]+)/g, (all, pre, w) => `${pre}${FEMININE_ES.has(w) ? 'una' : 'un'} ${w}`);
+const spokenTextEs = t => oneEs(String(t || '')
+  .replace(/(\d)\s*[–—-]\s*(\d)/g, '$1 a $2')
+  .replace(/\s*°\s*C\b/g, ' grados').replace(/\s*°\s*F\b/g, ' grados Fahrenheit')
+  .replace(/(\d+(?:[.,]\d+)?)\s*(cm|mm|g|kg|ml|l|min)\b/g, (_, d, u) => {
+    const w = { cm: ['centímetro', 'centímetros'], mm: ['milímetro', 'milímetros'], min: ['minuto', 'minutos'] }[u] || SAY_UNIT_ES[u]; d = d.replace('.', ',');
+    return `${d} ${w[d === '1' ? 0 : 1]}`;
+  }));
+function spokenIngredientEs(l, k, x) {
+  const name = lowerFirst(x.name), a = amount(l, k, 'es');
   let s;
-  if (a === 'to taste') s = `${name}, to taste`;
+  if (a === 'al gusto') s = `${x.name}, al gusto`;
   else {
-    const [, num, frac, unit = ''] = /^(\d+(?:\.\d+)?)?([¼½¾])?\s*(.*)$/.exec(a);
-    const whole = num ? Number(num) : 0, f = FRACTION[frac], value = whole + (f ? f[0] : 0), u = SAY_UNIT[unit];
-    const qty = whole && f ? `${num} and ${f[2]}` : f ? f[1] : num;
-    if (!u) s = whole ? `${qty} ${name}` : `${name}, ${qty}`;
-    else s = !whole && f ? `${f[0] === .5 ? 'half a' : f[1] + ' of a'} ${u[0]} of ${name}` : `${qty} ${u[value === 1 ? 0 : 1]} ${name}`;
+    const [, num, frac, unit = ''] = /^(\d+(?:,\d+)?)?([¼½¾])?\s*(.*)$/.exec(a);
+    const whole = num ? Number(num.replace(',', '.')) : 0, f = FRACTION_ES[frac], u = SAY_UNIT_ES[unit];
+    if (!u) s = `${x.name}: ${whole && f ? `${num} y ${f[2]}` : f ? f[1] : num}`; // a count reads best after the name
+    else if (whole && f) s = `${num} ${u[whole === 1 ? 0 : 1]} y ${f[2]} de ${name}`;   // 1 cucharada y media
+    else if (f) s = `${f[0] === .5 ? 'media' : f[1] + ' de'} ${u[0]} de ${name}`;      // media cucharadita, un cuarto de cucharadita
+    else s = `${num} ${u[whole === 1 ? 0 : 1]} de ${name}`;
   }
-  return s + (l.preparation ? `, ${l.preparation}` : '') + (l.optional ? ', optional' : '') + '.';
+  return s + (x.preparation ? `, ${x.preparation}` : '') + (l.optional ? ', opcional' : '') + '.';
 }
+const SPEAK = {
+  en: { serves: k => `Ingredients, for ${k} ${k === 1 ? 'serving' : 'servings'}.`, method: 'Method.', step: 'Step', line: spokenIngredient, text: spokenText },
+  it: { serves: k => `Ingredienti, per ${k} ${k === 1 ? 'porzione' : 'porzioni'}.`, method: 'Preparazione.', step: 'Passo', line: spokenIngredientIt, text: spokenTextIt },
+  es: { serves: k => `Ingredientes, para ${k} ${k === 1 ? 'ración' : 'raciones'}.`, method: 'Preparación.', step: 'Paso', line: spokenIngredientEs, text: spokenTextEs },
+};
 // What Read out says, in page order, each part with the element to mark while it is spoken
 function script(n, L = 'en') {
   fillBody(n);
-  const r = n.raw, sv = r.serving || {}, serves = n.serves || sv.servings, k = serves / sv.servings, b = n.body, said = textOf(n, L), it = L === 'it';
+  const r = n.raw, sv = r.serving || {}, serves = n.serves || sv.servings, k = serves / sv.servings, b = n.body, said = textOf(n, L), say = SPEAK[L] || SPEAK.en;
   const out = [{ text: said.name + '.' }];
   if (said.summary) out.push({ text: said.summary });
-  out.push({ text: it ? `Ingredienti, per ${serves} ${serves === 1 ? 'porzione' : 'porzioni'}.` : `Ingredients, for ${serves} ${serves === 1 ? 'serving' : 'servings'}.`, el: b.querySelector('.serves') });
+  out.push({ text: say.serves(serves), el: b.querySelector('.serves') });
   const src = new Map(n.src.map(l => [l.line_key?.position, l]));
   const lis = [...b.querySelectorAll('.ing li')], heads = [...b.querySelectorAll('.ingwrap h3')];
   let i = 0, h = 0;
@@ -1428,14 +1560,14 @@ function script(n, L = 'en') {
     const first = src.get(G.ls[0]?.line_key?.position), heading = first ? said.line(first).group : G.g;
     if (G.g) out.push({ text: words(heading) + '.', el: heads[h++] });
     for (const l of G.ls) {
-      const e = src.get(l.line_key?.position) || l, x = said.line(e);
-      out.push({ text: it ? spokenIngredientIt(e, k, x) : spokenIngredient({ ...e, ing: { ...e.ing, name: x.name }, preparation: x.preparation }, k), el: lis[i++] });
+      const e = src.get(l.line_key?.position) || l;
+      out.push({ text: say.line(e, k, said.line(e)), el: lis[i++] });
     }
   }
   const steps = [...b.querySelectorAll('.steps li')];
-  out.push({ text: it ? 'Preparazione.' : 'Method.' });
-  said.steps.forEach((s, j) => out.push({ text: `${it ? 'Passo' : 'Step'} ${j + 1}. ${s}`, el: steps[j] }));
-  return out.map(p => ({ ...p, text: (it ? spokenTextIt : spokenText)(p.text) }));
+  out.push({ text: say.method });
+  said.steps.forEach((s, j) => out.push({ text: `${say.step} ${j + 1}. ${s}`, el: steps[j] }));
+  return out.map(p => ({ ...p, text: say.text(p.text) }));
 }
 
 let reading = null, speech = null, audio = null, job = 0;
@@ -1713,7 +1845,7 @@ const TOOLS = [
   { name: 'focus_recipe', description: 'Point at a recipe in the current view: it is highlighted with its links, and the view moves to it when zoomed in.',
     inputSchema: { type: 'object', properties: { recipe_id: recipeArg }, required: ['recipe_id'] },
     run: a => after(() => { const n = recipeOf(a.recipe_id); setFocus(n, true); if (cam.tz > 1.02) centreOn(n); wake(); }) },
-  { name: 'read_out', description: 'Read a recipe aloud in the browser, as its Read out button does: name, summary, ingredients for the servings shown and method, marking each line, in Italian when the voice is Italian. Opens the recipe first. The first read downloads the voice (about 30 MB), and the browser may play sound only after the person has used the page.',
+  { name: 'read_out', description: 'Read a recipe aloud in the browser, as its Read out button does: name, summary, ingredients for the servings shown and method, marking each line, in the voice\'s language when the recipes have it (English, Italian or Spanish), otherwise in English. Opens the recipe first. The first read downloads the voice (about 30 MB), and the browser may play sound only after the person has used the page.',
     inputSchema: { type: 'object', properties: { recipe_id: recipeArg, voice: { type: 'string', description: 'A voice from get_page_state "voices" (default: the one chosen in the Voice menu).' } }, required: ['recipe_id'] },
     run: a => after(() => {
       const n = recipeOf(a.recipe_id);
@@ -1733,7 +1865,7 @@ const TOOLS = [
       const sel = $('voice'); if (![...sel.options].some(o => o.value === a.voice)) throw new Error(`Unknown voice "${a.voice}".`);
       sel.value = a.voice; sel.dispatchEvent(new Event('change'));
     }) },
-  { name: 'set_language', description: 'Choose the language of the recipes, as the Language menu does; the browser remembers it. Italian also picks an Italian voice for Read out if one is not chosen. The page reloads in the new language, at the same address, so call get_page_state again afterwards.',
+  { name: 'set_language', description: 'Choose the language of the recipes, as the Language menu does; the browser remembers it. A language also picks a voice of that language for Read out, from the piper-wasm voice catalog, if one is not chosen and the catalog has one. The page reloads in the new language, at the same address, so call get_page_state again afterwards.',
     inputSchema: { type: 'object', properties: { language: { type: 'string', enum: Object.keys(LANGS) } }, required: ['language'] },
     run: a => { if (!LANGS[a.language]) throw new Error(`Unknown language "${a.language}".`); const L = lang; setTimeout(() => setLanguage(a.language), 50); return { language: a.language, was: L, reloading: a.language !== L }; } },
   { name: 'get_share_link', description: 'The link to a recipe with the page\'s language, voice and servings, as Share or Copy link gives it, for the person to send to someone; whoever opens it gets the same settings. Does not copy or change anything.',
@@ -1774,6 +1906,7 @@ async function offerTools() {
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
     fromAddress(); mark();
     offerTools();
+    if (parent !== self) parent.postMessage({ cooking: 'ready' }, '*');
     new ResizeObserver(() => { arrange(); if (immersed) centreOn(immersed); }).observe(stage);
   } catch (err) {
     console.error(err);

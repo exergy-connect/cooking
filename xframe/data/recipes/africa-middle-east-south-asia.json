@@ -309,6 +309,63 @@
               "preparation": "tritato"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tajín de pollo con limón en conserva y aceitunas",
+          "summary": "Pollo guisado a fuego lento con cebolla, jengibre, azafrán y cúrcuma, terminado con limón en conserva y aceitunas verdes.",
+          "portion_note": "dos muslos con salsa, servidos con pan o cuscús",
+          "steps": [
+            "Unta el pollo con el aceite, la cebolla, el ajo y las especias, y déjalo reposar 30 minutos si puedes.",
+            "Pon todo, excepto el limón, las aceitunas y las hierbas, en un tajín o una olla de fondo grueso con el agua, tapa y cocina a fuego lento.",
+            "Dale la vuelta al pollo de vez en cuando; añade un chorrito de agua si se queda seco.",
+            "Añade el limón en conserva y las aceitunas, y cocina sin tapar hasta que la salsa espese.",
+            "Espolvorea con el cilantro y el perejil, y sirve en la misma olla."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "con hueso, sin piel"
+            },
+            {
+              "position": 3,
+              "preparation": "rallada"
+            },
+            {
+              "position": 4,
+              "preparation": "machacado"
+            },
+            {
+              "position": 5,
+              "preparation": "molido"
+            },
+            {
+              "position": 6,
+              "preparation": "molida"
+            },
+            {
+              "position": 7,
+              "preparation": "desmenuzado"
+            },
+            {
+              "position": 8,
+              "preparation": "en rama"
+            },
+            {
+              "position": 10,
+              "preparation": "solo la piel, cortada en tiras"
+            },
+            {
+              "position": 12,
+              "preparation": "picado"
+            },
+            {
+              "position": 13,
+              "preparation": "picado"
+            }
+          ]
         }
       ]
     },
@@ -695,6 +752,85 @@
               "group": "per servire"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Harira",
+          "summary": "Sopa de tomate con lentejas, garbanzos, un poco de cordero, hierbas y especias, espesada al final con harina; la sopa con la que se rompe el ayuno del Ramadán en Marruecos.",
+          "portion_note": "un cuenco, tradicionalmente con dátiles y un huevo duro",
+          "steps": [
+            "Pon los garbanzos en remojo durante toda la noche.",
+            "Dora el cordero en el aceite con la cebolla, el apio, las hierbas y las especias.",
+            "Añade el tomate, el concentrado de tomate, las lentejas, los garbanzos escurridos y el agua; lleva a ebullición y cuece a fuego lento hasta que los garbanzos estén tiernos.",
+            "Añade los fideos y cuécelos hasta que estén blandos.",
+            "Incorpora poco a poco la pasta de harina y agua y cuece a fuego lento, sin dejar de remover, hasta que la sopa quede fina y sedosa.",
+            "Sirve con gajos de limón y dátiles."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cortada en dados de 1 cm"
+            },
+            {
+              "position": 3,
+              "preparation": "picada finamente"
+            },
+            {
+              "position": 4,
+              "preparation": "en ramas con sus hojas, picado"
+            },
+            {
+              "position": 5,
+              "preparation": "picado"
+            },
+            {
+              "position": 6,
+              "preparation": "picado"
+            },
+            {
+              "position": 7,
+              "preparation": "molido"
+            },
+            {
+              "position": 8,
+              "preparation": "molida"
+            },
+            {
+              "position": 9,
+              "preparation": "molida"
+            },
+            {
+              "position": 11,
+              "preparation": "triturados"
+            },
+            {
+              "position": 13,
+              "preparation": "lavadas"
+            },
+            {
+              "position": 14,
+              "preparation": "secos, en remojo desde la noche anterior"
+            },
+            {
+              "position": 16,
+              "preparation": "partidos"
+            },
+            {
+              "position": 17,
+              "preparation": "batida con 250 ml de agua (tadouira)"
+            },
+            {
+              "position": 18,
+              "preparation": "en gajos",
+              "group": "para servir"
+            },
+            {
+              "position": 19,
+              "group": "para servir"
+            }
+          ]
         }
       ]
     },
@@ -979,6 +1115,52 @@
             {
               "position": 11,
               "group": "per servire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Doro wat",
+          "summary": "Pollo y huevos duros en un guiso de color rojo intenso hecho con cebolla cocinada a fuego lento, berbere y mantequilla especiada, que se come con injera.",
+          "portion_note": "dos trozos de pollo y un huevo, sobre injera",
+          "steps": [
+            "Lava el pollo en agua con el zumo de limón y escúrrelo.",
+            "Cocina las cebollas en una olla sin grasa a fuego lento, removiendo, hasta que se deshagan y se doren; añade un chorrito de agua si se pegan.",
+            "Añade el niter kibbeh y el berbere, y cocina hasta que la grasa tome un color rojo intenso.",
+            "Añade el ajo y el jengibre, luego el pollo y el agua, y cuece a fuego lento con la olla tapada hasta que esté tierno.",
+            "Añade los huevos y cuece a fuego lento para que se impregnen de la salsa.",
+            "Sirve sobre injera."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cortado en 12 trozos, sin piel"
+            },
+            {
+              "position": 2,
+              "preparation": "el zumo, para lavar el pollo"
+            },
+            {
+              "position": 3,
+              "preparation": "picada muy finamente"
+            },
+            {
+              "position": 6,
+              "preparation": "machacado"
+            },
+            {
+              "position": 7,
+              "preparation": "fresco, rallado"
+            },
+            {
+              "position": 9,
+              "preparation": "duros, pelados y con cortes superficiales"
+            },
+            {
+              "position": 11,
+              "group": "para servir"
             }
           ]
         }
@@ -1292,6 +1474,60 @@
               "position": 15,
               "preparation": "tritato",
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Chana masala",
+          "summary": "Garbanzos cocidos a fuego lento en una salsa ácida de tomate, cebolla y jengibre con comino, cilantro, garam masala y mango seco en polvo.",
+          "portion_note": "un cuenco, con arroz o dos bhature",
+          "steps": [
+            "Pon los garbanzos en remojo durante toda la noche y después cuécelos en agua limpia con sal hasta que estén muy blandos.",
+            "Fríe las semillas de comino en el aceite hasta que chisporroteen, luego añade la cebolla y cocínala hasta que esté dorada.",
+            "Añade el jengibre, el ajo y el chile, y después los tomates y las especias molidas, excepto el garam masala y el amchur; cocina hasta que el aceite se separe.",
+            "Añade los garbanzos con un poco de su agua de cocción, aplasta unos cuantos y cuece a fuego lento hasta que espese.",
+            "Incorpora el garam masala y el amchur, y espolvorea con el cilantro."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "secos, en remojo desde la noche anterior"
+            },
+            {
+              "position": 3,
+              "preparation": "en grano"
+            },
+            {
+              "position": 4,
+              "preparation": "picada finamente"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, rallado"
+            },
+            {
+              "position": 6,
+              "preparation": "machacado"
+            },
+            {
+              "position": 7,
+              "preparation": "abierto a lo largo"
+            },
+            {
+              "position": 8,
+              "preparation": "picados"
+            },
+            {
+              "position": 9,
+              "preparation": "molidas"
+            },
+            {
+              "position": 15,
+              "preparation": "picado",
+              "group": "para decorar"
             }
           ]
         }
@@ -1617,6 +1853,70 @@
               "group": "salsa"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Pollo a la mantequilla (murgh makhani)",
+          "summary": "Pollo al estilo tandoori en una salsa suave y cremosa de tomate y mantequilla con hojas secas de fenogreco.",
+          "portion_note": "un cuenco con salsa, servido con naan o arroz",
+          "steps": [
+            "Marina el pollo en el yogur, el zumo de limón, el jengibre, el ajo, el chile, el garam masala y la sal durante al menos 4 horas.",
+            "Asa el pollo a la parrilla o en el horno a temperatura muy alta hasta que se tueste por los bordes.",
+            "Derrite la mantequilla, añade el tomate triturado y cuece a fuego lento hasta que espese; incorpora la pasta de anacardos.",
+            "Añade el pollo, la nata, el kasuri methi y el azúcar, y cuece a fuego suave unos minutos."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "deshuesados, cortados en trozos grandes"
+            },
+            {
+              "position": 2,
+              "preparation": "espeso"
+            },
+            {
+              "position": 3,
+              "preparation": "el zumo"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco, rallado"
+            },
+            {
+              "position": 5,
+              "preparation": "machacado"
+            },
+            {
+              "position": 9,
+              "group": "salsa"
+            },
+            {
+              "position": 10,
+              "preparation": "triturados",
+              "group": "salsa"
+            },
+            {
+              "position": 11,
+              "preparation": "remojados y molidos hasta formar una pasta",
+              "group": "salsa"
+            },
+            {
+              "position": 12,
+              "preparation": "espesa",
+              "group": "salsa"
+            },
+            {
+              "position": 13,
+              "preparation": "desmenuzado",
+              "group": "salsa"
+            },
+            {
+              "position": 14,
+              "group": "salsa"
+            }
+          ]
         }
       ]
     },
@@ -1879,6 +2179,48 @@
               "position": 10,
               "preparation": "tritato",
               "group": "da guarnire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Hummus",
+          "summary": "Puré fino de garbanzos con tahini, limón y ajo, cubierto con aceite de oliva.",
+          "portion_note": "un plato pequeño como parte de una mesa de meze",
+          "steps": [
+            "Pon los garbanzos en remojo durante toda la noche y después cuécelos a fuego lento con el bicarbonato hasta que se deshagan.",
+            "Tritura el ajo, el zumo de limón y la sal, y luego el tahini, añadiendo agua helada hasta que quede claro y cremoso.",
+            "Añade los garbanzos calientes y escurridos, y tritura durante varios minutos hasta que quede muy fino.",
+            "Extiéndelo en un plato y termina con aceite de oliva, unos cuantos garbanzos enteros, pimentón y perejil."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "secos, en remojo desde la noche anterior"
+            },
+            {
+              "position": 4,
+              "preparation": "el zumo"
+            },
+            {
+              "position": 7,
+              "preparation": "helada"
+            },
+            {
+              "position": 8,
+              "preparation": "virgen extra",
+              "group": "cobertura"
+            },
+            {
+              "position": 9,
+              "group": "cobertura"
+            },
+            {
+              "position": 10,
+              "preparation": "picado",
+              "group": "cobertura"
             }
           ]
         }
@@ -2173,6 +2515,39 @@
             {
               "position": 13,
               "preparation": "a chicco lungo, sciacquato"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Arroz jollof",
+          "summary": "Arroz cocinado en una salsa rica y ahumada de tomate y pimiento con tomillo y laurel, el plato estrella de las fiestas de África Occidental.",
+          "portion_note": "un plato de arroz, servido con plátano macho frito y pollo",
+          "steps": [
+            "Tritura los tomates, los pimientos, el chile scotch bonnet, una cebolla, el ajo y el jengibre hasta obtener una salsa fina.",
+            "Fríe la cebolla en rodajas en el aceite, añade el concentrado de tomate y fríelo hasta que se oscurezca; después añade la salsa triturada, el curry en polvo, el tomillo y el laurel.",
+            "Cuece a fuego lento hasta que la salsa se reduzca a la mitad y el aceite suba a la superficie.",
+            "Incorpora el arroz y el caldo, tapa bien (con papel de aluminio bajo la tapa) y cocina a fuego lento hasta que el arroz esté hecho; deja que el fondo se agarre un poco para conseguir el sabor ahumado «de fiesta».",
+            "Incorpora la mantequilla, si la usas, y sirve."
+          ],
+          "lines": [
+            {
+              "position": 4,
+              "preparation": "1 triturada, 1 en rodajas"
+            },
+            {
+              "position": 6,
+              "preparation": "fresco"
+            },
+            {
+              "position": 10,
+              "preparation": "seco"
+            },
+            {
+              "position": 13,
+              "preparation": "de grano largo, lavado"
             }
           ]
         }
