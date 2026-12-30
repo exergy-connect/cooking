@@ -98,6 +98,8 @@ The workflow commits nothing: `main` takes changes through pull requests only. P
 | `focus_recipe` | Highlight a recipe and its links in the current view | Yes |
 | `set_zoom` | Zoom from 1 (everything) to 4 (closest) | Yes |
 | `read_out` | Open a recipe and read it aloud, as Read out does, optionally in a chosen `voice` | Yes, and plays sound |
+| `pause_reading` | Pause reading aloud, as Pause does | Yes |
+| `continue_reading` | Carry on after a pause, as Continue does | Yes, and plays sound |
 | `stop_reading` | Stop reading aloud | Yes |
 | `set_voice` | Choose the voice in the Voice menu, remembered in this browser | Yes, in local storage |
 | `get_share_link` | The link Share or Copy link gives for a recipe, with the page's language, voice and servings | No |

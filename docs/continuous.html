@@ -193,6 +193,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   height: 36px; padding: 0 14px; border: 1px solid currentColor; border-radius: 4px; background: none;
 }
 .acts button:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+.acts [data-act=pause][hidden] { display: none; }
 .acts [data-act=read][aria-pressed=true] { background: color-mix(in srgb, currentColor 16%, transparent); }
 .acts .say { align-self: center; font-size: 13px; opacity: .85; }
 .acts .say:empty { display: none; }
@@ -432,7 +433,7 @@ const IT = {
   'Without alcohol': 'Senza alcol', 'No matches': 'Nessun risultato', 'No liked recipes yet': 'Ancora nessun preferito', match: 'risultato', matches: 'risultati',
   easy: 'facile', medium: 'media', hard: 'difficile', serves: 'per', 'to taste': 'q.b.', 'Fewer servings': 'Meno porzioni', 'More servings': 'Più porzioni',
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
-  'not read directly': 'non letta direttamente', 'Copy link': 'Copia link', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
+  'not read directly': 'non letta direttamente', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
 };
 const t = s => lang === 'it' ? IT[s] ?? s : s;
 const trOf = (r, L) => L === 'en' ? null : (Array.isArray(r?.translations) ? r.translations : []).find(x => x.translation_key?.language === L) || null;
@@ -592,7 +593,7 @@ function makeCard(n) {
   el.style.setProperty('--c', n.colour);
   const badges = list(n.raw.diets).filter(x => DIET_BADGES.includes(x)).map(x => `<span>${esc(D.diet[x]?.name || x)}</span>`).join('');
   el.innerHTML = `${pic(n.img, 500)}<div class="shade"></div><div class="tint"></div><div class="bar"></div><div class="in"><div class="head">
-      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><button data-act="share">${t(canShare ? 'Share' : 'Copy link')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
+      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><button data-act="pause" aria-pressed="false" hidden>${t('Pause')}</button><button data-act="share">${t(canShare ? 'Share' : 'Copy link')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
       <div class="kind">${esc(n.group)} · ${esc(when(n.raw.origin || {}))}</div>
       <button class="title" tabindex="-1">${esc(n.name)}</button><span class="val"></span></div>
     <p class="sum">${esc(n.summary)}</p>
@@ -1132,6 +1133,7 @@ stage.addEventListener('click', e => {
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
   if (act === 'mini') return minimize(!document.body.classList.contains('mini'));
   if (act === 'read') return reading?.n === n ? stopReading() : (wakeAudio(), readOut(n));
+  if (act === 'pause' && reading?.n === n) return reading.paused ? continueReading() : pauseReading();
   if (act === 'share' && n) return copyLink(n);
   if (act === 'like' && n) return like(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
@@ -1485,9 +1487,25 @@ function wakeAudio() {
   }
 }
 function readState(n, on, say = '') {
-  const b = n.el.querySelector('[data-act=read]');
+  const b = n.el.querySelector('[data-act=read]'), pb = n.el.querySelector('[data-act=pause]'), paused = on && reading?.n === n && reading.paused;
   b.textContent = t(on ? 'Stop' : 'Read out'); b.setAttribute('aria-pressed', on);
+  pb.hidden = !on; pb.textContent = t(paused ? 'Continue' : 'Pause'); pb.setAttribute('aria-pressed', !!paused);
   n.el.querySelector('.say').textContent = say;
+}
+// Pause holds the audio clock itself, so the speech, the marked line and what comes next all wait together
+function pauseReading() {
+  const r = reading;
+  if (!r || r.paused) return false;
+  r.paused = true; audio?.suspend().catch(() => {});
+  readState(r.n, true);
+  return true;
+}
+function continueReading() {
+  const r = reading;
+  if (!r || !r.paused) return false;
+  r.paused = false; wakeAudio();
+  readState(r.n, true);
+  return true;
 }
 function markReading(el) {
   for (const x of document.querySelectorAll('.reading')) x.classList.remove('reading');
@@ -1500,7 +1518,8 @@ function stopReading() {
   const r = reading; reading = null;
   r.stopped = true;
   for (const src of r.sources) try { src.stop(); } catch { /* already over */ }
-  for (const t of r.timers) clearTimeout(t);
+  clearInterval(r.clock);
+  if (r.paused) audio?.resume().catch(() => {});
   markReading(null); readState(r.n, false);
 }
 async function readOut(n, from = 0) {
@@ -1509,9 +1528,16 @@ async function readOut(n, from = 0) {
   // Created on the press so the browser lets it play
   audio ??= new (window.AudioContext || window.webkitAudioContext)();
   audio.resume().catch(() => {});
-  const r = reading = { n, voice, sources: [], timers: [], at: 0, part: from };
+  const r = reading = { n, voice, sources: [], events: [], at: 0, part: from, paused: false };
   readState(n, true, speech?.voice === voice ? '' : t('Loading the voice…'));
-  const later = (sec, f) => r.timers.push(setTimeout(() => !r.stopped && f(), Math.max(0, sec - audio.currentTime) * 1000));
+  // Things to do when the audio clock reaches a time; the clock stops while paused, so they wait too
+  const later = (sec, f) => r.events.push({ at: sec, f });
+  r.clock = setInterval(() => {
+    if (r.stopped) return clearInterval(r.clock);
+    const now = audio.currentTime, due = r.events.filter(e => e.at <= now);
+    r.events = r.events.filter(e => e.at > now);
+    for (const e of due) e.f();
+  }, 40);
   try {
     const s = speechWorker(voice);
     await s.ready;
@@ -1520,7 +1546,7 @@ async function readOut(n, from = 0) {
       let first = true;
       await speak(s, p.text, ({ pcm, sampleRate }) => {
         if (r.stopped) return;
-        if (audio.state !== 'running') audio.resume().catch(() => {});
+        if (audio.state !== 'running' && !r.paused) audio.resume().catch(() => {});
         const buf = audio.createBuffer(1, pcm.length, sampleRate);
         buf.getChannelData(0).set(pcm);
         const src = audio.createBufferSource();
@@ -1533,7 +1559,7 @@ async function readOut(n, from = 0) {
       });
       r.at += GAP;
     }
-    later(r.at, () => { if (reading === r) { reading = null; markReading(null); readState(n, false); } });
+    later(r.at, () => { if (reading === r) { reading = null; clearInterval(r.clock); markReading(null); readState(n, false); } });
   } catch (err) {
     if (r.stopped) return;
     console.error(err);
@@ -1574,7 +1600,7 @@ function pageState() {
     liked_only: likedOnly, liked: [...liked],
     open_recipe: isOpen() ? immersed.id : null, open_servings: isOpen() ? (immersed.serves || immersed.raw.serving?.servings) : null,
     focused_recipe: focus?.id || null, zoom: Math.round(cam.tz * 100) / 100,
-    language: lang, languages: LANGS, reading: reading ? reading.n.id : null, reading_language: reading ? voiceLang(reading.voice) : null, voice: $('voice').value || null, voices: Object.fromEntries([...$('voice').options].map(o => [o.value, o.text])),
+    language: lang, languages: LANGS, reading: reading ? reading.n.id : null, reading_paused: !!reading?.paused, reading_language: reading ? voiceLang(reading.voice) : null, voice: $('voice').value || null, voices: Object.fromEntries([...$('voice').options].map(o => [o.value, o.text])),
     shown_count: shown.length, total_count: nodes.length, shown: shown.slice(0, 40).map(n => n.id),
     url: location.href,
   };
@@ -1695,6 +1721,10 @@ const TOOLS = [
       fillBody(n); if (!isOpen() || immersed !== n) open(n);
       readOut(n);
     }) },
+  { name: 'pause_reading', description: 'Pause reading aloud, as the Pause button does; continue_reading carries on from the same word.',
+    inputSchema: { type: 'object', properties: {} }, run: () => { const ok = pauseReading(); return { ...pageState(), paused: !!reading?.paused, changed: ok }; } },
+  { name: 'continue_reading', description: 'Carry on reading aloud after a pause, as the Continue button does. The browser may play sound only after the person has used the page.',
+    inputSchema: { type: 'object', properties: {} }, run: () => { const ok = continueReading(); return { ...pageState(), paused: !!reading?.paused, changed: ok }; } },
   { name: 'stop_reading', description: 'Stop reading aloud, as the Stop button does.',
     inputSchema: { type: 'object', properties: {} }, run: () => after(() => stopReading()) },
   { name: 'set_voice', description: 'Choose the voice in the Voice menu; the browser remembers it. A recipe being read carries on in the new voice.',
