@@ -54,10 +54,26 @@
         },
         {
           "name": "allergens",
-          "description": "Declarable allergens the ingredient contains, by allergen_id (the 14 EU allergens). Omit when none.",
+          "description": "Declarable allergens the ingredient contains (the 14 EU allergens; names and descriptions are in the allergen table). Omit when none.",
           "type": {
             "array": {
-              "entity": "allergen"
+              "primitive": "string",
+              "enum": [
+                "gluten",
+                "crustaceans",
+                "eggs",
+                "fish",
+                "peanuts",
+                "soy",
+                "milk",
+                "tree_nuts",
+                "celery",
+                "mustard",
+                "sesame",
+                "sulphites",
+                "lupin",
+                "molluscs"
+              ]
             }
           },
           "required": false

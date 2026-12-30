@@ -84,7 +84,7 @@
     {
       "name": "season",
       "brief": "A season of the year",
-      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Recipes list the seasons they suit; ingredients list their peak months, so a browser can suggest what is in season.",
+      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Display names and months for the values recipe.seasons uses; ingredients list their peak months, so a browser can suggest what is in season.",
       "primary_key": "season_id",
       "fields": [
         {

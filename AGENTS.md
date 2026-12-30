@@ -25,7 +25,7 @@ Check `xframe/output/consolidation_log.txt` for a successful exit and zero valid
 Model constraints the consolidator enforces, which shaped this model:
 - An entity may have at most 7 non-array fields; related fields are grouped in composite fields (`recipe.origin`, `recipe.serving`, `source.published`, `source.link`, `cuisine.period`).
 - Field names have at most 2 underscores.
-- Do not put `enum` on an array of primitives: the consolidator applies the enum to the array itself and every row fails. Use a lookup entity (`allergen`, `season`) or document the values in the description.
+- Enums on arrays of primitives (`type.array.enum`, used for allergens, diet exclusions, courses and seasons) need a consolidator with the fix for exergy-connect/xFrame#4 (PR #5). Older bundles put the enum on the array itself and every row fails. The `allergen` and `season` tables hold display names, descriptions and months for those values.
 - A foreign key inside a non-key composite field is checked against the whole composite, so keep foreign keys as top-level fields (e.g. `recipe.first_record`).
 
 ## Continuous integration and Pages

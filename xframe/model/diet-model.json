@@ -36,20 +36,47 @@
         },
         {
           "name": "excluded_animal_products",
-          "description": "Values of ingredient.animal_product this diet excludes: any of beef, pork, lamb, poultry, fish, shellfish, dairy, egg, honey.",
+          "description": "Values of ingredient.animal_product this diet excludes.",
           "type": {
             "array": {
-              "primitive": "string"
+              "primitive": "string",
+              "enum": [
+                "beef",
+                "pork",
+                "lamb",
+                "poultry",
+                "fish",
+                "shellfish",
+                "dairy",
+                "egg",
+                "honey"
+              ]
             }
           },
           "required": false
         },
         {
           "name": "excluded_allergens",
-          "description": "Allergens this diet excludes, by allergen_id.",
+          "description": "Values of ingredient.allergens this diet excludes.",
           "type": {
             "array": {
-              "entity": "allergen"
+              "primitive": "string",
+              "enum": [
+                "gluten",
+                "crustaceans",
+                "eggs",
+                "fish",
+                "peanuts",
+                "soy",
+                "milk",
+                "tree_nuts",
+                "celery",
+                "mustard",
+                "sesame",
+                "sulphites",
+                "lupin",
+                "molluscs"
+              ]
             }
           },
           "required": false
@@ -85,7 +112,7 @@
     {
       "name": "allergen",
       "brief": "A declarable food allergen",
-      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Ingredients list the allergens they contain; diets list the allergens they exclude.",
+      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Display names and descriptions for the allergen_id values used by ingredient.allergens and diet.excluded_allergens.",
       "primary_key": "allergen_id",
       "fields": [
         {
