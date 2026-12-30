@@ -1122,6 +1122,162 @@ function fromAddress() {
 }
 addEventListener('popstate', () => nodes.length && fromAddress());
 
+/* ================= Agents: every control as a WebMCP tool (document.modelContext) ================= */
+// The tools drive the same functions as the buttons, menus and keys, so a person watching sees what an agent does.
+// Recipe text is the collection's own, but contributors write parts of it: read-only results say so with untrustedContentHint.
+const SORTS = { year: 'First recorded', time: 'Total time', ingredients: 'Ingredients', portion: 'Portion size', diets: 'Diets it suits' };
+const recipeArg = { type: 'string', description: 'A recipe_id, as find_recipes or get_page_state give it (e.g. "paella-valenciana").' };
+const pageUrl = n => { const p = new URLSearchParams({ open: n.id }); return location.href.split(/[?#]/)[0] + '?' + p; };
+const brief = n => {
+  const sv = n.raw.serving || {};
+  return { recipe_id: n.id, name: n.name, cuisine: n.group, first_recorded: when(n.raw.origin || {}), summary: n.summary,
+    total_minutes: total(sv), servings: sv.servings, difficulty: sv.difficulty, courses: list(n.raw.courses), seasons: list(n.raw.seasons),
+    diets: list(n.raw.diets), liked: liked.has(n.id), shown: !n.off, url: pageUrl(n) };
+};
+function recipeOf(id) {
+  const n = byId.get(String(id ?? ''));
+  if (!n) throw new Error(`No recipe "${id}". Call find_recipes for recipe ids.`);
+  return n;
+}
+function pageState() {
+  const shown = nodes.filter(n => !n.off);
+  return {
+    view, views: VIEWS, sort, sorts: SORTS,
+    map_axes: { down: axes[0]?.scheme_id, across: axes[1]?.scheme_id }, map_facets: Object.fromEntries(schemes.map(s => [s.scheme_id, s.short_name])),
+    orbit_centre: view === 'orbit' ? (centre || focus || last || nodes[0])?.id : null,
+    search: query, diet: diet || null, diets: Object.fromEntries(Object.values(D.diet).map(d => [d.diet_id, d.name])),
+    occasions: Object.fromEntries(Object.entries(D.occasion).map(([id, o]) => [id, o.name])), allergens: Object.fromEntries(Object.entries(D.allergen).map(([id, x]) => [id, x.name])),
+    liked_only: likedOnly, liked: [...liked],
+    open_recipe: isOpen() ? immersed.id : null, open_servings: isOpen() ? (immersed.serves || immersed.raw.serving?.servings) : null,
+    focused_recipe: focus?.id || null, zoom: Math.round(cam.tz * 100) / 100,
+    shown_count: shown.length, total_count: nodes.length, shown: shown.slice(0, 40).map(n => n.id),
+    url: location.href,
+  };
+}
+function findRecipes(a = {}) {
+  const has = (v, x) => !x || list(v).includes(x);
+  const q = String(a.text || '').trim().toLowerCase().replace(/[–—]/g, '-');
+  const ing = String(a.ingredient || '').trim().toLowerCase();
+  let hits = nodes.filter(n => (!q || n.search.includes(q)) && has(n.raw.diets, a.diet) && (!a.liked_only || liked.has(n.id))
+    && has(n.raw.courses, a.course) && (!a.season || list(n.raw.seasons).includes(a.season) || list(n.raw.seasons).includes('year_round'))
+    && has(n.raw.occasions, a.occasion)
+    && (!a.cuisine || [n.cuisine.cuisine_id, n.cuisine.name, n.group, n.root?.cuisine_id].some(c => String(c || '').toLowerCase() === String(a.cuisine).toLowerCase()))
+    && (!ing || n.ings.some(l => l.ingredient_id === ing || l.ing.name.toLowerCase().includes(ing)))
+    && (a.max_minutes == null || total(n.raw.serving || {}) <= a.max_minutes)
+    && (!a.exclude_allergens || !list(a.exclude_allergens).some(x => n.allergens.includes(x))));
+  if (a.sort && SORTS[a.sort]) { const s = sort; sort = a.sort; hits = sorted().filter(n => hits.includes(n)); sort = s; }
+  const limit = clamp(Math.floor(a.limit ?? 20), 1, nodes.length);
+  return { count: hits.length, recipes: hits.slice(0, limit).map(brief) };
+}
+function recipeText(n, servings) {
+  const r = n.raw, o = r.origin || {}, sv = r.serving || {}, serves = clamp(Math.round(servings || n.serves || sv.servings), 1, 50), k = serves / sv.servings;
+  const src = id => D.source[id] && { title: D.source[id].title, url: D.source[id].link?.url || null, verified: D.source[id].verified !== false };
+  return {
+    ...brief(n), native_names: list(r.native_names),
+    origin: { place: o.place, first_recorded: when(o), year: o.year ?? null, precision: o.year_precision, disputed: !!o.disputed, note: o.note,
+      story: o.story || null, first_record: r.first_record ? src(r.first_record) : null, historic_reconstruction: !!o.historic_reconstruction },
+    serves, portion: { grams: sv.portion_g, note: sv.portion_note || null }, minutes: { prep: sv.prep_minutes, cook: sv.cook_minutes, rest: sv.rest_minutes || 0 },
+    ingredients: n.ings.map(l => ({ amount: amount(l, k), ingredient: l.ing.name, preparation: l.preparation || null, group: l.group || null, optional: !!l.optional })),
+    steps: list(r.steps).map(s => ({ step: s.step_key?.step, instruction: s.instruction, minutes: s.minutes ?? null })),
+    allergens: n.allergens.map(a => D.allergen[a]?.name || a), techniques: list(r.techniques),
+    adapting: list(r.dietary_notes).map(d => ({ diet: D.diet[d.note_key.diet_id]?.name || d.note_key.diet_id, note: d.note })),
+    occasions: list(r.occasions).map(x => D.occasion[x]?.name || x),
+    wine: list(r.wine_pairings).map(w => ({ style: D.wine[w.pairing_key.wine_style_id]?.name || w.pairing_key.wine_style_id, basis: w.basis, why: w.rationale })),
+    without_alcohol: list(r.alcohol_free_pairings),
+    linked: n.links.map(l => ({ recipe_id: l.to.id, name: l.to.name, relation: l.rel.replace(/:$/, '') })),
+    shares_ingredients: n.kin.map(x => ({ recipe_id: x.to.id, name: x.to.name, via: x.via })),
+    photo: n.img ? { caption: n.img.caption, author: n.img.author, license: n.img.license, page: n.img.page } : null,
+    sources: list(r.sources).map(src).filter(Boolean),
+    contributions: list(r.contributions).map(c => ({ contributor: c.contributor || 'anonymous', date: c.date, change: c.change, note: c.note || null })),
+    note: 'Quantities, method, portions and pairings are this collection\'s own suggestions; origin claims come from the sources. Diet advice is general kitchen guidance, not medical advice.',
+  };
+}
+const after = then => { then(); sync(); return pageState(); };
+const TOOLS = [
+  { name: 'get_page_state', description: 'What the recipe browser shows now: the view, sort, map axes, search, diet and liked filters, the open recipe and the recipes shown, with every value each control accepts.',
+    inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true }, run: pageState },
+  { name: 'find_recipes', description: 'Look up recipes without changing the page. All criteria are optional and combine; a season also matches year-round dishes.',
+    inputSchema: { type: 'object', properties: {
+      text: { type: 'string', description: 'Words to find in the name, cuisine, ingredients, occasions, techniques, diets or wines, as the search box does.' },
+      diet: { type: 'string', description: 'A diet_id from get_page_state "diets", e.g. "vegan" or "gluten_free".' },
+      cuisine: { type: 'string', description: 'A cuisine name or id, e.g. "Italian" or "japanese".' },
+      ingredient: { type: 'string', description: 'An ingredient name or id the recipe must use, e.g. "saffron".' },
+      course: { type: 'string', enum: ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce'] },
+      season: { type: 'string', enum: ['spring', 'summer', 'autumn', 'winter', 'year_round'] },
+      occasion: { type: 'string', description: 'An occasion_id, from get_page_state "occasions", e.g. "lunar-new-year" or "weeknight-dinner".' },
+      max_minutes: { type: 'integer', minimum: 0, description: 'Most preparation plus cooking time, in minutes.' },
+      exclude_allergens: { type: 'array', items: { type: 'string' }, description: 'Allergen ids from get_page_state "allergens" to leave out, e.g. ["gluten", "milk"].' },
+      liked_only: { type: 'boolean', description: 'Only recipes liked in this browser.' },
+      sort: { type: 'string', enum: Object.keys(SORTS) },
+      limit: { type: 'integer', minimum: 1, description: 'Most recipes to return (default 20).' } } },
+    annotations: { readOnlyHint: true, untrustedContentHint: true }, run: findRecipes },
+  { name: 'get_recipe', description: 'A whole recipe: ingredients scaled to the servings asked for, method, times, origin and its story, diets and allergens, how to adapt it, drinks, linked dishes, photo credit, sources and contributors. Does not change the page.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, servings: { type: 'integer', minimum: 1, maximum: 50, description: 'Scale the ingredients for this many (default: as written).' } }, required: ['recipe_id'] },
+    annotations: { readOnlyHint: true, untrustedContentHint: true }, run: a => recipeText(recipeOf(a.recipe_id), a.servings) },
+  { name: 'set_view', description: 'Switch the view, as the tabs do: timeline (lanes by region, coloured by age), orbit (dishes around a centre), grid, spectrum (a sorted list) or map (two facets crossed). Sort applies to grid and spectrum; down and across to map; centre to orbit.',
+    inputSchema: { type: 'object', properties: { view: { type: 'string', enum: VIEWS }, sort: { type: 'string', enum: Object.keys(SORTS) },
+      down: { type: 'string', description: 'Map facet down the side, from get_page_state "map_facets", e.g. "region".' }, across: { type: 'string', description: 'Map facet across the top, e.g. "season".' },
+      centre: { ...recipeArg, description: 'Orbit around this recipe_id.' } }, required: ['view'] },
+    run: a => after(() => {
+      if (a.sort) { if (!SORTS[a.sort]) throw new Error(`Unknown sort "${a.sort}".`); sort = a.sort; $('sort').value = sort; }
+      for (const [k, i] of [['down', 0], ['across', 1]]) if (a[k]) {
+        const s = schemes.find(s => s.scheme_id === a[k]); if (!s) throw new Error(`Unknown map facet "${a[k]}".`);
+        if (s === axes[1 - i]) axes.reverse(); else axes[i] = s;
+      }
+      if (axes[0] === axes[1]) axes = [schemes[0], schemes.at(-1)];
+      $('down').value = axes[0].scheme_id; $('across').value = axes[1].scheme_id;
+      const middle = a.centre ? recipeOf(a.centre) : null;
+      if (!VIEWS.includes(a.view)) throw new Error(`Unknown view "${a.view}".`);
+      if (immersed && isOpen()) close();
+      if (a.view !== view) setView(a.view);
+      if (middle) centre = middle;
+      arrange();
+    }) },
+  { name: 'search', description: 'Type into the search box: recipes that do not match fade out. An empty text clears it.',
+    inputSchema: { type: 'object', properties: { text: { type: 'string' } }, required: ['text'] },
+    run: a => after(() => { $('q').value = String(a.text ?? ''); search($('q').value); }) },
+  { name: 'set_diet_filter', description: 'Choose a diet in the Diet menu: recipes that do not suit it fade out. Omit diet, or pass an empty string, for Any.',
+    inputSchema: { type: 'object', properties: { diet: { type: 'string', description: 'A diet_id from get_page_state "diets".' } } },
+    run: a => after(() => { const d = a.diet || ''; if (d && !D.diet[d]) throw new Error(`Unknown diet "${d}".`); diet = d; $('diet').value = d; search($('q').value); }) },
+  { name: 'set_liked_filter', description: 'Turn the Liked filter on or off: on shows only the recipes liked in this browser.',
+    inputSchema: { type: 'object', properties: { on: { type: 'boolean' } }, required: ['on'] },
+    run: a => after(() => { showLikedOnly(!!a.on); search($('q').value); }) },
+  { name: 'like_recipe', description: 'Like or unlike a recipe, as the green heart does. Likes are kept in this browser only.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, liked: { type: 'boolean', description: 'true to like, false to unlike.' } }, required: ['recipe_id', 'liked'] },
+    run: a => { const n = recipeOf(a.recipe_id); if (liked.has(n.id) !== !!a.liked) like(n); return { recipe_id: n.id, liked: liked.has(n.id), liked_count: liked.size }; } },
+  { name: 'open_recipe', description: 'Open a recipe full screen for the person to read, optionally with the ingredients scaled to a number of servings and the header compact.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg, servings: { type: 'integer', minimum: 1, maximum: 50 }, compact: { type: 'boolean', description: 'Minimize the header to leave more room for the recipe.' } }, required: ['recipe_id'] },
+    run: a => after(() => {
+      const n = recipeOf(a.recipe_id); fillBody(n); open(n);
+      if (a.servings) reserve(n, a.servings - (n.serves || n.raw.serving.servings));
+      if (a.compact != null) minimize(!!a.compact);
+    }) },
+  { name: 'set_servings', description: 'Change how many the open recipe serves, as its − and + do; only the ingredient amounts change.',
+    inputSchema: { type: 'object', properties: { servings: { type: 'integer', minimum: 1, maximum: 50 } }, required: ['servings'] },
+    run: a => after(() => { if (!isOpen()) throw new Error('No recipe is open. Call open_recipe first.'); reserve(immersed, a.servings - (immersed.serves || immersed.raw.serving.servings)); }) },
+  { name: 'close_recipe', description: 'Close the open recipe and zoom back out, as Zoom out does.',
+    inputSchema: { type: 'object', properties: {} }, run: () => after(() => { if (isOpen()) close(); }) },
+  { name: 'focus_recipe', description: 'Point at a recipe in the current view: it is highlighted with its links, and the view moves to it when zoomed in.',
+    inputSchema: { type: 'object', properties: { recipe_id: recipeArg }, required: ['recipe_id'] },
+    run: a => after(() => { const n = recipeOf(a.recipe_id); setFocus(n, true); if (cam.tz > 1.02) centreOn(n); wake(); }) },
+  { name: 'set_zoom', description: 'Zoom the view, as the slider does: 1 shows everything, 4 is closest.',
+    inputSchema: { type: 'object', properties: { zoom: { type: 'number', minimum: 1, maximum: ZMAX } }, required: ['zoom'] },
+    run: a => after(() => zoomTo(Number(a.zoom))) },
+];
+async function offerTools() {
+  const mc = document.modelContext || navigator.modelContext;
+  if (!mc?.registerTool) return;
+  const work = Promise.all(TOOLS.map(t => mc.registerTool({
+    name: t.name, description: t.description, inputSchema: t.inputSchema, annotations: t.annotations || {},
+    execute: async (input = {}) => {
+      try { return JSON.stringify(await t.run(typeof input === 'string' ? JSON.parse(input || '{}') : input || {}), null, 1); }
+      catch (err) { return JSON.stringify({ error: err.message }); }
+    },
+  }))).catch(err => console.warn('WebMCP tools were not registered:', err));
+  mc.waitForToolsUntil?.(work);
+  await work;
+}
+
 /* ================= Start ================= */
 (async () => {
   try {
@@ -1136,6 +1292,7 @@ addEventListener('popstate', () => nodes.length && fromAddress());
     readTheme();
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
     fromAddress(); mark();
+    offerTools();
     new ResizeObserver(() => { arrange(); if (immersed) centreOn(immersed); }).observe(stage);
   } catch (err) {
     console.error(err);

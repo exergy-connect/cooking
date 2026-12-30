@@ -18,7 +18,7 @@ Once GitHub Pages is on, the site is at https://exergy-connect.github.io/cooking
 
 ## Continuous view
 
-The same views as Physics: Timeline (lanes by region, colour by when a dish was first recorded), Orbit (dishes for the same cuisine or occasion, then dishes sharing ingredients), Grid and Spectrum (sortable by date, time, ingredients, portion size or diets), and Map, which crosses two facets such as region and season. Search covers dishes, ingredients, cuisines, occasions and wines, the Diet menu dims everything a diet rules out, and the green heart on a card likes it; the Liked filter shows only the dishes you liked. Likes are kept in your browser (local storage) and go nowhere else. Open a card for the photo, ingredients, method, origin, diets, pairings and sources.
+The same views as Physics: Timeline (lanes by region, colour by when a dish was first recorded), Orbit (dishes for the same cuisine or occasion, then dishes sharing ingredients), Grid and Spectrum (sortable by date, time, ingredients, portion size or diets), and Map, which crosses two facets such as region and season. Search covers dishes, ingredients, cuisines, occasions and wines, the Diet menu dims everything a diet rules out, and the green heart on a card likes it; the Liked filter shows only the dishes you liked. Likes are kept in your browser (local storage) and go nowhere else. Browser agents can use every control through [WebMCP](https://webmachinelearning.github.io/webmcp/) tools; [AGENTS.md](AGENTS.md#agents-on-the-site-webmcp) lists them. Open a card for the photo, ingredients, method, origin, diets, pairings and sources.
 
 ## Working on the data
 
