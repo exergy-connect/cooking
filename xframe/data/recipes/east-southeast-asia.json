@@ -1,0 +1,1991 @@
+{
+  "recipe": [
+    {
+      "recipe_id": "mapo-tofu",
+      "name": "Mapo tofu",
+      "native_names": [
+        "麻婆豆腐 (mápó dòufu, Chinese)"
+      ],
+      "cuisine_id": "sichuan",
+      "summary": "Soft tofu and minced beef in a fiery, numbing sauce of chili bean paste, fermented black beans and Sichuan pepper.",
+      "origin": {
+        "place": "Chengdu, Sichuan, China",
+        "year": 1862,
+        "year_precision": "approximate",
+        "note": "Linked to the Chen Mapo restaurant near Wanfu bridge in Chengdu, opened by the Chen couple in 1862 or 1874; Mrs Chen made the first version. The first published recipe dates from the 1950s. The original used pork; chef Xue Xiangshun switched to beef in the 1920s.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 250,
+        "portion_note": "one portion with rice, as one of several shared dishes",
+        "prep_minutes": 15,
+        "cook_minutes": 15,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "stir-fry",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "tofu",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "soft, cut into 2 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "beef-mince",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "doubanjiang",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "Pixian chili bean paste"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "douchi",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "fermented black beans, chopped"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "chili-oil",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "fresh, chopped"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "ml",
+          "quantity": 250
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "soy-sauce",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "cornflour",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "mixed with 3 tbsp water"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "sichuan-pepper",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "toasted and ground"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "spring-onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "sliced",
+          "group": "garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Blanch the tofu cubes in salted simmering water for two minutes and drain.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Fry the beef in the oil until crisp and brown.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the doubanjiang and fry until the oil turns red, then the black beans, chili oil, garlic and ginger.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the stock, soy sauce and tofu and simmer gently, pushing rather than stirring so the tofu stays whole.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Thicken with the cornflour slurry in two or three additions; serve scattered with Sichuan pepper and spring onion.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Use chopped shiitake in place of beef and vegetable stock."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Most doubanjiang and soy sauce contain wheat; look for gluten-free versions and use tamari."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "Sweetness and low alcohol soothe chili heat and numbing pepper."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Jasmine tea",
+        "Chilled soy milk"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Authentic_Mapo_Tofu.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg",
+          "author": "Sichuanfoodlover",
+          "license": "CC BY-SA 4.0",
+          "caption": "Mapo tofu in red chili oil with Sichuan pepper and spring onion.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-mapo-tofu"
+      ]
+    },
+    {
+      "recipe_id": "jiaozi",
+      "name": "Jiaozi (pork and cabbage dumplings)",
+      "native_names": [
+        "饺子 (jiǎozi, Chinese)"
+      ],
+      "cuisine_id": "chinese",
+      "summary": "Boiled crescent dumplings of thin wheat dough filled with pork, napa cabbage, ginger and spring onion, eaten at Chinese New Year.",
+      "origin": {
+        "place": "China (especially the north)",
+        "year": 220,
+        "year_precision": "approximate",
+        "note": "Zhang Yi's dictionary Guangya, from the Three Kingdoms period (AD 220–280), mentions jiaozi. Tradition credits the Eastern Han physician Zhang Zhongjing, which Wikipedia treats as legend.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "guangya",
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "ten dumplings",
+        "prep_minutes": 60,
+        "cook_minutes": 15,
+        "rest_minutes": 30,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main",
+        "starter"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "lunar-new-year"
+      ],
+      "diets": [
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free"
+      ],
+      "techniques": [
+        "knead",
+        "fold",
+        "boil"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 300,
+          "preparation": "plain"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 150,
+          "preparation": "cold"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "pork-mince",
+          "unit": "g",
+          "quantity": 300,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "napa-cabbage",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "finely chopped, salted and squeezed",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "fresh, grated",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "spring-onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "finely chopped",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "soy-sauce",
+          "unit": "tbsp",
+          "quantity": 1,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "shaoxing-wine",
+          "unit": "tbsp",
+          "quantity": 1,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "sesame-oil",
+          "unit": "tsp",
+          "quantity": 1,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "black-vinegar",
+          "unit": "tbsp",
+          "quantity": 3,
+          "group": "dip"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "soy-sauce",
+          "unit": "tbsp",
+          "quantity": 1,
+          "group": "dip"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Mix the flour and water to a firm dough, knead smooth and rest covered for 30 minutes.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Mix the filling ingredients, stirring in one direction until sticky.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Roll the dough into a rope, cut 40 pieces and roll each into a thin round about 8 cm across.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Fill each round with a teaspoon of filling, fold into a half-moon and pleat the edge to seal.",
+          "minutes": 25
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Boil in batches; each time the water returns to the boil add a cup of cold water, and after the third time the dumplings are done.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Serve with the vinegar and soy dip. A coin hidden in one dumpling is a New Year custom.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Leave out the Shaoxing wine or replace with a little stock."
+        },
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Tofu, shiitake and garlic chives make a classic meat-free filling."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "Fresh acidity cuts the pork and suits the vinegar dip."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "champagne"
+          },
+          "basis": "tradition",
+          "rationale": "Sparkling wine for the New Year table."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Jasmine tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Szechuan_style_boiled_jiaozi_in_Kichijoji%2C_Tokyo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Szechuan_style_boiled_jiaozi_in_Kichijoji,_Tokyo.jpg",
+          "author": "Blue Lotus",
+          "license": "CC BY 2.0",
+          "caption": "Boiled jiaozi in a chili sauce, Sichuan style.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-jiaozi",
+        "guangya"
+      ]
+    },
+    {
+      "recipe_id": "miso-soup",
+      "name": "Miso soup",
+      "native_names": [
+        "味噌汁 (miso-shiru, Japanese)"
+      ],
+      "cuisine_id": "japanese",
+      "summary": "Dashi broth with miso, silken tofu, wakame and spring onion, part of the everyday Japanese meal of one soup and three dishes.",
+      "origin": {
+        "place": "Japan",
+        "year_precision": "unknown",
+        "note": "Wikipedia says only that it has been eaten 'for many centuries'. JETRO says miso itself came to Japan in the Kamakura era (about 1180–1336) but gives no date for the soup.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 220,
+        "portion_note": "one small lacquer bowl",
+        "prep_minutes": 5,
+        "cook_minutes": 20,
+        "rest_minutes": 30,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "soup"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "breakfast"
+      ],
+      "diets": [
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 1,
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "kombu",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "a 10 cm piece",
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "katsuobushi",
+          "unit": "g",
+          "quantity": 15,
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "wakame",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "dried, soaked"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "tofu",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "silken, cubed"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "miso",
+          "unit": "tbsp",
+          "quantity": 3,
+          "preparation": "white or mixed"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "spring-onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely sliced",
+          "group": "garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Make dashi: soak the kombu in the water for 30 minutes, heat to just below simmering and remove it, add the katsuobushi, simmer one minute, rest and strain.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Bring 800 ml of dashi to a gentle simmer and add the tofu and wakame.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Dissolve the miso in a ladle of the hot dashi and stir it back in; do not let it boil again.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Serve at once with spring onion.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Make the dashi from kombu and dried shiitake instead of katsuobushi."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Rice miso is usually gluten-free; barley miso (mugi miso) is not."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "fino-sherry"
+          },
+          "basis": "complement",
+          "rationale": "Dry, savoury fino matches the umami of dashi and miso."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Genmaicha (green tea with toasted rice)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Miso_soup%2C_Madama_restaurant%2C_Paris_001.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Miso_soup,_Madama_restaurant,_Paris_001.jpg",
+          "author": "Guilhem Vellut",
+          "license": "CC BY 2.0",
+          "caption": "A bowl of miso soup with mushroom and spring onion.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-miso-soup",
+        "jetro-miso"
+      ]
+    },
+    {
+      "recipe_id": "ozoni",
+      "name": "Ozōni (Kantō-style New Year soup)",
+      "native_names": [
+        "お雑煮 (o-zōni, Japanese)"
+      ],
+      "cuisine_id": "japanese",
+      "summary": "Clear dashi soup with grilled mochi, chicken, kamaboko and greens, eaten on New Year's morning.",
+      "origin": {
+        "place": "Japan",
+        "year": 1573,
+        "year_precision": "approximate",
+        "note": "The custom of eating zōni on New Year's Day is dated to the end of the Muromachi period (1336–1573) and is said to come from samurai field cooking. Regional styles differ: Kantō uses clear broth and grilled square mochi, Kansai white miso and round boiled mochi.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "one bowl with one or two mochi",
+        "prep_minutes": 15,
+        "cook_minutes": 25,
+        "rest_minutes": 30,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "soup",
+        "main"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "japanese-new-year"
+      ],
+      "diets": [
+        "dairy_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer",
+        "grill"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 1,
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "kombu",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "a 10 cm piece",
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "katsuobushi",
+          "unit": "g",
+          "quantity": 15,
+          "group": "dashi"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "chicken-thigh",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "boneless, in bite-size pieces"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "soy-sauce",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "light (usukuchi)"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 0.5
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "mochi",
+          "unit": "piece",
+          "quantity": 8,
+          "preparation": "square kirimochi"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "kamaboko",
+          "unit": "piece",
+          "quantity": 8,
+          "preparation": "slices"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "komatsuna",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "blanched, cut into 4 cm lengths"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "yuzu",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "peel, in thin strips",
+          "group": "garnish",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Make dashi: soak the kombu in the water for 30 minutes, heat to just below simmering and remove it, add the katsuobushi, simmer one minute, rest and strain.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Simmer the chicken in the dashi until cooked; season with the soy sauce and salt.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Grill or toast the mochi until puffed and lightly browned.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Put mochi, kamaboko and komatsuna in each bowl, ladle over the hot broth with chicken, and top with yuzu peel.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use tamari in place of soy sauce; check that the kamaboko has no wheat starch."
+        },
+        {
+          "note_key": {
+            "diet_id": "pescatarian"
+          },
+          "note": "Leave out the chicken and add more kamaboko or prawns."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "champagne"
+          },
+          "basis": "tradition",
+          "rationale": "Sparkling wine for New Year, and dry enough not to overwhelm the delicate broth."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Hōjicha (roasted green tea)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zoni_by_atmo_in_Nagoya.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Zoni_by_atmo_in_Nagoya.jpg",
+          "author": "atmo",
+          "license": "CC BY 2.0",
+          "caption": "Nagoya-style zōni in a red lacquer bowl with kamaboko, chicken and greens.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-zoni"
+      ]
+    },
+    {
+      "recipe_id": "bibimbap",
+      "name": "Bibimbap",
+      "native_names": [
+        "비빔밥 (bibimbap, Korean)"
+      ],
+      "cuisine_id": "korean",
+      "summary": "Rice topped with seasoned vegetables, beef, a fried egg and gochujang, mixed at the table.",
+      "origin": {
+        "place": "Korea",
+        "year": 1590,
+        "year_precision": "approximate",
+        "note": "The name hondon-ban appears around 1590 in Bak Dongnyang's Historical Notes of Gijae; the first known recipe is in the anonymous late-19th-century cookbook Siuijeonseo. Its origin is unknown, with theories about mixing ancestral-rite offerings or farmers' meals.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "gijae-historical-notes",
+      "serving": {
+        "servings": 4,
+        "portion_g": 500,
+        "portion_note": "one large bowl",
+        "prep_minutes": 45,
+        "cook_minutes": 30,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "lunar-new-year",
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "dairy_free",
+        "nut_free",
+        "shellfish_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "blanch",
+        "sauté",
+        "fry"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "short-grain-rice",
+          "unit": "g",
+          "quantity": 400,
+          "preparation": "cooked"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "beef-sirloin",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "thin strips"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "soy-sauce",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "for the beef and vegetables"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "sugar",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "sesame-oil",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "spinach",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "blanched and squeezed"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "soybean-sprout",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "blanched"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "carrot",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "julienned"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "courgette",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "julienned"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "shiitake",
+          "unit": "piece",
+          "quantity": 6,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "gochujang",
+          "unit": "tbsp",
+          "quantity": 4,
+          "preparation": "loosened with a little sesame oil and water"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "sesame-seed",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "toasted"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Marinate the beef in half the soy sauce with the sugar, a clove of garlic and a little sesame oil.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Season the blanched spinach and sprouts separately with sesame oil, garlic and salt.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Sauté the carrot, courgette and mushrooms one at a time in a little oil, then stir-fry the beef.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Fry the eggs sunny side up.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Put rice in each bowl, arrange the vegetables and beef around the top, add an egg, gochujang and sesame seeds; mix well before eating.",
+          "minutes": 3
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Leave out the beef and add tofu; the egg keeps it vegetarian, not vegan."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Most gochujang contains wheat; look for a gluten-free one and use tamari."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "complement",
+          "rationale": "A dry rosé suits the mix of vegetables, beef and chili paste."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "A touch of sweetness balances the gochujang."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Boricha (roasted barley tea)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Korean.food-Bibimbap-02.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibimbap-02.jpg",
+          "author": "abex",
+          "license": "CC BY-SA 2.0",
+          "caption": "Bibimbap in a stone bowl with an egg yolk at the centre.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-bibimbap",
+        "gijae-historical-notes",
+        "siuijeonseo"
+      ]
+    },
+    {
+      "recipe_id": "tteokguk",
+      "name": "Tteokguk (rice cake soup)",
+      "native_names": [
+        "떡국 (tteokguk, Korean)"
+      ],
+      "cuisine_id": "korean",
+      "summary": "Sliced rice cakes in clear beef broth with egg strips, laver and spring onion, eaten on Korean New Year.",
+      "origin": {
+        "place": "Korea",
+        "year": 1800,
+        "year_precision": "century",
+        "note": "The 19th-century book of customs Dongguksesigi mentions tteokguk, made with beef or pheasant broth. Why it is eaten at New Year is unknown; claims of an ancient origin are speculation. Eating a bowl is said to add a year to one's age.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "dongguksesigi",
+      "serving": {
+        "servings": 4,
+        "portion_g": 450,
+        "portion_note": "one large bowl",
+        "prep_minutes": 15,
+        "cook_minutes": 60,
+        "rest_minutes": 30,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "soup",
+        "main"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "seollal"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "nut_free",
+        "shellfish_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "beef-brisket",
+          "unit": "g",
+          "quantity": 200
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 2,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "garaetteok",
+          "unit": "g",
+          "quantity": 600,
+          "preparation": "sliced diagonally, soaked 30 minutes"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "soup-soy-sauce",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "separated, fried into thin sheets and cut into strips",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "gim",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "sheet, toasted and crumbled",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "spring-onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "sliced",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "sesame-oil",
+          "unit": "tsp",
+          "quantity": 1,
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Simmer the brisket in the water with the garlic until tender; lift out, shred, and keep the broth.",
+          "minutes": 50
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Season the broth with soup soy sauce and salt and bring to the boil.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the rice cakes and cook until soft and floating.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Ladle into bowls and top with the beef, egg strips, gim, spring onion, sesame oil and pepper.",
+          "minutes": 3
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Garaetteok is rice, but soup soy sauce contains wheat in most brands; use tamari."
+        },
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Use a kelp and shiitake broth, leave out the beef and egg."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "chablis"
+          },
+          "basis": "complement",
+          "rationale": "A delicate, unoaked white matches the clear beef broth."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sikhye (sweet rice drink)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tteokguk_2.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tteokguk_2.jpg",
+          "author": "최광모 (Kwangmo)",
+          "license": "CC BY-SA 4.0",
+          "caption": "A bowl of tteokguk topped with egg strips and laver.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-tteokguk",
+        "dongguksesigi"
+      ]
+    },
+    {
+      "recipe_id": "pad-thai",
+      "name": "Pad thai",
+      "native_names": [
+        "ผัดไทย (phat thai, Thai)"
+      ],
+      "cuisine_id": "thai",
+      "summary": "Stir-fried rice noodles with tamarind, fish sauce, palm sugar, egg, tofu and dried shrimp, topped with peanuts and lime.",
+      "origin": {
+        "place": "Thailand",
+        "year": 1930,
+        "year_precision": "decade",
+        "note": "Padoongpatt says it was created in the 1930s; the common account ties it to Plaek Phibunsongkhram's government promoting noodles during a rice shortage. Wikipedia also gives a nation-building view and a suggestion that Thai Chinese immigrants invented it.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 2,
+        "portion_g": 400,
+        "portion_note": "one plate",
+        "prep_minutes": 20,
+        "cook_minutes": 10,
+        "rest_minutes": 30,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "sesame_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "stir-fry"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "rice-noodle",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "flat dried (sen lek), soaked in warm water"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "tamarind-paste",
+          "unit": "tbsp",
+          "quantity": 3,
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "fish-sauce",
+          "unit": "tbsp",
+          "quantity": 3,
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "palm-sugar",
+          "unit": "tbsp",
+          "quantity": 3,
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "shallot",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "tofu",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "firm, small dice"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "dried-shrimp",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "prawn",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "peeled",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "bean-sprout",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "garlic-chive",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "in 4 cm lengths"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "peanut",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "roasted, chopped",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "lime",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "in wedges",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "chili-flake",
+          "unit": "to_taste",
+          "group": "garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Simmer the tamarind, fish sauce and palm sugar until the sugar dissolves.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Stir-fry the garlic, shallot, tofu, dried shrimp and prawns in the oil in a hot wok.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the drained noodles and the sauce and toss until the noodles are soft.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Push to one side, scramble the eggs, then toss everything with the bean sprouts and chives.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Serve with peanuts, lime and chili flakes.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Use soy sauce instead of fish sauce and leave out the shrimp and prawns."
+        },
+        {
+          "note_key": {
+            "diet_id": "nut_free"
+          },
+          "note": "Leave off the peanuts or use toasted sunflower seeds."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "Sweetness and acidity match the sweet-sour-salty sauce."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "gruner-veltliner"
+          },
+          "basis": "complement",
+          "rationale": "Peppery and crisp, good with lime and herbs."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Fresh lime soda"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+          "author": "Takeaway",
+          "license": "CC BY-SA 3.0",
+          "caption": "Prawn pad thai from a street stall in Chiang Mai.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-pad-thai"
+      ]
+    },
+    {
+      "recipe_id": "pho-bo",
+      "name": "Phở bò (beef noodle soup)",
+      "native_names": [
+        "phở bò (Vietnamese)"
+      ],
+      "cuisine_id": "vietnamese",
+      "summary": "Clear beef broth spiced with charred onion, ginger, star anise and cinnamon, over flat rice noodles with sliced beef and fresh herbs.",
+      "origin": {
+        "place": "Northern Vietnam; the villages of Vân Cù and Dao Cù in Nam Định Province are said to be its home",
+        "year": 1907,
+        "year_precision": "exact",
+        "note": "The word appears in a short story published in 1907, and Wikipedia says the modern dish emerged between 1900 and 1907; a 1931 dictionary is the first to define it as a soup. Suggested influences include French pot-au-feu and Chinese beef noodle soup.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 650,
+        "portion_note": "one large bowl with broth",
+        "prep_minutes": 30,
+        "cook_minutes": 360,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "soup",
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "breakfast",
+        "day-of-pho"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "char",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "beef-bone",
+          "unit": "kg",
+          "quantity": 2,
+          "preparation": "marrow and knuckle bones, blanched"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "beef-brisket",
+          "unit": "g",
+          "quantity": 500
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 5
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "halved, charred"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "fresh, halved, charred"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "star-anise",
+          "unit": "piece",
+          "quantity": 5
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "stick"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "clove",
+          "unit": "piece",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "black-cardamom",
+          "unit": "piece",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "coriander-seed",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "rock-sugar",
+          "unit": "g",
+          "quantity": 20
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "fish-sauce",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "rice-noodle",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "flat (bánh phở)"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "beef-sirloin",
+          "unit": "g",
+          "quantity": 300,
+          "preparation": "very thinly sliced, raw",
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "thai-basil",
+          "unit": "g",
+          "quantity": 20,
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 20,
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "spring-onion",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "sliced",
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 19
+          },
+          "ingredient_id": "bean-sprout",
+          "unit": "g",
+          "quantity": 150,
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 20
+          },
+          "ingredient_id": "lime",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "wedges",
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 21
+          },
+          "ingredient_id": "red-chili",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "sliced",
+          "group": "to serve",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Blanch the bones in boiling water for 5 minutes, drain and rinse to keep the broth clear.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Char the onion and ginger over a flame or under the grill; toast the spices in a dry pan.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Simmer bones, brisket, onion, ginger, spices and rock sugar in the water, skimming; lift out the brisket when tender after about 2 hours.",
+          "minutes": 360
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Strain the broth and season with fish sauce and salt.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Cook the noodles, put them in bowls with sliced brisket and raw sirloin, and pour over boiling broth to cook the beef.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Serve with the herbs, sprouts, lime and chili on the side.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Rice noodles and fish sauce are usually gluten-free; hoisin sauce, if added at the table, is not."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "red-burgundy"
+          },
+          "basis": "complement",
+          "rationale": "Light Pinot Noir echoes the star anise and cinnamon without tannin."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "gruner-veltliner"
+          },
+          "basis": "complement",
+          "rationale": "Crisp and herbal, good with the fresh garnish."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Iced jasmine tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pho_bo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Pho_bo.jpg",
+          "author": "Blue Lotus",
+          "license": "CC BY 2.0",
+          "caption": "A bowl of phở bò.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-pho",
+        "morphy-recipes-of-all-nations"
+      ]
+    }
+  ]
+}

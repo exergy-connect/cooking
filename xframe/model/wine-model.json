@@ -1,0 +1,64 @@
+{
+  "name": "Wine Style Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Wine styles that recipes can be paired with. Pairings are described on the recipe (recipe.wine_pairings); this model holds the styles themselves: colour, body, sweetness, typical grapes and regions.",
+  "entities": [
+    {
+      "name": "wine_style",
+      "brief": "A style of wine",
+      "description": "A style or appellation of wine, described broadly enough to be found in most shops (e.g. 'Red Burgundy (Pinot Noir)', 'Off-dry Riesling', 'Fino sherry').",
+      "primary_key": "wine_style_id",
+      "fields": [
+        {
+          "name": "wine_style_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'red-burgundy'.",
+          "type": { "primitive": "string" },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "Display name.",
+          "type": { "primitive": "string" },
+          "required": true
+        },
+        {
+          "name": "color",
+          "description": "Colour or type of wine.",
+          "type": { "primitive": "string", "enum": ["red", "white", "rose", "sparkling", "fortified", "dessert", "orange"] },
+          "required": true
+        },
+        {
+          "name": "body",
+          "description": "Weight of the wine in the mouth.",
+          "type": { "primitive": "string", "enum": ["light", "medium", "full"] },
+          "required": true
+        },
+        {
+          "name": "sweetness",
+          "description": "Sweetness level.",
+          "type": { "primitive": "string", "enum": ["dry", "off_dry", "sweet"] },
+          "required": true
+        },
+        {
+          "name": "grapes",
+          "description": "Grape varieties the style is usually made from.",
+          "type": { "array": { "primitive": "string" } },
+          "required": false
+        },
+        {
+          "name": "regions",
+          "description": "Regions the style is associated with.",
+          "type": { "array": { "primitive": "string" } },
+          "required": false
+        },
+        {
+          "name": "wikipedia",
+          "description": "English Wikipedia article about the style or its main grape.",
+          "type": { "primitive": "string" },
+          "required": false
+        }
+      ]
+    }
+  ]
+}

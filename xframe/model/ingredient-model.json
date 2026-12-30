@@ -1,0 +1,116 @@
+{
+  "name": "Ingredient Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Ingredients used by recipes, with the properties diet and allergen filters need (allergens, animal origin, alcohol) and the months a fresh ingredient is in season, so recipes can be filtered by diet and suggested by season.",
+  "entities": [
+    {
+      "name": "ingredient",
+      "brief": "A cooking ingredient",
+      "description": "A single ingredient as bought or prepared (e.g. 'guanciale', 'tahini', 'dashi'). Allergens follow the 14 allergens that EU Regulation 1169/2011 requires to be declared. A prepared ingredient (stock, curry paste) lists the allergens and animal products of its usual commercial form; recipes can note substitutes in their dietary notes.",
+      "primary_key": "ingredient_id",
+      "fields": [
+        {
+          "name": "ingredient_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'olive-oil'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "English name.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "category",
+          "description": "Kind of ingredient, for shopping lists and grouping.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "vegetable",
+              "fruit",
+              "grain",
+              "legume",
+              "nut_seed",
+              "meat",
+              "poultry",
+              "seafood",
+              "dairy",
+              "egg",
+              "fat_oil",
+              "herb_spice",
+              "condiment",
+              "sweetener",
+              "liquid",
+              "other"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "allergens",
+          "description": "Declarable allergens the ingredient contains, by allergen_id (the 14 EU allergens). Omit when none.",
+          "type": {
+            "array": {
+              "entity": "allergen"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "animal_product",
+          "description": "Animal origin of the ingredient, used by vegan, vegetarian, pescatarian and pork-free filters. 'none' for plant, mineral and fungal ingredients. Animal fats count as their animal (lard is pork, suet is beef).",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "none",
+              "beef",
+              "pork",
+              "lamb",
+              "poultry",
+              "fish",
+              "shellfish",
+              "dairy",
+              "egg",
+              "honey"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "contains_alcohol",
+          "description": "True when the ingredient is or contains an alcoholic drink (wine, beer, brandy, rice wine).",
+          "type": {
+            "primitive": "boolean"
+          },
+          "required": false
+        },
+        {
+          "name": "peak_months",
+          "description": "Months (1-12) a fresh ingredient is at its seasonal best in the temperate Northern Hemisphere; shift by six months for the Southern Hemisphere. Omit for pantry ingredients that are not seasonal.",
+          "type": {
+            "array": {
+              "primitive": "integer",
+              "min": 1,
+              "max": 12
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "wikipedia",
+          "description": "English Wikipedia article about the ingredient.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    }
+  ]
+}

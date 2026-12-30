@@ -1,0 +1,129 @@
+{
+  "name": "Occasion and Season Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Holidays, festivals, rituals and everyday settings that recipes are traditionally cooked for, and the seasons of the year, so a browser can show what to cook for an occasion or a season.",
+  "entities": [
+    {
+      "name": "occasion",
+      "brief": "An occasion a dish is cooked for",
+      "description": "A holiday, religious observance, family celebration, ritual or everyday setting (e.g. 'Lunar New Year', 'Ramadan iftar', 'weeknight dinner').",
+      "primary_key": "occasion_id",
+      "fields": [
+        {
+          "name": "occasion_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'lunar-new-year'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "English name.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "kind",
+          "description": "What kind of occasion this is.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "religious",
+              "new_year",
+              "national",
+              "harvest",
+              "family",
+              "historic_ritual",
+              "everyday"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "timing",
+          "description": "When it falls, in words (e.g. 'fourth Thursday of November in the US'). Many dates follow lunar calendars and move each year.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "months",
+          "description": "Gregorian months (1-12) the occasion usually falls in; omit for occasions that can fall any time.",
+          "type": {
+            "array": {
+              "primitive": "integer",
+              "min": 1,
+              "max": 12
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "summary",
+          "description": "One or two sentences on the occasion and its food customs.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "wikipedia",
+          "description": "English Wikipedia article about the occasion.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "season",
+      "brief": "A season of the year",
+      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Recipes list the seasons they suit; ingredients list their peak months, so a browser can suggest what is in season.",
+      "primary_key": "season_id",
+      "fields": [
+        {
+          "name": "season_id",
+          "description": "Unique identifier: spring, summer, autumn, winter or year_round.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "Display name.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "months",
+          "description": "Months (1-12) the season covers in the Northern Hemisphere; shift by six months for the Southern Hemisphere.",
+          "type": {
+            "array": {
+              "primitive": "integer",
+              "min": 1,
+              "max": 12
+            }
+          },
+          "required": true
+        },
+        {
+          "name": "summary",
+          "description": "What is in season and how cooking changes.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    }
+  ]
+}

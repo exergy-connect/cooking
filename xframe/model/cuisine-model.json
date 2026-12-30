@@ -1,0 +1,108 @@
+{
+  "name": "Cuisine Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Culinary traditions, living and historical. A cuisine can sit under a broader one (Sichuan under Chinese) through parent_cuisine_id, so a browser can show cuisines as a tree, the way the Physics browser shows theories.",
+  "entities": [
+    {
+      "name": "cuisine",
+      "brief": "A culinary tradition",
+      "description": "A national, regional or historical culinary tradition. A historical cuisine (e.g. Old Babylonian, Ancient Roman) is one known only from records; it carries the years it covers in period.",
+      "primary_key": "cuisine_id",
+      "fields": [
+        {
+          "name": "cuisine_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'italian' or 'sichuan'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "English name, e.g. 'Italian cuisine'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "world_region",
+          "description": "Broad world region, for grouping and map views.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "africa",
+              "east_asia",
+              "south_asia",
+              "southeast_asia",
+              "middle_east",
+              "europe",
+              "north_america",
+              "latin_america"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "parent_cuisine_id",
+          "description": "Broader cuisine this one belongs to, e.g. 'chinese' for Sichuan. Omit for top-level cuisines.",
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "cuisine"
+              }
+            ]
+          },
+          "required": false
+        },
+        {
+          "name": "period",
+          "description": "For historical cuisines known only from records: the years they cover. Omit for living cuisines.",
+          "required": false,
+          "type": {
+            "composite": [
+              {
+                "name": "from",
+                "description": "Earliest year covered (negative for BCE).",
+                "type": {
+                  "primitive": "integer",
+                  "min": -5000,
+                  "max": 2099
+                },
+                "required": true
+              },
+              {
+                "name": "to",
+                "description": "Latest year covered (negative for BCE).",
+                "type": {
+                  "primitive": "integer",
+                  "min": -5000,
+                  "max": 2099
+                },
+                "required": false
+              }
+            ]
+          }
+        },
+        {
+          "name": "summary",
+          "description": "One or two sentences on what characterizes the cuisine.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "wikipedia",
+          "description": "English Wikipedia article about the cuisine.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    }
+  ]
+}

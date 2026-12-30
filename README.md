@@ -1,0 +1,29 @@
+# Exergy ∞ Cooking
+
+A sourced collection of recipes from many cuisines and periods, modelled with [xFrame](https://github.com/exergy-connect/xFrame.ai) and browsed in a Continuous UI adapted from [Exergy ∞ Physics](https://github.com/exergy-connect/physics). It is the content for a future micro-root application.
+
+Open `continuous.html` (or `index.html`) in a modern browser. It reads `xframe/output/consolidated_data.js` and needs no build step; dish photos and the backdrop load from Wikimedia Commons.
+
+## What is in it
+
+- **32 recipes** from 24 cuisines, from an Old Babylonian stew (c. 1730 BCE) and a Roman cake from Cato to 20th-century dishes such as carbonara and butter chicken. Three are reconstructions from ancient or medieval texts.
+- **Origin and dates** for each recipe: place, earliest dated record or attribution, how firm the date is (exact, decade, century, approximate, legend or unknown), whether the origin is disputed, and the historical text it first appears in.
+- **Sources**: 67 references. Each recipe cites its Wikipedia article and any other article read for it. Historical cookbooks and texts known only through those articles are listed with `verified: false`.
+- **Ingredients** (193) with allergens (the 14 EU allergens), animal origin, alcohol and peak months for seasonal produce.
+- **Diets**: 12 filters (vegan, vegetarian, pescatarian, gluten-, dairy-, egg-, nut-, shellfish-, sesame- and soy-free, pork-free, alcohol-free) defined as rules over the ingredients, with kitchen advice for each. Each recipe lists the diets it suits and how to adapt it for others.
+- **Portions**: servings, grams per portion and what a portion looks like; prep, cook and resting times; difficulty. The UI rescales the ingredient list for any number of servings.
+- **Seasons and occasions**: seasons for each recipe, and 25 occasions from Lunar New Year, Ramadan and Hanukkah to Thanksgiving and a weeknight dinner.
+- **Wine pairings** with 22 wine styles, each with the reason it works, plus a drink without alcohol.
+- **Photos**: one freely licensed Wikimedia Commons photo per recipe, credited with author and licence.
+
+## Continuous view
+
+The same views as Physics: Timeline (lanes by region, colour by when a dish was first recorded), Orbit (dishes for the same cuisine or occasion, then dishes sharing ingredients), Grid and Spectrum (sortable by date, time, ingredients, portion size or diets), and Map, which crosses two facets such as region and season. Search covers dishes, ingredients, cuisines, occasions and wines, and the Diet menu dims everything a diet rules out. Open a card for the photo, ingredients, method, origin, diets, pairings and sources.
+
+## Working on the data
+
+See [AGENTS.md](AGENTS.md) for the layout, the consolidation command and the content rules.
+
+## Credits
+
+Dish photos: each photographer as credited on the open recipe, via Wikimedia Commons. Backdrop: [Romanesco Brassica oleracea](https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg) by Richard Bartz, CC BY-SA 2.5. Interaction ideas from Chuanqi Sun's [Continuous UI for Generative Media](https://github.com/chuanqisun/continuous-ui).

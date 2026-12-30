@@ -1,0 +1,1793 @@
+{
+  "recipe": [
+    {
+      "recipe_id": "chicken-tagine-preserved-lemon",
+      "name": "Chicken tagine with preserved lemon and olives",
+      "native_names": [
+        "طاجين (ṭajīn, Arabic)"
+      ],
+      "cuisine_id": "moroccan",
+      "summary": "Chicken braised slowly with onion, ginger, saffron and turmeric, finished with preserved lemon and green olives.",
+      "origin": {
+        "place": "Morocco (the Maghreb); the cone-lidded pot is linked to Tafraout",
+        "year": 700,
+        "year_precision": "century",
+        "note": "Wikipedia gives no date for tagine. G Adventures, citing Mary Ellen Snodgrass's Encyclopedia of Kitchen History, traces tagine cooking to the time of Harun al-Rashid in the late 8th century and to The Thousand and One Nights; nobody knows whether it was invented in Morocco. The chicken, preserved lemon and olive version is credited as classic by Ghillie Basan, not by Wikipedia.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 400,
+        "portion_note": "two thighs with sauce, served with bread or couscous",
+        "prep_minutes": 20,
+        "cook_minutes": 75,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "shabbat-dinner",
+        "family-celebration"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "braise"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken-thigh",
+          "unit": "kg",
+          "quantity": 1.2,
+          "preparation": "bone-in, skin removed"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "grated"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "ginger",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "turmeric",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "saffron",
+          "unit": "g",
+          "quantity": 0.2,
+          "preparation": "crumbled"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "stick"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 300
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "preserved-lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "rind only, cut into strips"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "green-olive",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 15,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "parsley",
+          "unit": "g",
+          "quantity": 15,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Rub the chicken with the oil, onion, garlic and spices and leave for 30 minutes if you can.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Put everything except the lemon, olives and herbs into a tagine or heavy pot with the water, cover and cook on low heat.",
+          "minutes": 60
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Turn the chicken now and then; add a splash of water if it gets dry.",
+          "minutes": 0
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the preserved lemon and olives and cook uncovered until the sauce is thick.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Scatter with coriander and parsley and serve from the pot.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Serve with rice or millet instead of bread or wheat couscous."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "complement",
+          "rationale": "A dry rosé handles the saffron and salty olives without clashing."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "albarino"
+          },
+          "basis": "contrast",
+          "rationale": "Bright acidity mirrors the preserved lemon."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Moroccan mint tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
+          "author": "Foodista",
+          "license": "CC BY 2.0",
+          "caption": "Chicken tagine with preserved lemons and olives.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-tagine",
+        "gadventures-tagine"
+      ]
+    },
+    {
+      "recipe_id": "harira",
+      "name": "Harira",
+      "native_names": [
+        "الحريرة (al-ḥarīra, Arabic)"
+      ],
+      "cuisine_id": "moroccan",
+      "summary": "Tomato soup with lentils, chickpeas, a little lamb, herbs and spices, thickened at the end with flour; the soup that breaks the Ramadan fast in Morocco.",
+      "origin": {
+        "place": "Morocco",
+        "year_precision": "unknown",
+        "note": "No dated early record is given in the sources read; food historian Gil Marks is cited for its Moroccan origin. Moroccan Jews also eat it to break the Yom Kippur fast. The name comes from the word for silk, after its texture.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 400,
+        "portion_note": "one bowl, traditionally with dates and a hard-boiled egg",
+        "prep_minutes": 25,
+        "cook_minutes": 90,
+        "rest_minutes": 480,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "soup"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "ramadan-iftar",
+        "yom-kippur-break-fast"
+      ],
+      "diets": [
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "lamb-shoulder",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "cut into 1 cm dice"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "celery",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "stalks with leaves, chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "parsley",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "ginger",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "turmeric",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "tomato",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "puréed"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "tomato-paste",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "brown-lentil",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "rinsed"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "chickpea",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "dried, soaked overnight"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "vermicelli",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "broken"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "flour",
+          "unit": "tbsp",
+          "quantity": 3,
+          "preparation": "whisked with 250 ml water (tadouira)"
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "in wedges",
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 19
+          },
+          "ingredient_id": "date",
+          "unit": "piece",
+          "quantity": 12,
+          "group": "to serve",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 20
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Soak the chickpeas overnight.",
+          "minutes": 0
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Brown the lamb in the oil with the onion, celery, herbs and spices.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the tomato, tomato paste, lentils, drained chickpeas and water; bring to the boil and simmer until the chickpeas are tender.",
+          "minutes": 75
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the vermicelli and cook until soft.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Stir in the flour-and-water paste a little at a time and simmer, stirring, until the soup is smooth and silky.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Serve with lemon wedges and dates.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Leave out the lamb and use olive oil; many Moroccan families make a meat-free harira."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use rice in place of vermicelli and thicken with rice flour or chickpea flour."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Dates and milk",
+        "Moroccan mint tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Harira.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Harira.JPG",
+          "author": "Octave.H",
+          "license": "CC BY 3.0",
+          "caption": "A bowl of harira with chickpeas, lentils and lamb.",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-harira",
+        "natgeo-harira-ramadan"
+      ]
+    },
+    {
+      "recipe_id": "doro-wat",
+      "name": "Doro wat",
+      "native_names": [
+        "ዶሮ ወጥ (Amharic)",
+        "ጸብሒ ደርሆ (Tigrinya)"
+      ],
+      "cuisine_id": "ethiopian",
+      "summary": "Chicken and hard-boiled eggs in a deep red stew of slow-cooked onion, berbere and spiced butter, eaten with injera.",
+      "origin": {
+        "place": "Ethiopia and Eritrea",
+        "year_precision": "unknown",
+        "note": "No dated early record in the sources read. Tasting Table says it originated with the Amhara people. It is a dish for gatherings and important holidays, partly because it takes many hours to make.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 350,
+        "portion_note": "two pieces of chicken and an egg, on injera",
+        "prep_minutes": 40,
+        "cook_minutes": 150,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "family-celebration"
+      ],
+      "diets": [
+        "gluten_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "dry-sweat",
+        "stew"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken",
+          "unit": "kg",
+          "quantity": 1.2,
+          "preparation": "cut into 12 pieces, skinned"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "juice, for washing the chicken"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "red-onion",
+          "unit": "kg",
+          "quantity": 1,
+          "preparation": "very finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "niter-kibbeh",
+          "unit": "g",
+          "quantity": 120
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "berbere",
+          "unit": "tbsp",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 4,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "ginger",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "fresh, grated"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 400
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 6,
+          "preparation": "hard-boiled, peeled, scored"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "injera",
+          "unit": "piece",
+          "quantity": 6,
+          "group": "to serve",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Wash the chicken in water with the lemon juice and drain.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Cook the onions in a dry pot over low heat, stirring, until they collapse and turn brown; add a splash of water if they catch.",
+          "minutes": 40
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the niter kibbeh and berbere and cook until the fat turns deep red.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the garlic and ginger, then the chicken and water, and simmer covered until tender.",
+          "minutes": 60
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Add the eggs and simmer to let them take on the sauce.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Serve on injera.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "The Beta Israel Shabbat version, sanbat wat, uses vegetable oil instead of niter kibbeh."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Injera made from pure teff is gluten-free, but many are made with wheat or barley; check before serving."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "A touch of sweetness and high acidity cool the berbere heat."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "gewurztraminer"
+          },
+          "basis": "complement",
+          "rationale": "Aromatic spice in the wine echoes the spiced butter."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Ethiopian coffee after the meal"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Injera_and_doro_wat.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Injera_and_doro_wat.jpg",
+          "author": "Edsel Little",
+          "license": "CC BY-SA 2.0",
+          "caption": "Berbere-glazed chicken and a hard-boiled egg on injera.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-wat",
+        "tastingtable-doro-wat"
+      ]
+    },
+    {
+      "recipe_id": "chana-masala",
+      "name": "Chana masala",
+      "native_names": [
+        "चना मसाला (chana masala, Hindi)"
+      ],
+      "cuisine_id": "indian",
+      "summary": "Chickpeas simmered in a tangy tomato, onion and ginger gravy with cumin, coriander, garam masala and dried mango powder.",
+      "origin": {
+        "place": "North India (Indian subcontinent)",
+        "year_precision": "unknown",
+        "note": "Wikipedia gives no dated early record. The Better India says chole bhature, the dish of this curry with fried bread, reached Delhi with Partition refugees in 1947, with competing accounts of who first sold it.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "one bowl, with rice or two bhature",
+        "prep_minutes": 15,
+        "cook_minutes": 60,
+        "rest_minutes": 480,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chickpea",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "dried, soaked overnight"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "cumin",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "seeds"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "fresh, grated"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 4,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "green-chili",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "slit"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "tomato",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "coriander-seed",
+          "unit": "tsp",
+          "quantity": 2,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "turmeric",
+          "unit": "tsp",
+          "quantity": 0.5
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "kashmiri-chili",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "garam-masala",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "amchur",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "chopped",
+          "group": "garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Soak the chickpeas overnight, then boil in fresh salted water until very soft.",
+          "minutes": 45
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Fry the cumin seeds in the oil until they crackle, then add the onion and cook until golden.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the ginger, garlic and chili, then the tomatoes and ground spices except garam masala and amchur; cook until the oil separates.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the chickpeas with some cooking water, crush a few, and simmer until thick.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Stir in garam masala and amchur and scatter with coriander.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Serve with rice rather than bhature; check that the asafoetida, if you add it, is not cut with wheat flour."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "off-dry-riesling"
+          },
+          "basis": "contrast",
+          "rationale": "Gentle sweetness and acidity balance the tangy, spicy gravy."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Salted lassi",
+        "Mango lassi"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chana_masala.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg",
+          "author": "Simon Law",
+          "license": "CC BY-SA 2.0",
+          "caption": "Chana masala topped with diced tomato and coriander.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-chana-masala",
+        "betterindia-chole-bhature"
+      ]
+    },
+    {
+      "recipe_id": "butter-chicken",
+      "name": "Butter chicken (murgh makhani)",
+      "native_names": [
+        "मुर्ग़ मखनी (murgh makhani, Hindi)"
+      ],
+      "cuisine_id": "indian",
+      "summary": "Tandoori-style chicken in a mild, creamy tomato and butter sauce with dried fenugreek leaves.",
+      "origin": {
+        "place": "Delhi, India (Moti Mahal restaurant, Daryaganj)",
+        "year": 1950,
+        "year_precision": "decade",
+        "note": "Said to have been invented in the 1950s at Moti Mahal in Delhi by Kundan Lal Gujral and Kundan Lal Jaggi, Punjabi refugees from Peshawar, by simmering leftover tandoori chicken in a buttery tomato sauce. In a 2024 lawsuit the two families dispute who created it, one side claiming Peshawar in the 1920s or 1930s.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 320,
+        "portion_note": "one bowl with sauce, served with naan or rice",
+        "prep_minutes": 20,
+        "cook_minutes": 40,
+        "rest_minutes": 240,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "dinner-party"
+      ],
+      "diets": [
+        "gluten_free",
+        "egg_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "marinate",
+        "grill",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken-thigh",
+          "unit": "g",
+          "quantity": 800,
+          "preparation": "boneless, cut into large pieces"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "yogurt",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "thick"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "juice"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 15,
+          "preparation": "fresh, grated"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 4,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "kashmiri-chili",
+          "unit": "tsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "garam-masala",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 60,
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "tomato",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "puréed",
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "cashew",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "soaked and ground to a paste",
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "cream",
+          "unit": "ml",
+          "quantity": 150,
+          "preparation": "double",
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "kasuri-methi",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "crushed",
+          "group": "sauce"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "sugar",
+          "unit": "tsp",
+          "quantity": 1,
+          "group": "sauce"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Marinate the chicken in the yogurt, lemon juice, ginger, garlic, chili, garam masala and salt for at least 4 hours.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Grill or roast the chicken very hot until charred at the edges.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Melt the butter, add the tomato purée and simmer until thick; stir in the cashew paste.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the chicken, cream, kasuri methi and sugar, and simmer gently for a few minutes.",
+          "minutes": 8
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "nut_free"
+          },
+          "note": "Leave out the cashews and use a little more cream to thicken."
+        },
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Coconut yogurt, plant cream and oil can replace the dairy, though it is no longer makhani (buttery)."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "gewurztraminer"
+          },
+          "basis": "complement",
+          "rationale": "Aromatic, slightly sweet Gewürztraminer suits the creamy, fragrant sauce."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "chablis"
+          },
+          "basis": "contrast",
+          "rationale": "A crisp unoaked Chardonnay cuts the cream."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Mango lassi"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Butter_Chicken_with_Naan.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_with_Naan.JPG",
+          "author": "Hubie",
+          "license": "CC BY-SA 3.0",
+          "caption": "Butter chicken over rice with naan.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-butter-chicken"
+      ]
+    },
+    {
+      "recipe_id": "hummus",
+      "name": "Hummus",
+      "native_names": [
+        "حُمُّص بِطَحِينَة (ḥummuṣ bi ṭaḥīna, Arabic)"
+      ],
+      "cuisine_id": "levantine",
+      "summary": "Smooth purée of chickpeas with tahini, lemon and garlic, topped with olive oil.",
+      "origin": {
+        "place": "The Levant and Egypt; the earliest mention is from Aleppo, Syria",
+        "year": 1200,
+        "year_precision": "century",
+        "note": "A 13th-century cookbook attributed to Ibn al-Adim of Aleppo has a chickpea dish with lemon, sesame and olive oil but no garlic; 14th-century Cairo cookbooks follow. Wikipedia says the evidence cannot fix where or when hummus was invented, and countries in the region dispute claims to it.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "kitab-al-wuslah",
+      "serving": {
+        "servings": 6,
+        "portion_g": 100,
+        "portion_note": "one small plate as part of a meze spread",
+        "prep_minutes": 15,
+        "cook_minutes": 60,
+        "rest_minutes": 480,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "starter",
+        "snack"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "meze"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer",
+        "blend"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chickpea",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "dried, soaked overnight"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "baking-soda",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "tahini",
+          "unit": "g",
+          "quantity": 120
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "juice"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 60,
+          "preparation": "ice-cold"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 3,
+          "preparation": "extra virgin",
+          "group": "topping"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "sweet-paprika",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "topping",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "parsley",
+          "unit": "g",
+          "quantity": 5,
+          "preparation": "chopped",
+          "group": "topping",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Soak the chickpeas overnight, then simmer with the baking soda until falling apart.",
+          "minutes": 60
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Blend the garlic, lemon juice and salt, then the tahini, adding ice water until pale and creamy.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the warm, drained chickpeas and blend for several minutes until very smooth.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Spread on a plate and finish with olive oil, a few whole chickpeas, paprika and parsley.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "sesame_free"
+          },
+          "note": "Tahini is sesame paste; there is no true substitute, but sunflower-seed butter makes a similar dip."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "assyrtiko"
+          },
+          "basis": "complement",
+          "rationale": "A dry, mineral white suits lemon, garlic and sesame."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "complement",
+          "rationale": "A dry rosé works across a whole meze table."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Mint lemonade"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hummus-Tahine-03.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Hummus-Tahine-03.JPG",
+          "author": "Tamorlan",
+          "license": "CC BY-SA 3.0",
+          "caption": "Hummus swirled with olive oil and cumin, parsley in the centre.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-hummus",
+        "kitab-al-wuslah"
+      ]
+    },
+    {
+      "recipe_id": "jollof-rice",
+      "name": "Jollof rice",
+      "native_names": [
+        "benachin (Wolof)",
+        "ceebu jën (Wolof)",
+        "riz au gras (French)"
+      ],
+      "cuisine_id": "west-african",
+      "summary": "Rice cooked in a rich, smoky tomato and pepper sauce with thyme and bay, the centrepiece of West African parties.",
+      "origin": {
+        "place": "Senegal region (the Wolof or Jolof Empire); Wikipedia's infobox names Saint-Louis, Senegal",
+        "year_precision": "unknown",
+        "note": "No dated record. The Jolof Empire existed from about the 12th century, but its ingredients put the modern dish no earlier than the 19th century; oral history credits Penda Mbaye, a cook in Saint-Louis. Historians disagree on its roots, and Ghana and Nigeria compete over the best version.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 350,
+        "portion_note": "one plate of rice, served with fried plantain and chicken",
+        "prep_minutes": 20,
+        "cook_minutes": 60,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main",
+        "side"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "family-celebration",
+        "world-jollof-day"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "blend",
+        "simmer",
+        "steam"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "tomato",
+          "unit": "piece",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "red-bell-pepper",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "scotch-bonnet",
+          "unit": "piece",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "1 blended, 1 sliced"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "ginger",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "fresh"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "ml",
+          "quantity": 100
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "tomato-paste",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "curry-powder",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "thyme",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "dried"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "bay-leaf",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "ml",
+          "quantity": 750
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "parboiled-rice",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "long-grain, rinsed"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 20,
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Blend the tomatoes, peppers, scotch bonnet, one onion, garlic and ginger until smooth.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Fry the sliced onion in the oil, add the tomato paste and fry until it darkens, then add the blended sauce, curry powder, thyme and bay.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Simmer until the sauce reduces by half and the oil rises to the top.",
+          "minutes": 25
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Stir in the rice and stock, cover tightly (foil under the lid) and cook on low heat until the rice is done; let the bottom catch slightly for the smoky 'party' flavour.",
+          "minutes": 30
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Stir in the butter, if using, and serve.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Use vegetable stock and leave out the butter."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "beaujolais"
+          },
+          "basis": "complement",
+          "rationale": "A juicy, low-tannin red suits the sweet-smoky tomato and heat."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "complement",
+          "rationale": "A chilled rosé works well with the spice at an outdoor party."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Zobo (chilled hibiscus drink)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Jollof_Rice_with_Stew.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg",
+          "author": "Noah Alorwu",
+          "license": "CC BY-SA 4.0",
+          "caption": "Ghanaian jollof rice with stew, shito and slaw.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-jollof-rice"
+      ]
+    }
+  ]
+}
