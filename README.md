@@ -2,7 +2,7 @@
 
 A sourced collection of recipes from many cuisines and periods, modelled with [xFrame](https://github.com/exergy-connect/xFrame.ai) and browsed in a Continuous UI adapted from [Exergy ∞ Physics](https://github.com/exergy-connect/physics). It is the content for a future micro-root application.
 
-Once GitHub Pages is on, the site is at https://exergy-connect.github.io/cooking/. Locally, open `continuous.html` (or `index.html`) in a modern browser. It reads `xframe/output/consolidated_data.js` and needs no build step; dish photos and the backdrop load from Wikimedia Commons.
+The site is at https://exergy-connect.github.io/cooking/; its files are in `docs/`. Locally, open `docs/continuous.html` (or `docs/index.html`) in a modern browser. It needs no build step: published, it reads the recipes from `docs/data/`, which the workflow writes, and in a checkout it falls back to `xframe/output/`. Dish photos and the backdrop load from Wikimedia Commons.
 
 ## What is in it
 

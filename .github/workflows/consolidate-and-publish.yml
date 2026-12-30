@@ -1,12 +1,31 @@
-# Consolidate the xFrame model and data whenever input files are added or changed,
-# commit the generated output, then publish the site (continuous.html) to GitHub Pages.
+# Run the xFrame consolidator on the recipes, check them, and publish the site.
+#
+# Pull requests: consolidate and check only. The committed xframe/output must
+# match what the consolidator makes.
+# main: consolidate and check, write the fresh recipe data into docs/data, and
+# publish docs/ to GitHub Pages. Nothing is committed back: main takes changes
+# through pull requests only.
+#
+# It runs only when the recipes, the model, the site (docs/) or the checks
+# change, so Pages is rebuilt only after a consolidation.
 name: Consolidate and publish
 
 on:
   push:
     branches:
       - main
-      - recipe-model
+    paths:
+      - xframe/model/**
+      - xframe/data/**
+      - docs/**
+      - tools/**
+      - .github/workflows/consolidate-and-publish.yml
+  pull_request:
+    paths:
+      - xframe/**
+      - docs/**
+      - tools/**
+      - .github/workflows/consolidate-and-publish.yml
   workflow_dispatch:
     inputs:
       note:
@@ -22,81 +41,46 @@ jobs:
   consolidate:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-    outputs:
-      sha: ${{ steps.commit.outputs.sha }}
+      contents: read
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.ref_name }}
-          fetch-depth: 0
 
-      - name: Find new or modified input files
-        id: inputs
-        env:
-          BEFORE: ${{ github.event.before }}
-          EVENT: ${{ github.event_name }}
-        run: |
-          set -euo pipefail
-          if [[ "$EVENT" == "workflow_dispatch" || -z "${BEFORE:-}" || "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-            changed=$(git ls-files -- xframe/model xframe/data)
-          else
-            changed=$(git diff --name-only --diff-filter=AMR "$BEFORE" "$GITHUB_SHA" -- xframe/model xframe/data)
-          fi
-          if [[ -n "$changed" ]]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-            echo "Input files to consolidate:"; echo "$changed"
-            {
-              echo "files<<EOF"
-              echo "$changed" | head -n 20 | tr '\n' ' '
-              echo
-              echo "EOF"
-            } >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "No model or data files added or changed."
-          fi
+      - name: Keep the committed output to compare with
+        run: cp -r xframe/output "$RUNNER_TEMP/committed-output"
 
       - uses: actions/setup-node@v7
-        if: steps.inputs.outputs.run == 'true'
         with:
           node-version: "24"
 
       - name: Run xFrame consolidator
-        if: steps.inputs.outputs.run == 'true'
         uses: exergy-connect/xFrame.ai/actions/consolidate@main
         with:
           working-dir: xframe
           js: "true"
-          note: ${{ inputs.note != '' && inputs.note || format('CI consolidate after changes to {0}({1})', steps.inputs.outputs.files, github.sha) }}
+          note: ${{ inputs.note != '' && inputs.note || format('CI consolidate of {0}', github.sha) }}
 
       - name: Check diets, photos and sources
-        if: steps.inputs.outputs.run == 'true'
         run: python3 tools/check_diets.py xframe/data
 
-      - name: Commit generated output
-        id: commit
+      - name: Check that the committed output is current
+        run: python3 tools/check_output.py "$RUNNER_TEMP/committed-output" xframe/output
+
+      - name: Write the recipe data into the site
+        if: github.event_name != 'pull_request'
         run: |
           set -euo pipefail
-          if [[ "${{ steps.inputs.outputs.run }}" == "true" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add xframe/output
-            if git diff --staged --quiet; then
-              echo "Consolidated output unchanged."
-            else
-              git commit -m "xframe: refresh consolidated output (CI) [skip ci]"
-              for attempt in 1 2 3 4 5; do
-                if git push origin "HEAD:${GITHUB_REF_NAME}"; then break; fi
-                if [[ $attempt == 5 ]]; then echo "Failed to push" >&2; exit 1; fi
-                git pull --rebase origin "${GITHUB_REF_NAME}"
-              done
-            fi
-          fi
-          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          mkdir -p docs/data
+          cp xframe/output/consolidated_data.js xframe/output/consolidated_data.json docs/data/
+
+      - name: Keep the site for publishing
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
 
   pages-check:
     needs: consolidate
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: read
@@ -119,10 +103,9 @@ jobs:
 
   publish:
     needs: [consolidate, pages-check]
-    if: needs.pages-check.outputs.enabled == 'true'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.pages-check.outputs.enabled == 'true'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
       pages: write
       id-token: write
     concurrency:
@@ -132,15 +115,5 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}continuous.html
     steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ needs.consolidate.outputs.sha }}
-
-      - uses: actions/configure-pages@v6
-
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: .
-
       - id: deployment
         uses: actions/deploy-pages@v5

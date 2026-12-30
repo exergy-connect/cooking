@@ -322,7 +322,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
     <button id="inn" aria-label="Zoom in">+</button>
   </div>
   <a id="bgcredit" href="https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg" target="_blank" rel="noopener" title="Background photo: Romanesco by Richard Bartz, CC BY-SA 2.5, via Wikimedia Commons">Background: Richard Bartz, CC BY-SA 2.5</a>
-  <a id="src" href="README.md">About the data</a>
+  <a id="src" href="https://github.com/exergy-connect/cooking#readme">About the data</a>
 </footer>
 <script type="text/plain" id="piper-worker">
 // Read-out worker, started from this text as a module Web Worker. It loads piper-wasm (the Zig Piper
@@ -392,7 +392,9 @@ function split(text) {
   return null;
 }
 </script>
-<script src="xframe/output/consolidated_data.js"></script>
+<!-- The workflow writes the recipes to data/ when it publishes. In a checkout there is no data/, so it falls back to the consolidator's own output. -->
+<script src="data/consolidated_data.js"></script>
+<script>if (typeof getConsolidatedData !== 'function') document.write('<script src="../xframe/output/consolidated_data.js"><\/script>');</script>
 <script>
 {
 'use strict';
@@ -1541,7 +1543,7 @@ async function offerTools() {
 /* ================= Start ================= */
 (async () => {
   try {
-    if (typeof getConsolidatedData !== 'function') throw new Error('xframe/output/consolidated_data.js did not load');
+    if (typeof getConsolidatedData !== 'function') throw new Error('data/consolidated_data.js did not load');
     build((await getConsolidatedData()).data);
     liked = new Set([...liked].filter(id => byId.has(id)));
     nodes.forEach(makeCard);
