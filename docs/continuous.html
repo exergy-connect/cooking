@@ -1116,7 +1116,7 @@ stage.addEventListener('click', e => {
   if (act === 'close') return close();
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
   if (act === 'mini') return minimize(!document.body.classList.contains('mini'));
-  if (act === 'read') return reading?.n === n ? stopReading() : readOut(n);
+  if (act === 'read') return reading?.n === n ? stopReading() : (wakeAudio(), readOut(n));
   if (act === 'like' && n) return like(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
   if (e.target.closest('a')) return;
@@ -1420,6 +1420,25 @@ function speak(s, text, chunk) {
   return new Promise((ok, no) => { s.waits.set(id, { ok, no, chunk }); s.worker.postMessage({ id, text }); });
 }
 
+// iPhone and iPad play Web Audio only after it was started inside the press itself, and the
+// ring/silent switch mutes it unless the page asks for media playback. So the press starts the
+// context with a moment of silence and sets the audio session to playback (Safari 17); older
+// Safari gets the same from a silent <audio> element looping beside it.
+const SILENCE = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+let unmute = null;
+function wakeAudio() {
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* not offered */ }
+  audio ??= new (window.AudioContext || window.webkitAudioContext)();
+  if (audio.state !== 'running') audio.resume().catch(() => {});
+  try {
+    const src = audio.createBufferSource();
+    src.buffer = audio.createBuffer(1, 1, audio.sampleRate); src.connect(audio.destination); src.start(0);
+  } catch { /* nothing to unlock */ }
+  if (!navigator.audioSession && !unmute && /iP(hone|ad|od)|Macintosh/.test(navigator.userAgent) && 'ontouchend' in document) {
+    unmute = new Audio(SILENCE); unmute.loop = true; unmute.setAttribute('playsinline', '');
+    unmute.play().catch(() => { unmute = null; });
+  }
+}
 function readState(n, on, say = '') {
   const b = n.el.querySelector('[data-act=read]');
   b.textContent = t(on ? 'Stop' : 'Read out'); b.setAttribute('aria-pressed', on);
@@ -1477,6 +1496,7 @@ async function readOut(n, from = 0) {
   }
 }
 $('voice').addEventListener('change', e => {
+  if (reading) wakeAudio();
   try { localStorage.setItem(VOICE_KEY, e.target.value); } catch { /* storage blocked */ }
   if (reading) readOut(reading.n, reading.part); // carry on in the new voice
 });
