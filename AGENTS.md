@@ -28,6 +28,15 @@ Model constraints the consolidator enforces, which shaped this model:
 - Do not put `enum` on an array of primitives: the consolidator applies the enum to the array itself and every row fails. Use a lookup entity (`allergen`, `season`) or document the values in the description.
 - A foreign key inside a non-key composite field is checked against the whole composite, so keep foreign keys as top-level fields (e.g. `recipe.first_record`).
 
+## Continuous integration and Pages
+
+`.github/workflows/consolidate-and-publish.yml` runs on every push to `main` and `recipe-model` and on manual dispatch:
+
+1. If files under `xframe/model/` or `xframe/data/` were added or changed, it runs the xFrame consolidate action (`exergy-connect/xFrame.ai/actions/consolidate@main`, with `js: true`), runs `tools/check_diets.py`, and commits the refreshed `xframe/output/` back to the branch.
+2. It then publishes the repository root (with `continuous.html` and `index.html`) to GitHub Pages using the official Pages actions.
+
+Pages must use "GitHub Actions" as its source (Settings > Pages), and the `github-pages` environment must allow the branch being deployed. Do not edit `xframe/output/` by hand; push input changes and let the workflow regenerate it.
+
 ## Content rules
 
 - Every origin place, date and attribution must come from a source listed in `recipe.sources`, read when the data was written. Put sources cited only second-hand (e.g. a historical cookbook named by Wikipedia) in `source` with `verified: false`.

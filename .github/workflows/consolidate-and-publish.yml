@@ -1,0 +1,123 @@
+# Consolidate the xFrame model and data whenever input files are added or changed,
+# commit the generated output, then publish the site (continuous.html) to GitHub Pages.
+name: Consolidate and publish
+
+on:
+  push:
+    branches:
+      - main
+      - recipe-model
+  workflow_dispatch:
+    inputs:
+      note:
+        description: Change note for the consolidation record
+        required: false
+        default: ""
+
+concurrency:
+  group: consolidate-and-publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  consolidate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Find new or modified input files
+        id: inputs
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT" == "workflow_dispatch" || -z "${BEFORE:-}" || "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            changed=$(git ls-files -- xframe/model xframe/data)
+          else
+            changed=$(git diff --name-only --diff-filter=AMR "$BEFORE" "$GITHUB_SHA" -- xframe/model xframe/data)
+          fi
+          if [[ -n "$changed" ]]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Input files to consolidate:"; echo "$changed"
+            {
+              echo "files<<EOF"
+              echo "$changed" | head -n 20 | tr '\n' ' '
+              echo
+              echo "EOF"
+            } >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "No model or data files added or changed."
+          fi
+
+      - uses: actions/setup-node@v7
+        if: steps.inputs.outputs.run == 'true'
+        with:
+          node-version: "24"
+
+      - name: Run xFrame consolidator
+        if: steps.inputs.outputs.run == 'true'
+        uses: exergy-connect/xFrame.ai/actions/consolidate@main
+        with:
+          working-dir: xframe
+          js: "true"
+          note: ${{ inputs.note != '' && inputs.note || format('CI consolidate after changes to {0}({1})', steps.inputs.outputs.files, github.sha) }}
+
+      - name: Check diets, photos and sources
+        if: steps.inputs.outputs.run == 'true'
+        run: python3 tools/check_diets.py xframe/data
+
+      - name: Commit generated output
+        id: commit
+        run: |
+          set -euo pipefail
+          if [[ "${{ steps.inputs.outputs.run }}" == "true" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add xframe/output
+            if git diff --staged --quiet; then
+              echo "Consolidated output unchanged."
+            else
+              git commit -m "xframe: refresh consolidated output (CI) [skip ci]"
+              for attempt in 1 2 3 4 5; do
+                if git push origin "HEAD:${GITHUB_REF_NAME}"; then break; fi
+                if [[ $attempt == 5 ]]; then echo "Failed to push" >&2; exit 1; fi
+                git pull --rebase origin "${GITHUB_REF_NAME}"
+              done
+            fi
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: consolidate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}continuous.html
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.consolidate.outputs.sha }}
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
