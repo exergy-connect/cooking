@@ -73,6 +73,33 @@ Pages must use "GitHub Actions" as its source (Settings > Pages), and the `githu
 - Wine pairings, portions, quantities and methods are this collection's own suggestions, not claims from the sources.
 - Allergens follow the 14 EU allergens (Regulation (EU) No 1169/2011, Annex II). Diet advice is general kitchen guidance, not medical advice.
 
+## Agents on the site (WebMCP)
+
+`continuous.html` offers every control people have as [WebMCP](https://webmachinelearning.github.io/webmcp/) tools, registered with `document.modelContext.registerTool()` once the recipes have loaded (and `navigator.modelContext` in older browsers that only have that). A browser agent on the page, at https://exergy-connect.github.io/cooking/continuous.html or a local copy, can call them. Each tool returns JSON text; an error comes back as `{"error": "..."}`. Page-changing tools return the page state afterwards, and the address updates as it does for people, so every result can be linked.
+
+| Tool | Does | Changes the page |
+| --- | --- | --- |
+| `get_page_state` | The view, sort, map axes, search, diet and liked filters, open recipe, zoom, the recipes shown, and every value each control accepts (views, sorts, map facets, diets, occasions, allergens, voices) | No |
+| `find_recipes` | Look up recipes by `text`, `diet`, `cuisine`, `ingredient`, `course`, `season`, `occasion`, `max_minutes`, `exclude_allergens` and `liked_only`, sorted and limited; a season also matches year-round dishes | No |
+| `get_recipe` | One whole recipe, with ingredients scaled to `servings`: method, times, origin and its story, diets, allergens, adaptations, drinks, linked dishes, photo credit, sources and contributors | No |
+| `set_view` | Timeline, orbit (with `centre`), grid or spectrum (with `sort`), or map (with `down` and `across`) | Yes |
+| `search` | Type into the search box; empty text clears it | Yes |
+| `set_diet_filter` | Pick a diet in the Diet menu, or none for Any | Yes |
+| `set_liked_filter` | Show only liked recipes, or all | Yes |
+| `like_recipe` | Like or unlike a recipe, as the green heart does | Yes, in this browser's local storage |
+| `open_recipe` | Open a recipe full screen, optionally with `servings` and a `compact` header | Yes |
+| `set_servings` | Rescale the open recipe's ingredients | Yes |
+| `close_recipe` | Zoom back out | Yes |
+| `focus_recipe` | Highlight a recipe and its links in the current view | Yes |
+| `set_zoom` | Zoom from 1 (everything) to 4 (closest) | Yes |
+| `read_out` | Open a recipe and read it aloud, as Read out does, optionally in a chosen `voice` | Yes, and plays sound |
+| `stop_reading` | Stop reading aloud | Yes |
+| `set_voice` | Choose the voice in the Voice menu, remembered in this browser | Yes, in local storage |
+
+The read-only tools carry `readOnlyHint`; `find_recipes` and `get_recipe` also carry `untrustedContentHint`, because contributors write recipe text, including origin stories. No tool sends anything off the page: likes stay in the browser.
+
+When you add a control to the page, add its tool in the "Agents" block of `continuous.html` and a row here. Tools call the same functions as the buttons, menus and keys, so a person watching sees what the agent does.
+
 ## Git
 
 - Work on a feature branch and push it; do not hand over patches.
