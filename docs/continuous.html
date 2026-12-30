@@ -404,6 +404,18 @@ const $ = id => document.getElementById(id);
 const LANG_KEY = 'lang', LANGS = { en: 'English', it: 'Italiano' };
 let lang = 'en';
 try { const v = localStorage.getItem(LANG_KEY); if (LANGS[v]) lang = v; } catch { /* storage blocked */ }
+// A shared link carries its language and voice: they win over this browser's and are kept, so the
+// person who opens it hears what the sender heard. Only a well-formed piper-wasm voice file is taken.
+const VOICE_FILE = /^piper-[a-z]{2,3}_[A-Z]{2}-[a-z0-9_]+(?:-[a-z0-9_]+)*-(?:x_low|low|medium|high)\.gguf$/;
+{
+  const q = new URLSearchParams(location.search), L = q.get('lang'), v = q.get('voice');
+  if (LANGS[L]) { lang = L; try { localStorage.setItem('lang', L); } catch { /* storage blocked */ } }
+  if (v && VOICE_FILE.test(v)) try { localStorage.setItem('voice', v); } catch { /* storage blocked */ }
+  if (q.has('lang') || q.has('voice')) {   // taken: the address goes on without them, so a later change of language sticks
+    q.delete('lang'); q.delete('voice');
+    try { history.replaceState(null, '', q.size ? '?' + q : location.pathname); } catch { /* file:// in some browsers */ }
+  }
+}
 document.documentElement.lang = lang;
 // The page's own words in Italian; anything missing stays English
 const IT = {
@@ -420,7 +432,7 @@ const IT = {
   'Without alcohol': 'Senza alcol', 'No matches': 'Nessun risultato', 'No liked recipes yet': 'Ancora nessun preferito', match: 'risultato', matches: 'risultati',
   easy: 'facile', medium: 'media', hard: 'difficile', serves: 'per', 'to taste': 'q.b.', 'Fewer servings': 'Meno porzioni', 'More servings': 'Più porzioni',
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
-  'not read directly': 'non letta direttamente', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
+  'not read directly': 'non letta direttamente', 'Copy link': 'Copia link', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
 };
 const t = s => lang === 'it' ? IT[s] ?? s : s;
 const trOf = (r, L) => L === 'en' ? null : (Array.isArray(r?.translations) ? r.translations : []).find(x => x.translation_key?.language === L) || null;
@@ -565,6 +577,8 @@ const label = f => `${f.code || ''} ${f.name}`.trim();
 const top = f => { while (f?.up) f = f.up; return f; };
 const homes = n => schemes.filter(s => n.home?.[s.scheme_id]).map(s => [s, n.home[s.scheme_id]]);
 const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+// The share sheet where the system has one for links and a touch screen (phones and tablets); elsewhere the link is copied
+const canShare = typeof navigator.share === 'function' && matchMedia('(pointer: coarse)').matches;
 const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg>';
 const DIET_BADGES = ['vegan', 'vegetarian', 'gluten_free', 'dairy_free'];
 function midText(n) {
@@ -578,7 +592,7 @@ function makeCard(n) {
   el.style.setProperty('--c', n.colour);
   const badges = list(n.raw.diets).filter(x => DIET_BADGES.includes(x)).map(x => `<span>${esc(D.diet[x]?.name || x)}</span>`).join('');
   el.innerHTML = `${pic(n.img, 500)}<div class="shade"></div><div class="tint"></div><div class="bar"></div><div class="in"><div class="head">
-      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
+      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><button data-act="share">${t(canShare ? 'Share' : 'Copy link')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
       <div class="kind">${esc(n.group)} · ${esc(when(n.raw.origin || {}))}</div>
       <button class="title" tabindex="-1">${esc(n.name)}</button><span class="val"></span></div>
     <p class="sum">${esc(n.summary)}</p>
@@ -668,6 +682,7 @@ function reserve(n, step) {      // servings change only the ingredient list, so
   const sv = n.raw.serving || {};
   n.serves = clamp((n.serves || sv.servings) + step, 1, 50);
   n.body.querySelector('.ingwrap').innerHTML = ingredients(n);
+  sync();
 }
 
 /* ================= Views: each only assigns a resting place and size ================= */
@@ -1117,6 +1132,7 @@ stage.addEventListener('click', e => {
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
   if (act === 'mini') return minimize(!document.body.classList.contains('mini'));
   if (act === 'read') return reading?.n === n ? stopReading() : (wakeAudio(), readOut(n));
+  if (act === 'share' && n) return copyLink(n);
   if (act === 'like' && n) return like(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
   if (e.target.closest('a')) return;
@@ -1224,8 +1240,35 @@ const address = () => {
   if (view === 'map' && axes[0] !== schemes[0]) p.set('down', axes[0].scheme_id);
   if (view === 'map' && axes[1] !== schemes.at(-1)) p.set('across', axes[1].scheme_id);
   if (isOpen()) p.set('open', immersed.id);
+  if (isOpen() && immersed.serves && immersed.serves !== immersed.raw.serving?.servings) p.set('serves', immersed.serves);
   return p.size ? '?' + p : location.pathname;
 };
+// A link to one recipe with this page's language, voice and servings, to send to someone
+function shareLink(n) {
+  const p = new URLSearchParams({ open: n.id, lang });
+  const v = $('voice').value; if (VOICE_FILE.test(v)) p.set('voice', v);
+  if (n.serves && n.serves !== n.raw.serving?.servings) p.set('serves', n.serves);
+  return location.href.split(/[?#]/)[0] + '?' + p;
+}
+async function copyLink(n) {
+  const url = shareLink(n), say = n.el.querySelector('.say');
+  // iPhone, iPad and Android: the system's share sheet, with the settings in the link itself
+  if (canShare) {
+    try { await navigator.share({ title: n.name, text: n.summary, url }); return { url, shared: true }; }
+    catch (err) { if (err?.name === 'AbortError') return { url, shared: false }; /* not allowed here: copy instead */ }
+  }
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const box = Object.assign(document.createElement('textarea'), { value: url, readOnly: true });
+    box.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.append(box); box.select(); box.setSelectionRange(0, url.length);
+    try { ok = document.execCommand('copy'); } catch { /* not allowed */ }
+    box.remove();
+  }
+  say.textContent = t(ok ? 'Link copied' : 'Could not copy the link');
+  clearTimeout(say.timer); say.timer = setTimeout(() => { if (say.textContent === t(ok ? 'Link copied' : 'Could not copy the link')) say.textContent = ''; }, 2500);
+  return { url, copied: ok };
+}
 function sync(push) {
   if (!ready) return;
   const a = address(), now = location.search || location.pathname;
@@ -1246,6 +1289,8 @@ function fromAddress() {
   $('q').value = p.get('q') || ''; search($('q').value);
   arrange();
   const n = byId.get(p.get('open'));
+  const serves = Math.round(Number(p.get('serves')));
+  if (n && serves >= 1 && serves <= 50 && serves !== n.serves) { n.serves = serves; if (n.filled) fillBody(n, true); }
   if (n) open(n); else if (immersed) { cam.tz = 1; bound(); wake(); }
   ready = true;
 }
@@ -1661,6 +1706,9 @@ const TOOLS = [
   { name: 'set_language', description: 'Choose the language of the recipes, as the Language menu does; the browser remembers it. Italian also picks an Italian voice for Read out if one is not chosen. The page reloads in the new language, at the same address, so call get_page_state again afterwards.',
     inputSchema: { type: 'object', properties: { language: { type: 'string', enum: Object.keys(LANGS) } }, required: ['language'] },
     run: a => { if (!LANGS[a.language]) throw new Error(`Unknown language "${a.language}".`); const L = lang; setTimeout(() => setLanguage(a.language), 50); return { language: a.language, was: L, reloading: a.language !== L }; } },
+  { name: 'get_share_link', description: 'The link to a recipe with the page\'s language, voice and servings, as Share or Copy link gives it, for the person to send to someone; whoever opens it gets the same settings. Does not copy or change anything.',
+    inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' } } },
+    annotations: { readOnlyHint: true }, run: a => { const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.'); return { recipe_id: n.id, url: shareLink(n) }; } },
   { name: 'set_zoom', description: 'Zoom the view, as the slider does: 1 shows everything, 4 is closest.',
     inputSchema: { type: 'object', properties: { zoom: { type: 'number', minimum: 1, maximum: ZMAX } }, required: ['zoom'] },
     run: a => after(() => zoomTo(Number(a.zoom))) },
