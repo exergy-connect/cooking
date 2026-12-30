@@ -20,6 +20,10 @@ Once GitHub Pages is on, the site is at https://exergy-connect.github.io/cooking
 
 The same views as Physics: Timeline (lanes by region, colour by when a dish was first recorded), Orbit (dishes for the same cuisine or occasion, then dishes sharing ingredients), Grid and Spectrum (sortable by date, time, ingredients, portion size or diets), and Map, which crosses two facets such as region and season. Search covers dishes, ingredients, cuisines, occasions and wines, and the Diet menu dims everything a diet rules out. Open a card for the photo, ingredients, method, origin, diets, pairings and sources.
 
+## Read out
+
+Every open recipe has a **Read out** button that speaks its name, summary, ingredients (for the servings shown) and method, marking each line as it is read. Speech runs in the browser with [piper-wasm](https://github.com/exergy-connect/piper-wasm), loaded from https://exergy-connect.github.io/piper-wasm/. The **Voice** menu lists that site's voices; Nicci (Piper's US English Nikki Cain voice) is the default, and the browser remembers the choice. The first read downloads the voice (about 30 MB) and needs WebAssembly SIMD.
+
 ## Working on the data
 
 See [AGENTS.md](AGENTS.md) for the layout, the consolidation command and the content rules.

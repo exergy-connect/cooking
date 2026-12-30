@@ -51,7 +51,7 @@ nav button {
   background: none; border: 0; padding: 0 12px; height: 36px; color: var(--soft); border-radius: 4px;
 }
 nav button[aria-pressed=true] { background: var(--accent); color: var(--paper); }
-#sortWrap, #axes, #axes label, #dietWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
+#sortWrap, #axes, #axes label, #dietWrap, #voiceWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
 #axes { gap: 14px; }
 #sortWrap[hidden], #axes[hidden], nav button[hidden] { display: none; }
 select, #q {
@@ -164,6 +164,10 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   height: 36px; padding: 0 14px; border: 1px solid currentColor; border-radius: 4px; background: none;
 }
 .acts button:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+.acts [data-act=read][aria-pressed=true] { background: color-mix(in srgb, currentColor 16%, transparent); }
+.acts .say { align-self: center; font-size: 13px; opacity: .85; }
+.acts .say:empty { display: none; }
+.cols li.reading, .cols h3.reading, .serves.reading { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 4px; }
 .mid p { margin: 0; }
 .mid .links { display: flex; flex-wrap: wrap; gap: 2px 12px; max-height: 60px; overflow: hidden; margin-top: 3px; }
 .mid .links button { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; line-height: 20px; }
@@ -227,7 +231,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .card.open .kind { display: block; }
   .card.open .title { font-size: 26px; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
   .card.open .sum, .card.open .mid { display: none; }
-  .card.open .acts { display: flex; gap: 8px; margin: 0 0 10px; }
+  .card.open .acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
   .card.open .acts button { height: 40px; padding: 0 12px; white-space: nowrap; }
   .card.open .acts [data-act=mini] { display: block; margin-left: auto; }
   .card.open .body { display: block; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; background: var(--paper); color: var(--ink); font-size: 18px; line-height: 1.5; }
@@ -236,7 +240,8 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .mini .card.open .head { display: flex; align-items: center; gap: 10px; padding: 4px 16px; }
   .mini .card.open .title { order: -1; flex: 1; font-size: 16px; line-height: 1.15; padding: 0; -webkit-line-clamp: 2; }
   .mini .card.open .kind, .mini .card.open [data-act=orbit] { display: none; }
-  .mini .card.open .acts { margin: 0; }
+  .mini .card.open .acts { margin: 0; flex-wrap: nowrap; }
+  .mini .card.open .acts .say { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
 </style>
@@ -265,6 +270,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
     <label>Across <select id="across"></select></label>
   </span>
   <label id="dietWrap">Diet <select id="diet"><option value="">Any</option></select></label>
+  <label id="voiceWrap" title="Voice for Read out, remembered in this browser">Voice <select id="voice"></select></label>
   <div id="find">
     <span id="count" role="status"></span>
     <input id="q" type="search" placeholder="Dish, ingredient, cuisine, occasion" aria-label="Search" autocomplete="off">
@@ -288,6 +294,74 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   <a id="bgcredit" href="https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg" target="_blank" rel="noopener" title="Background photo: Romanesco by Richard Bartz, CC BY-SA 2.5, via Wikimedia Commons">Background: Richard Bartz, CC BY-SA 2.5</a>
   <a id="src" href="README.md">About the data</a>
 </footer>
+<script type="text/plain" id="piper-worker">
+// Read-out worker, started from this text as a module Web Worker. It loads piper-wasm (the Zig Piper
+// voice and its eSpeak NG phonemizer) from the piper-wasm site and turns plain text into PCM, one
+// sentence at a time, so playback starts after the first sentence.
+let piper, espeak;
+let queue = Promise.resolve();
+self.onmessage = ({ data }) => { queue = queue.then(() => handle(data)); };
+
+async function handle(m) {
+  try {
+    if (m.type === 'load') { await load(m.base, m.voice); self.postMessage({ type: 'ready' }); return; }
+    if (!piper) throw new Error('No voice is loaded');
+    let seed = 42n;
+    for (const sentence of sentences(m.text))
+      for (const pcm of say(sentence, seed++)) self.postMessage({ type: 'chunk', id: m.id, pcm, sampleRate: piper.sampleRate }, [pcm.buffer]);
+    self.postMessage({ type: 'done', id: m.id });
+  } catch (err) {
+    self.postMessage({ type: 'error', id: m.id, error: err.message || String(err) });
+  }
+}
+
+async function load(base, voice) {
+  const get = async path => {
+    const r = await fetch(new URL(path, base));
+    if (!r.ok) throw new Error(`Could not fetch ${path} (HTTP ${r.status})`);
+    return r.arrayBuffer();
+  };
+  const [{ createPiper }, wasm, weights] = await Promise.all([import(new URL('piper.mjs', base).href), get('piper.wasm'), get('voices/' + voice)]);
+  piper = await createPiper(wasm, weights);
+  if (!piper.espeakVoice) throw new Error('This voice cannot read plain text');
+  const { createEspeak } = await import(new URL('spellophone/dist/browser.js', base).href);
+  espeak = await createEspeak({ dataUrl: new URL('spellophone/espeak-ng-data/', base).href });
+  await espeak.loadVoice(piper.espeakVoice);
+}
+
+function sentences(text) {
+  const out = [];
+  for (const { segment } of new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text)) if (segment.trim()) out.push(segment.trim());
+  return out;
+}
+
+function ipa(text) {
+  return espeak.phonemes(text).replace(/\([a-z]{2,3}(?:-[a-z0-9]+)*\)/g, '').replace(/\s+/g, ' ').trim() + (text.match(/[.!?]+$/u)?.[0] ?? '');
+}
+
+// One voice call holds about nine seconds of speech. A longer sentence is split at the clause
+// break, or failing that the space, nearest its middle, and each half is spoken in turn.
+function say(text, seed) {
+  const phonemes = ipa(text);
+  if (!phonemes.replace(/[.!?]/g, '')) return [];
+  try {
+    return [piper.speak(phonemes, seed, 1)];
+  } catch (err) {
+    const cut = split(text);
+    if (!cut || !/limit|buffer/.test(err.message)) throw err;
+    return [...say(cut[0], seed), ...say(cut[1], seed)];
+  }
+}
+function split(text) {
+  const mid = text.length / 2;
+  for (const re of [/[,;:]\s/g, /\s/g]) {
+    let best = -1;
+    for (const m of text.matchAll(re)) if (best < 0 || Math.abs(m.index - mid) < Math.abs(best - mid)) best = m.index;
+    if (best > 0) return [text.slice(0, best + 1).trim(), text.slice(best + 1).trim()];
+  }
+  return null;
+}
+</script>
 <script src="xframe/output/consolidated_data.js"></script>
 <script>
 {
@@ -421,7 +495,7 @@ function makeCard(n) {
   el.style.setProperty('--c', n.colour);
   const badges = list(n.raw.diets).filter(x => DIET_BADGES.includes(x)).map(x => `<span>${esc(D.diet[x]?.name || x)}</span>`).join('');
   el.innerHTML = `${pic(n.img, 500)}<div class="shade"></div><div class="tint"></div><div class="bar"></div><div class="in"><div class="head">
-      <div class="acts"><button data-act="close">Zoom out</button><button data-act="orbit">Show in orbit</button><button data-act="mini"></button></div>
+      <div class="acts"><button data-act="close">Zoom out</button><button data-act="orbit">Show in orbit</button><button data-act="read" aria-pressed="false">Read out</button><span class="say" role="status"></span><button data-act="mini"></button></div>
       <div class="kind">${esc(n.group)} · ${esc(when(n.raw.origin || {}))}</div>
       <button class="title" tabindex="-1">${esc(n.name)}</button><span class="val"></span></div>
     <p class="sum">${esc(n.summary)}</p>
@@ -448,11 +522,13 @@ function amount(l, k) {
   const name = UNIT[u] ?? u, many = u === 'clove' && q > 1 ? 'cloves' : u === 'pinch' && q > 1 ? 'pinches' : name;
   return `${nice}${many ? (['g', 'kg', 'ml', 'l'].includes(u) ? ' ' : ' ') + many : ''}`;
 }
-function ingredients(n) {
-  const sv = n.raw.serving || {}, k = (n.serves || sv.servings) / sv.servings;
+function groupsOf(n) {
   const groups = [];
   for (const l of n.ings) { const g = l.group || ''; let G = groups.find(x => x.g === g); if (!G) groups.push(G = { g, ls: [] }); G.ls.push(l); }
-  groups.sort((a, b) => !!a.g - !!b.g); // the main list first, then its parts under their headings
+  return groups.sort((a, b) => !!a.g - !!b.g); // the main list first, then its parts under their headings
+}
+function ingredients(n) {
+  const sv = n.raw.serving || {}, k = (n.serves || sv.servings) / sv.servings, groups = groupsOf(n);
   const line = l => `<li><span class="qty">${esc(amount(l, k))}</span><span>${esc(l.ing.name)}${l.preparation ? `<small>${esc(l.preparation)}</small>` : ''}${l.optional ? '<small>Optional</small>' : ''}</span></li>`;
   return `<div class="serves"><button data-act="less" aria-label="Fewer servings">−</button><span>Serves <b>${n.serves || sv.servings}</b></span><button data-act="more" aria-label="More servings">+</button></div>` +
     groups.map(G => (G.g ? `<h3>${esc(words(G.g))}</h3>` : '') + `<ul class="ing">${G.ls.map(line).join('')}</ul>`).join('');
@@ -937,6 +1013,7 @@ stage.addEventListener('click', e => {
   if (act === 'close') return close();
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
   if (act === 'mini') return minimize(!document.body.classList.contains('mini'));
+  if (act === 'read') return reading?.n === n ? stopReading() : readOut(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
   if (e.target.closest('a')) return;
   if (!n) { immersed ? close() : setFocus(null); return; }
@@ -1066,6 +1143,172 @@ function fromAddress() {
 }
 addEventListener('popstate', () => nodes.length && fromAddress());
 
+/* ================= Read out, with piper-wasm ================= */
+// Speech runs locally in the browser with piper-wasm (https://github.com/exergy-connect/piper-wasm), loaded
+// from its GitHub Pages site, which is the same host as this site's. Voices are that site's voices/index.json.
+const PIPER = 'https://exergy-connect.github.io/piper-wasm/';
+const NICCI = 'piper-en_US-nikki-cain-medium.gguf';  // Nikki Cain, called Nicci here: the default voice
+const VOICE_KEY = 'voice';
+const VOICE_NAMES = { 'nikki-cain': 'Nicci', ljspeech: 'LJSpeech', mls_1840: 'MLS 1840', siwis: 'Siwis', paola: 'Paola', serena: 'Serena' };
+const describeVoice = file => {
+  const m = /^piper-([a-z]{2,3})_([A-Z]{2})-(.+)-(x_low|low|medium|high)\.gguf$/.exec(file);
+  if (!m) return null;
+  let lang = `${m[1]}-${m[2]}`;
+  try { lang = new Intl.DisplayNames(['en'], { type: 'language', style: 'short' }).of(lang); } catch { /* keep the tag */ }
+  const name = VOICE_NAMES[m[3]] || words(m[3].replace(/[-_]/g, ' '));
+  return { file, label: `${name}, ${lang}${m[4] === 'medium' ? '' : ', ' + words(m[4]).toLowerCase() + ' quality'}` };
+};
+const storedVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch { return ''; } };
+function voiceMenu(files) {
+  const sel = $('voice'), keep = sel.value || storedVoice() || NICCI;
+  const voices = files.map(describeVoice).filter(Boolean);
+  if (!voices.some(v => v.file === NICCI)) voices.unshift(describeVoice(NICCI));
+  sel.replaceChildren(...voices.map(v => new Option(v.label, v.file)));
+  sel.value = voices.some(v => v.file === keep) ? keep : NICCI;
+}
+async function loadVoices() {
+  voiceMenu([storedVoice() || NICCI]);
+  try {
+    const r = await fetch(PIPER + 'voices/index.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const files = await r.json();
+    if (Array.isArray(files)) voiceMenu(files.filter(f => typeof f === 'string'));
+  } catch (err) { console.warn('Read out: could not list the piper-wasm voices, offering Nicci only.', err); }
+}
+
+// Spoken, not printed: whole words for units and fractions, so the voice does not spell "tbsp"
+const SAY_UNIT = { g: ['gram', 'grams'], kg: ['kilogram', 'kilograms'], ml: ['millilitre', 'millilitres'], l: ['litre', 'litres'],
+  tsp: ['teaspoon', 'teaspoons'], tbsp: ['tablespoon', 'tablespoons'], clove: ['clove', 'cloves'], cloves: ['clove', 'cloves'], pinch: ['pinch', 'pinches'], pinches: ['pinch', 'pinches'] };
+const FRACTION = { '¼': [.25, 'a quarter', 'a quarter'], '½': [.5, 'half', 'a half'], '¾': [.75, 'three quarters', 'three quarters'] };
+const spokenText = t => String(t || '')
+  .replace(/(\d)\s*[–—-]\s*(\d)/g, '$1 to $2')
+  .replace(/\s*°\s*C\b/g, ' degrees Celsius').replace(/\s*°\s*F\b/g, ' degrees Fahrenheit')
+  .replace(/(\d+(?:\.\d+)?)\s*(cm|mm|g|kg|ml|l|tsp|tbsp|min)\b/g, (_, d, u) => {
+    const w = { cm: ['centimetre', 'centimetres'], mm: ['millimetre', 'millimetres'], min: ['minute', 'minutes'] }[u] || SAY_UNIT[u];
+    return `${d} ${w[d === '1' ? 0 : 1]}`;
+  });
+function spokenIngredient(l, k) {
+  const name = l.ing.name, a = amount(l, k);
+  let s;
+  if (a === 'to taste') s = `${name}, to taste`;
+  else {
+    const [, num, frac, unit = ''] = /^(\d+(?:\.\d+)?)?([¼½¾])?\s*(.*)$/.exec(a);
+    const whole = num ? Number(num) : 0, f = FRACTION[frac], value = whole + (f ? f[0] : 0), u = SAY_UNIT[unit];
+    const qty = whole && f ? `${num} and ${f[2]}` : f ? f[1] : num;
+    if (!u) s = whole ? `${qty} ${name}` : `${name}, ${qty}`;
+    else s = !whole && f ? `${f[0] === .5 ? 'half a' : f[1] + ' of a'} ${u[0]} of ${name}` : `${qty} ${u[value === 1 ? 0 : 1]} ${name}`;
+  }
+  return s + (l.preparation ? `, ${l.preparation}` : '') + (l.optional ? ', optional' : '') + '.';
+}
+// What Read out says, in page order, each part with the element to mark while it is spoken
+function script(n) {
+  fillBody(n);
+  const r = n.raw, sv = r.serving || {}, serves = n.serves || sv.servings, k = serves / sv.servings, b = n.body;
+  const out = [{ text: n.name + '.' }];
+  if (n.summary) out.push({ text: n.summary });
+  out.push({ text: `Ingredients, for ${serves} ${serves === 1 ? 'serving' : 'servings'}.`, el: b.querySelector('.serves') });
+  const lis = [...b.querySelectorAll('.ing li')], heads = [...b.querySelectorAll('.ingwrap h3')];
+  let i = 0, h = 0;
+  for (const G of groupsOf(n)) {
+    if (G.g) out.push({ text: words(G.g) + '.', el: heads[h++] });
+    for (const l of G.ls) out.push({ text: spokenIngredient(l, k), el: lis[i++] });
+  }
+  const steps = [...b.querySelectorAll('.steps li')];
+  out.push({ text: 'Method.' });
+  list(r.steps).forEach((s, j) => out.push({ text: `Step ${j + 1}. ${s.instruction}`, el: steps[j] }));
+  return out.map(p => ({ ...p, text: spokenText(p.text) }));
+}
+
+let reading = null, speech = null, audio = null, job = 0;
+const GAP = .35; // seconds of silence between parts
+function speechWorker(voice) {          // one worker per voice; a new voice starts a fresh one
+  if (speech?.voice === voice) return speech;
+  if (speech) { for (const w of speech.waits.values()) w.no(new Error('The voice changed')); drop(speech); }
+  const src = URL.createObjectURL(new Blob([$('piper-worker').textContent], { type: 'text/javascript' }));
+  const worker = new Worker(src, { type: 'module' });
+  URL.revokeObjectURL(src);
+  const s = { voice, worker, waits: new Map() };
+  s.ready = new Promise((ok, no) => s.waits.set('load', { ok, no }));
+  s.ready.catch(() => {});
+  worker.onmessage = ({ data }) => {
+    if (data.type === 'ready') return s.waits.get('load')?.ok();
+    const w = s.waits.get(data.id ?? 'load');
+    if (data.type === 'chunk') return w?.chunk(data);
+    if (data.type === 'error' && !data.id) { s.waits.get('load')?.no(new Error(data.error)); return drop(s); }
+    s.waits.delete(data.id);
+    data.type === 'done' ? w?.ok() : w?.no(new Error(data.error));
+  };
+  worker.onerror = e => { e.preventDefault(); for (const w of s.waits.values()) w.no(new Error('The voice could not start in this browser')); drop(s); };
+  worker.postMessage({ type: 'load', base: PIPER, voice });
+  return speech = s;
+}
+function drop(s) { s.worker.terminate(); if (speech === s) speech = null; }
+function speak(s, text, chunk) {
+  const id = ++job;
+  return new Promise((ok, no) => { s.waits.set(id, { ok, no, chunk }); s.worker.postMessage({ id, text }); });
+}
+
+function readState(n, on, say = '') {
+  const b = n.el.querySelector('[data-act=read]');
+  b.textContent = on ? 'Stop' : 'Read out'; b.setAttribute('aria-pressed', on);
+  n.el.querySelector('.say').textContent = say;
+}
+function markReading(el) {
+  for (const x of document.querySelectorAll('.reading')) x.classList.remove('reading');
+  if (!el) return;
+  el.classList.add('reading');
+  if (isOpen() && immersed?.body.contains(el)) el.scrollIntoView({ block: 'nearest', behavior: reduced.matches ? 'auto' : 'smooth' });
+}
+function stopReading() {
+  if (!reading) return;
+  const r = reading; reading = null;
+  r.stopped = true;
+  for (const src of r.sources) try { src.stop(); } catch { /* already over */ }
+  for (const t of r.timers) clearTimeout(t);
+  markReading(null); readState(r.n, false);
+}
+async function readOut(n, from = 0) {
+  stopReading();
+  const voice = $('voice').value || NICCI, parts = script(n).slice(from);
+  // Created on the press so the browser lets it play
+  audio ??= new (window.AudioContext || window.webkitAudioContext)();
+  audio.resume().catch(() => {});
+  const r = reading = { n, voice, sources: [], timers: [], at: 0, part: from };
+  readState(n, true, speech?.voice === voice ? '' : 'Loading the voice…');
+  const later = (sec, f) => r.timers.push(setTimeout(() => !r.stopped && f(), Math.max(0, sec - audio.currentTime) * 1000));
+  try {
+    const s = speechWorker(voice);
+    await s.ready;
+    for (const [i, p] of parts.entries()) {
+      if (r.stopped) return;
+      let first = true;
+      await speak(s, p.text, ({ pcm, sampleRate }) => {
+        if (r.stopped) return;
+        if (audio.state !== 'running') audio.resume().catch(() => {});
+        const buf = audio.createBuffer(1, pcm.length, sampleRate);
+        buf.getChannelData(0).set(pcm);
+        const src = audio.createBufferSource();
+        src.buffer = buf; src.connect(audio.destination);
+        const at = Math.max(audio.currentTime + .05, r.at);
+        src.start(at); r.sources.push(src);
+        src.onended = () => r.sources.splice(r.sources.indexOf(src), 1);
+        r.at = at + buf.duration + .12;
+        if (first) { first = false; later(at, () => { r.part = from + i; markReading(p.el); readState(n, true); }); }
+      });
+      r.at += GAP;
+    }
+    later(r.at, () => { if (reading === r) { reading = null; markReading(null); readState(n, false); } });
+  } catch (err) {
+    if (r.stopped) return;
+    console.error(err);
+    stopReading(); readState(n, false, 'Could not read out: ' + err.message);
+  }
+}
+$('voice').addEventListener('change', e => {
+  try { localStorage.setItem(VOICE_KEY, e.target.value); } catch { /* storage blocked */ }
+  if (reading) readOut(reading.n, reading.part); // carry on in the new voice
+});
+
 /* ================= Start ================= */
 (async () => {
   try {
@@ -1074,6 +1317,7 @@ addEventListener('popstate', () => nodes.length && fromAddress());
     nodes.forEach(makeCard);
     let mini = false; try { mini = !!localStorage.getItem('mini'); } catch { /* storage blocked */ }
     minimize(mini);
+    loadVoices();
     $('msg').hidden = true;
     readTheme();
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
