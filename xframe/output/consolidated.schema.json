@@ -430,6 +430,10 @@
             "historic_reconstruction": {
               "type": "boolean",
               "description": "True when this recipe reconstructs a dish from an ancient or medieval text rather than a living tradition."
+            },
+            "story": {
+              "type": "string",
+              "description": "Optional origin story in the contributor's own words: where they learned the dish, who cooked it, what it means to them. A personal account, not a sourced claim; place, year and note stay with the sources."
             }
           },
           "required": [
@@ -604,6 +608,13 @@
           "description": "Sources for the origin, dates and traditions given for this recipe; the dish's Wikipedia article is one of them.",
           "items": {
             "type": "string"
+          }
+        },
+        "contributions": {
+          "type": "array",
+          "description": "Who contributed the recipe and when, oldest first: one record for the pull request that added it and one for each later pull request that changed it.",
+          "items": {
+            "$ref": "#/$defs/recipe_contribution"
           }
         }
       },
@@ -969,6 +980,77 @@
         }
       ]
     },
+    "recipe_contribution": {
+      "type": "object",
+      "properties": {
+        "contribution_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "position": {
+              "type": "integer",
+              "description": "Position of the contribution, from 1.",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "recipe_id",
+            "position"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the contribution's position, from 1 (the one that added the recipe).",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "contributor": {
+          "type": "string",
+          "description": "How the contributor asked to be credited (a name or a GitHub handle), or 'anonymous', which it is unless they ask otherwise.",
+          "default": "anonymous"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of the contribution: the day its pull request was opened, as YYYY-MM-DD (UTC)."
+        },
+        "change": {
+          "type": "string",
+          "description": "What the contribution did.",
+          "enum": [
+            "added",
+            "corrected",
+            "extended"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "description": "A short description of a change after the first, e.g. 'fixed the rice quantity'."
+        }
+      },
+      "description": "One pull request's contribution to a recipe. Contributors are anonymous unless they ask to be named. Nests under recipe.contributions.",
+      "required": [
+        "contribution_key",
+        "date",
+        "change"
+      ],
+      "x-primaryKey": "contribution_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "contributions"
+        }
+      ]
+    },
     "source": {
       "type": "object",
       "properties": {
@@ -1231,6 +1313,12 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/recipe_image"
+      }
+    },
+    "recipe_contribution": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_contribution"
       }
     },
     "source": {
