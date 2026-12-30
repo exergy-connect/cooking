@@ -1,0 +1,145 @@
+{
+  "name": "Diet Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Dietary restrictions and the declarable allergens they refer to, as machine-checkable rules plus practical cooking advice. Each diet says which animal products, allergens and alcohol it excludes, so a browser can filter recipes by checking their ingredients, and a recipe's declared diets can be validated against the same rules. The advice is general kitchen guidance, not medical or nutritional advice.",
+  "entities": [
+    {
+      "name": "diet",
+      "brief": "A dietary restriction a recipe can satisfy",
+      "description": "A dietary restriction such as vegan, gluten-free or nut-free. A recipe satisfies a diet when none of its non-optional ingredients has an excluded animal product or allergen, and, for alcohol-free, none contains alcohol.",
+      "primary_key": "diet_id",
+      "fields": [
+        {
+          "name": "diet_id",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'gluten_free'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "Display name, e.g. 'Gluten-free'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "description",
+          "description": "What the diet excludes, in plain words.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "excluded_animal_products",
+          "description": "Values of ingredient.animal_product this diet excludes.",
+          "type": {
+            "array": {
+              "primitive": "string",
+              "enum": [
+                "beef",
+                "pork",
+                "lamb",
+                "poultry",
+                "fish",
+                "shellfish",
+                "dairy",
+                "egg",
+                "honey"
+              ]
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "excluded_allergens",
+          "description": "Values of ingredient.allergens this diet excludes.",
+          "type": {
+            "array": {
+              "primitive": "string",
+              "enum": [
+                "gluten",
+                "crustaceans",
+                "eggs",
+                "fish",
+                "peanuts",
+                "soy",
+                "milk",
+                "tree_nuts",
+                "celery",
+                "mustard",
+                "sesame",
+                "sulphites",
+                "lupin",
+                "molluscs"
+              ]
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "excludes_alcohol",
+          "description": "True when ingredients that contain alcohol are excluded.",
+          "type": {
+            "primitive": "boolean"
+          },
+          "required": false
+        },
+        {
+          "name": "advice",
+          "description": "Practical kitchen advice for cooking for this diet: hidden sources to check on labels and common substitutes. General guidance only.",
+          "type": {
+            "array": {
+              "primitive": "string"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "wikipedia",
+          "description": "English Wikipedia article about the diet.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "allergen",
+      "brief": "A declarable food allergen",
+      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Display names and descriptions for the allergen_id values used by ingredient.allergens and diet.excluded_allergens.",
+      "primary_key": "allergen_id",
+      "fields": [
+        {
+          "name": "allergen_id",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'tree_nuts'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "Display name.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "description",
+          "description": "What the allergen covers and common hidden sources.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    }
+  ]
+}

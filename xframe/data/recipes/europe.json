@@ -1,0 +1,2182 @@
+{
+  "recipe": [
+    {
+      "recipe_id": "risotto-alla-milanese",
+      "name": "Risotto alla milanese",
+      "native_names": [
+        "risotto alla milanese (Italian)"
+      ],
+      "cuisine_id": "italian",
+      "summary": "Saffron-yellow risotto from Milan, cooked with butter, bone marrow and broth and finished with Parmesan.",
+      "origin": {
+        "place": "Milan, Lombardy, Italy",
+        "year": 1574,
+        "year_precision": "legend",
+        "note": "Legend credits saffron used by a Flemish glass painter working on Milan Cathedral, added to rice at a wedding feast in 1574. The first written recipe, 'riso giallo in padella', dates from 1809, and the dish is not mentioned between 1574 and the 1800s.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "one shallow bowl",
+        "prep_minutes": 10,
+        "cook_minutes": 25,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main",
+        "side"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "wedding",
+        "dinner-party"
+      ],
+      "diets": [
+        "gluten_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "sauté",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "l",
+          "quantity": 1.2,
+          "preparation": "kept hot"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "saffron",
+          "unit": "g",
+          "quantity": 0.5,
+          "preparation": "threads, soaked in a ladle of the hot stock"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 40
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "bone-marrow",
+          "unit": "g",
+          "quantity": 30,
+          "preparation": "beef, chopped",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "carnaroli-rice",
+          "unit": "g",
+          "quantity": 320
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "white-wine",
+          "unit": "ml",
+          "quantity": 120,
+          "preparation": "dry"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 30,
+          "preparation": "cold, diced",
+          "group": "to finish"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "parmigiano-reggiano",
+          "unit": "g",
+          "quantity": 60,
+          "preparation": "finely grated",
+          "group": "to finish"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Melt the butter with the bone marrow and soften the onion without colouring.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Add the rice and stir until the grains are hot and coated.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Pour in the wine and let it evaporate.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add hot stock a ladle at a time, stirring, letting each be absorbed before the next.",
+          "minutes": 12
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Stir in the saffron and its liquid and cook until the rice is creamy but still firm to the bite.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Off the heat, beat in the cold butter and Parmesan, cover and rest two minutes before serving.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Leave out the bone marrow, use vegetable stock, and check that the hard cheese is made without animal rennet (traditional Parmigiano-Reggiano uses it)."
+        },
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Replace the wine with a squeeze of lemon in the first ladle of stock."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "franciacorta"
+          },
+          "basis": "regional",
+          "rationale": "Lombardy's own traditional-method sparkling wine cuts through the butter and cheese."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "chablis"
+          },
+          "basis": "complement",
+          "rationale": "Unoaked Chardonnay matches the creamy texture without hiding the saffron."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Risotto_alla_Milanese.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG",
+          "author": "Number55",
+          "license": "CC BY-SA 3.0",
+          "caption": "Saffron-yellow risotto alla milanese on a plate.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-risotto",
+        "italy-magazine-risotto-milanese",
+        "google-arts-risotto-milanese"
+      ]
+    },
+    {
+      "recipe_id": "spaghetti-alla-carbonara",
+      "name": "Spaghetti alla carbonara",
+      "native_names": [
+        "spaghetti alla carbonara (Italian)"
+      ],
+      "cuisine_id": "italian",
+      "summary": "Roman pasta with crisp guanciale, egg yolks, pecorino romano and plenty of black pepper, made creamy without cream.",
+      "origin": {
+        "place": "Rome, Lazio, Italy",
+        "year": 1939,
+        "year_precision": "exact",
+        "note": "The name first appears in print in 1939 in a Dutch East Indies newspaper (De Koerier) naming a Trastevere restaurant's dish; the first published recipe is in Patricia Bronté's Vittles and Vice (Chicago, 1952). Origin stories include charcoal workers, the Carbonari, and a post-1944 creation for Allied soldiers.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "bronte-vittles-and-vice",
+      "serving": {
+        "servings": 4,
+        "portion_g": 200,
+        "portion_note": "one plate, 100 g dry pasta",
+        "prep_minutes": 10,
+        "cook_minutes": 15,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "boil",
+        "render"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "spaghetti",
+          "unit": "g",
+          "quantity": 400
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "guanciale",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "cut into short strips"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "egg-yolk",
+          "unit": "piece",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "pecorino-romano",
+          "unit": "g",
+          "quantity": 80,
+          "preparation": "finely grated, plus extra to serve"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tsp",
+          "quantity": 2,
+          "preparation": "coarsely ground"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste",
+          "preparation": "for the pasta water"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Cook the spaghetti in well-salted boiling water until just al dente.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Meanwhile render the guanciale in a dry pan over medium heat until crisp, then turn off the heat.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Beat the yolks, egg, pecorino and most of the pepper to a thick paste.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Drain the pasta, keeping a cup of the water, and toss it in the guanciale pan off the heat.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Add the egg mixture with a splash of pasta water and toss quickly until creamy; do not let it scramble. Serve with more pecorino and pepper.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Smoked beef or turkey bacon changes the dish but keeps the method."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Gluten-free spaghetti works; keep more pasta water as it is starchier."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "frascati"
+          },
+          "basis": "regional",
+          "rationale": "Rome's local white has the acidity to cut through egg and pork fat."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "vermentino"
+          },
+          "basis": "contrast",
+          "rationale": "A crisp, slightly bitter white refreshes after the salty pecorino."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Spaghetti_alla_Carbonara.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara.jpg",
+          "author": "Mattes Boch",
+          "license": "Public domain",
+          "caption": "Twirled spaghetti alla carbonara with guanciale and grated cheese."
+        }
+      ],
+      "sources": [
+        "wikipedia-carbonara",
+        "bronte-vittles-and-vice"
+      ]
+    },
+    {
+      "recipe_id": "boeuf-bourguignon",
+      "name": "Bœuf bourguignon",
+      "native_names": [
+        "bœuf bourguignon (French)",
+        "bœuf à la bourguignonne"
+      ],
+      "cuisine_id": "french",
+      "summary": "Beef braised slowly in red wine with lardons, pearl onions and mushrooms.",
+      "origin": {
+        "place": "France (often called Burgundian; Wikipedia's infobox gives Paris)",
+        "year": 1867,
+        "year_precision": "exact",
+        "note": "First documented in 1867 in volume 2 of Pierre Larousse's Grand dictionnaire universel du XIXe siècle. Though called traditional, it does not seem very old and was only counted a Burgundian speciality in the 20th century.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "larousse-grand-dictionnaire",
+      "serving": {
+        "servings": 6,
+        "portion_g": 400,
+        "portion_note": "one ladle of stew with vegetables, served with potatoes or bread",
+        "prep_minutes": 40,
+        "cook_minutes": 180,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "occasions": [
+        "sunday-lunch",
+        "dinner-party"
+      ],
+      "diets": [
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free"
+      ],
+      "techniques": [
+        "sear",
+        "braise"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "beef-chuck",
+          "unit": "kg",
+          "quantity": 1.2,
+          "preparation": "cut into 5 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "bacon-lardons",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "carrot",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 2,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "flour",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "tomato-paste",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "red-wine",
+          "unit": "ml",
+          "quantity": 750,
+          "preparation": "a young red Burgundy"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "beef-stock",
+          "unit": "ml",
+          "quantity": 400
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "thyme",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "sprigs"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "bay-leaf",
+          "unit": "piece",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "parsley",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "stalks"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "pearl-onion",
+          "unit": "piece",
+          "quantity": 16,
+          "preparation": "peeled",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "mushroom",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "button, quartered",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 30,
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Heat the oven to 160 °C. Brown the lardons in the oil in a casserole, then lift out.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Dry the beef well and brown it in batches in the fat; set aside.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Soften the onion and carrot in the same pot, then stir in the garlic, flour and tomato paste.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Return beef and lardons, add the wine, stock and the herbs tied together, and bring to a simmer.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Cover and braise in the oven until the beef is very tender.",
+          "minutes": 150
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Meanwhile brown the pearl onions and mushrooms in butter; add them to the stew for the last 20 minutes. Season and remove the herbs.",
+          "minutes": 20
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Thicken with cornflour slurry at the end instead of flour."
+        },
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Leave out the lardons and brown the beef in a little more oil."
+        },
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "The long braise drives off much of the alcohol but not all; there is no true substitute for the wine."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "red-burgundy"
+          },
+          "basis": "regional",
+          "rationale": "The same Pinot Noir style the beef is cooked in echoes the sauce."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "beaujolais"
+          },
+          "basis": "complement",
+          "rationale": "A cru Beaujolais is lighter but has the red-fruit freshness to balance the rich stew."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Unsweetened sour cherry juice with sparkling water"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Beef_bourguignon.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Beef_bourguignon.JPG",
+          "author": "צחי לרנר",
+          "license": "Public domain",
+          "caption": "Beef bourguignon with carrots, lardons and potato in a dark wine sauce."
+        }
+      ],
+      "sources": [
+        "wikipedia-beef-bourguignon",
+        "larousse-grand-dictionnaire"
+      ]
+    },
+    {
+      "recipe_id": "ratatouille",
+      "name": "Ratatouille",
+      "native_names": [
+        "ratatouille (French)",
+        "ratatolha (Occitan)"
+      ],
+      "cuisine_id": "french",
+      "summary": "Provençal stew of aubergine, courgette, peppers and tomato in olive oil with herbs, the classic use of the late-summer glut.",
+      "origin": {
+        "place": "Provence, southern France, particularly Nice",
+        "year": 1930,
+        "year_precision": "exact",
+        "note": "The word was used from the early 19th century for a coarse mixed stew, but a modern version of the dish does not appear in print until 1930.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "one generous ladle as a main, half as a side",
+        "prep_minutes": 25,
+        "cook_minutes": 60,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main",
+        "side"
+      ],
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "occasions": [
+        "weeknight-dinner",
+        "picnic"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "sauté",
+        "stew"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 6
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "red-bell-pepper",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "cut into strips"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "aubergine",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "cut into 2 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "courgette",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "cut into 2 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "tomato",
+          "unit": "g",
+          "quantity": 600,
+          "preparation": "peeled and chopped"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "thyme",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "sprigs"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "bay-leaf",
+          "unit": "piece",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "basil",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "torn",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Fry the aubergine in half the oil until golden; set aside. Do the same with the courgette.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Soften the onion and peppers in the remaining oil, then add the garlic.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Add the tomatoes, thyme and bay and simmer until thick.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Return the aubergine and courgette and simmer gently until everything is soft but still in pieces.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Season, remove the bay and thyme, and finish with torn basil. Serve hot, warm or cold.",
+          "minutes": 1
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "regional",
+          "rationale": "Provence rosé is the local partner for summer vegetables and olive oil."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "cotes-du-rhone"
+          },
+          "basis": "complement",
+          "rationale": "A light southern Rhône red matches the herbs and stewed tomato."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Iced herbal tea with lemon verbena"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ratatouille.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
+          "author": "Marcus Guimarães",
+          "license": "CC BY 2.0",
+          "caption": "A pan of ratatouille with courgette, aubergine, peppers, tomato and bay.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-ratatouille"
+      ]
+    },
+    {
+      "recipe_id": "paella-valenciana",
+      "name": "Paella valenciana",
+      "native_names": [
+        "paella valenciana (Valencian/Spanish)"
+      ],
+      "cuisine_id": "valencian",
+      "summary": "Rice cooked in a wide shallow pan with chicken, rabbit, green beans and butter beans, flavoured with saffron and rosemary.",
+      "origin": {
+        "place": "Valencia, Spain; the rural area around the Albufera lagoon",
+        "year": 1840,
+        "year_precision": "exact",
+        "note": "According to food historian Lynne Olver, a Spanish newspaper first used 'paella' for the dish rather than the pan in 1840. In the 18th century people near the Albufera cooked rice outdoors with water vole, eel and butter beans. Valencians still argue about which ingredients are authentic.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 450,
+        "portion_note": "one plate taken from the pan, including some socarrat",
+        "prep_minutes": 30,
+        "cook_minutes": 60,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "sunday-lunch"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "sauté",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "ml",
+          "quantity": 100
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "chicken",
+          "unit": "g",
+          "quantity": 800,
+          "preparation": "jointed into small pieces"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "rabbit",
+          "unit": "g",
+          "quantity": 600,
+          "preparation": "jointed into small pieces"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "flat-green-bean",
+          "unit": "g",
+          "quantity": 250,
+          "preparation": "trimmed, cut in half"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "butter-bean",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "fresh or soaked dried (garrofó)"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "tomato",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "grated"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "sweet-paprika",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 1.5
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "saffron",
+          "unit": "g",
+          "quantity": 0.3
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "bomba-rice",
+          "unit": "g",
+          "quantity": 400
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "rosemary",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "sprig"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "snail",
+          "unit": "piece",
+          "quantity": 12,
+          "preparation": "cleaned, cooked",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Heat the oil in a 40 cm paella pan and brown the chicken and rabbit slowly with a little salt.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Add the green beans and butter beans and fry a few minutes, then the tomato and paprika.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Pour in the water, add the saffron and snails, and simmer to make a broth; taste for salt.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Scatter the rice evenly across the pan and do not stir again. Cook on high heat, then lower it as the rice absorbs the broth.",
+          "minutes": 17
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Lay the rosemary on top for the last minutes, let the base crisp (socarrat), then rest the pan off the heat before serving.",
+          "minutes": 5
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "shellfish_free"
+          },
+          "note": "Leave out the snails; they count as molluscs."
+        },
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "A vegetable paella with artichoke and peppers is a different dish but uses the same method."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "regional",
+          "rationale": "A dry Spanish rosado is the usual choice at a Valencian paella."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "rioja-crianza"
+          },
+          "basis": "complement",
+          "rationale": "A medium Tempranillo suits the chicken and rabbit."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Horchata de chufa, a Valencian tiger-nut drink",
+        "Lemon soda"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/01_Paella_Valenciana_original.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
+          "author": "Jan Harenburg",
+          "license": "CC BY-SA 4.0",
+          "caption": "Paella valenciana in its pan.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-paella"
+      ]
+    },
+    {
+      "recipe_id": "gazpacho",
+      "name": "Gazpacho",
+      "native_names": [
+        "gazpacho andaluz (Spanish)"
+      ],
+      "cuisine_id": "spanish",
+      "summary": "Cold Andalusian soup of raw tomato, cucumber, pepper, garlic, bread, olive oil and vinegar.",
+      "origin": {
+        "place": "Andalusia, southern Spain (also Alentejo and Algarve in Portugal)",
+        "year": 1845,
+        "year_precision": "exact",
+        "note": "The oldest dated text Wikipedia cites is an 1845 travel handbook describing a cold soup of onions, garlic, cucumbers, bread, oil, vinegar and water. Tomato was added in the 19th century; a bread, oil and garlic soup may be much older, perhaps Roman.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 300,
+        "portion_note": "one bowl or two tall glasses",
+        "prep_minutes": 15,
+        "cook_minutes": 0,
+        "rest_minutes": 120,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "soup",
+        "starter"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "occasions": [
+        "picnic"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "blend",
+        "chill"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "tomato",
+          "unit": "kg",
+          "quantity": 1,
+          "preparation": "very ripe, chopped"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "cucumber",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "peeled, chopped"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "green-bell-pepper",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "bread",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "stale white bread, soaked in water"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "ml",
+          "quantity": 80,
+          "preparation": "extra virgin"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "sherry-vinegar",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 150,
+          "preparation": "cold"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Blend the tomato, cucumber, pepper, garlic and soaked bread until very smooth.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "With the motor running, pour in the olive oil, then the vinegar and salt.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Sieve for a fine texture, thin with cold water and taste.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Chill for at least two hours and serve very cold.",
+          "minutes": 120
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Leave out the bread, or use gluten-free bread; the soup will be thinner."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "fino-sherry"
+          },
+          "basis": "regional",
+          "rationale": "Chilled fino from the same part of Andalusia matches the sherry vinegar and garlic."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Iced water with cucumber"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Gazpacho_andaluz.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gazpacho_andaluz.jpg",
+          "author": "Juan Emilio Prades Bel",
+          "license": "CC BY-SA 4.0",
+          "caption": "Chilled gazpacho topped with diced cucumber, pepper, onion and croutons.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-gazpacho"
+      ]
+    },
+    {
+      "recipe_id": "moussaka",
+      "name": "Moussaka",
+      "native_names": [
+        "μουσακάς (mousakás, Greek)"
+      ],
+      "cuisine_id": "greek",
+      "summary": "Baked layers of fried aubergine and spiced lamb in tomato, under a thick béchamel crust.",
+      "origin": {
+        "place": "Greece in its layered béchamel form; related dishes across the Balkans and Eastern Mediterranean",
+        "year": 1862,
+        "year_precision": "exact",
+        "note": "The word is first attested in English in 1862. The Greek layered version with béchamel was created in the 1920s by Nikolaos Tselementes; National Geographic cites a 13th-century layered aubergine and meat dish in Kitab al-Tabikh as a precursor.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "tselementes-cookery-guide",
+      "serving": {
+        "servings": 6,
+        "portion_g": 350,
+        "portion_note": "one square, 1/6 of a 23 x 30 cm dish",
+        "prep_minutes": 50,
+        "cook_minutes": 60,
+        "rest_minutes": 20,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "occasions": [
+        "sunday-lunch"
+      ],
+      "diets": [
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "fry",
+        "bake"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "aubergine",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "sliced 1 cm thick, salted"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 6
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "lamb-mince",
+          "unit": "g",
+          "quantity": 600
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 2,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "red-wine",
+          "unit": "ml",
+          "quantity": 100
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "chopped-tomato",
+          "unit": "g",
+          "quantity": 400,
+          "preparation": "tinned"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "allspice",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 60,
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 60,
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "milk",
+          "unit": "ml",
+          "quantity": 700,
+          "preparation": "warm",
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "egg-yolk",
+          "unit": "piece",
+          "quantity": 2,
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "nutmeg",
+          "unit": "to_taste",
+          "preparation": "grated",
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "kefalotyri",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "grated, or Parmesan",
+          "group": "béchamel"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Rinse and dry the salted aubergine and fry (or brush with oil and roast) until golden.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Brown the lamb with the onion and garlic, add the wine, tomatoes, cinnamon and allspice, and simmer until thick.",
+          "minutes": 30
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "For the béchamel, cook the butter and flour together, whisk in the milk and simmer until thick; off the heat beat in the yolks, nutmeg and half the cheese.",
+          "minutes": 12
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Layer half the aubergine, all the meat and the rest of the aubergine in a dish; spread the béchamel on top and scatter the remaining cheese.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Bake at 180 °C until deep golden, then rest 20 minutes before cutting.",
+          "minutes": 45
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Tselementes' book gives a meat-free version for Orthodox fast days; lentils or mushrooms can replace the lamb."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Thicken the béchamel with cornflour or rice flour."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "agiorgitiko"
+          },
+          "basis": "regional",
+          "rationale": "A Nemea red is soft enough for the cinnamon and has the fruit for the lamb."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "assyrtiko"
+          },
+          "basis": "contrast",
+          "rationale": "Santorini's mineral white cuts through the béchamel."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sour cherry drink (vyssinada)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Mousakas.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg",
+          "author": "Dieter Mueller (dino1948)",
+          "license": "CC BY-SA 3.0",
+          "caption": "Moussaka in a baking dish with a slice cut out to show the layers.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-moussaka",
+        "natgeo-moussaka",
+        "tselementes-cookery-guide"
+      ]
+    },
+    {
+      "recipe_id": "christmas-pudding",
+      "name": "Christmas pudding",
+      "cuisine_id": "british",
+      "summary": "Dark, rich steamed pudding of dried fruit, suet, breadcrumbs, spice and brandy, made weeks ahead and served flaming.",
+      "origin": {
+        "place": "England",
+        "year": 1714,
+        "year_precision": "exact",
+        "note": "Mary Kettilby's 1714 collection of receipts has one of the earliest plum pudding recipes; Eliza Acton's Modern Cookery for Private Families (1845) is the first to call it Christmas Pudding. The story of a medieval origin with 13 ingredients is described as a myth.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "kettilby-receipts",
+      "serving": {
+        "servings": 8,
+        "portion_g": 120,
+        "portion_note": "one wedge, 1/8 of a 1.2 litre pudding",
+        "prep_minutes": 30,
+        "cook_minutes": 480,
+        "rest_minutes": 40320,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "dessert"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "christmas",
+        "stir-up-sunday"
+      ],
+      "diets": [
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "steam"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "raisin",
+          "unit": "g",
+          "quantity": 200
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "currant",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "sultana",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "mixed-peel",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "brandy",
+          "unit": "ml",
+          "quantity": 80
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "stout",
+          "unit": "ml",
+          "quantity": 100
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "orange",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "zest and juice"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "beef-suet",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "shredded"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "breadcrumb",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "fresh white"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "self-raising"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "dark-brown-sugar",
+          "unit": "g",
+          "quantity": 150
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "mixed-spice",
+          "unit": "tsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "black-treacle",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "beaten"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "for the basin"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Soak the dried fruit and peel overnight in the brandy, stout and orange juice.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Mix all the remaining ingredients with the soaked fruit; this is traditionally done on Stir-up Sunday, with everyone in the household stirring.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Pack into a buttered 1.2 litre basin, cover with pleated baking paper and foil, and tie with string.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Steam for 6 hours, topping up the boiling water. Cool, re-cover and store somewhere cool for 4 to 8 weeks.",
+          "minutes": 360
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "On Christmas Day steam again for 2 hours, turn out, and flame with warmed brandy if you like.",
+          "minutes": 120
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Use vegetable suet."
+        },
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Soak the fruit in cold tea and orange juice instead of brandy and stout; it keeps less well, so make it a week ahead."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use gluten-free breadcrumbs and flour, and replace stout with orange juice or a gluten-free stout."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "tawny-port"
+          },
+          "basis": "tradition",
+          "rationale": "Tawny port's nutty, dried-fruit flavours are a long-standing match for Christmas pudding."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "sauternes"
+          },
+          "basis": "contrast",
+          "rationale": "A sweet Sauternes is lighter and its acidity freshens the heavy pudding."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Hot spiced apple juice"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Christmas_Pudding_Being_Flamed.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Christmas_Pudding_Being_Flamed.JPG",
+          "author": "Jamesscottbrown",
+          "license": "CC BY 3.0",
+          "caption": "A Christmas pudding being flamed with brandy.",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-christmas-pudding",
+        "kettilby-receipts",
+        "acton-modern-cookery"
+      ]
+    },
+    {
+      "recipe_id": "latkes",
+      "name": "Potato latkes",
+      "native_names": [
+        "לאַטקע (latke, Yiddish)",
+        "לְבִיבָה (levivah, Hebrew)"
+      ],
+      "cuisine_id": "ashkenazi-jewish",
+      "summary": "Crisp fried pancakes of grated potato and onion, eaten at Hanukkah with sour cream or applesauce.",
+      "origin": {
+        "place": "Central and Eastern Europe (Ashkenazi Jewish cuisine)",
+        "year": 1322,
+        "year_precision": "exact",
+        "note": "My Jewish Learning gives Rabbi Kalonymus ben Kalonymus's poem of 1322 as the earliest written mention of fried levivot at Hanukkah; Wikipedia says only 'at least the Middle Ages'. Early latkes were probably cheese; potatoes took over in Eastern Europe in the mid-1800s.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "first_record": "kalonymus-hanukkah-poem",
+      "serving": {
+        "servings": 4,
+        "portion_g": 200,
+        "portion_note": "four latkes",
+        "prep_minutes": 20,
+        "cook_minutes": 25,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "side",
+        "main"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "hanukkah"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "dairy_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "grate",
+        "shallow-fry"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "potato",
+          "unit": "kg",
+          "quantity": 1,
+          "preparation": "floury, peeled and coarsely grated"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "grated"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "matzo-meal",
+          "unit": "g",
+          "quantity": 40
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "vegetable-oil",
+          "unit": "ml",
+          "quantity": 250,
+          "preparation": "for frying"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "sour-cream",
+          "unit": "g",
+          "quantity": 150,
+          "group": "to serve",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "applesauce",
+          "unit": "g",
+          "quantity": 150,
+          "group": "to serve",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Squeeze the grated potato and onion hard in a cloth to remove as much liquid as possible; keep the starch that settles from the liquid.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Mix the potato, onion and starch with the eggs, matzo meal, salt and pepper.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Heat 1 cm of oil in a heavy pan and fry flattened spoonfuls until deep golden and crisp on both sides.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Drain on paper and serve hot with sour cream or applesauce.",
+          "minutes": 1
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use potato starch in place of matzo meal."
+        },
+        {
+          "note_key": {
+            "diet_id": "egg_free"
+          },
+          "note": "A tablespoon of potato starch per egg binds well enough for small latkes."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "champagne"
+          },
+          "basis": "contrast",
+          "rationale": "Bubbles and acidity cut the oil of anything fried."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "gruner-veltliner"
+          },
+          "basis": "contrast",
+          "rationale": "A peppery, crisp white suits potato and onion."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling apple juice"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/LatkeFry.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:LatkeFry.JPG",
+          "author": "Jonathunder",
+          "license": "CC BY-SA 3.0",
+          "caption": "A golden potato latke frying in oil.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-latke",
+        "myjewishlearning-latkes"
+      ]
+    }
+  ]
+}

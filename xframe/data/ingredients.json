@@ -1,0 +1,1482 @@
+{
+  "ingredient": [
+    {
+      "ingredient_id": "aji-limo",
+      "name": "Ají limo chili",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "allspice",
+      "name": "Allspice",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "almond",
+      "name": "Almonds",
+      "category": "nut_seed",
+      "allergens": [
+        "tree_nuts"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "amchur",
+      "name": "Amchur (dried mango powder)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "ancho-chili",
+      "name": "Ancho chili (dried poblano)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "aniseed",
+      "name": "Aniseed",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "applesauce",
+      "name": "Applesauce",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "arugula",
+      "name": "Arugula (rocket)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "aubergine",
+      "name": "Aubergine (eggplant)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "avocado",
+      "name": "Avocado",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "bacon-lardons",
+      "name": "Bacon lardons",
+      "category": "meat",
+      "animal_product": "pork"
+    },
+    {
+      "ingredient_id": "baking-powder",
+      "name": "Baking powder",
+      "category": "other",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "baking-soda",
+      "name": "Baking soda",
+      "category": "other",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "basil",
+      "name": "Basil",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "peak_months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "bay-leaf",
+      "name": "Bay leaf",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "bean-sprout",
+      "name": "Mung bean sprouts",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "beef-bone",
+      "name": "Beef bones",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-brisket",
+      "name": "Beef brisket",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-chuck",
+      "name": "Beef chuck",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-mince",
+      "name": "Minced beef",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-sirloin",
+      "name": "Beef sirloin",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-stock",
+      "name": "Beef stock",
+      "category": "liquid",
+      "allergens": [
+        "celery"
+      ],
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beef-suet",
+      "name": "Beef suet",
+      "category": "fat_oil",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "beer",
+      "name": "Beer",
+      "category": "liquid",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "beetroot",
+      "name": "Beetroot",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "ingredient_id": "berbere",
+      "name": "Berbere spice blend",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "black-cardamom",
+      "name": "Black cardamom",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "black-pepper",
+      "name": "Black pepper",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "black-treacle",
+      "name": "Black treacle",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "black-vinegar",
+      "name": "Chinkiang black vinegar",
+      "category": "condiment",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "bomba-rice",
+      "name": "Bomba rice",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "bone-marrow",
+      "name": "Beef bone marrow",
+      "category": "meat",
+      "animal_product": "beef"
+    },
+    {
+      "ingredient_id": "brandy",
+      "name": "Brandy",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "bread",
+      "name": "White bread",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "breadcrumb",
+      "name": "Fresh breadcrumbs",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "brown-lentil",
+      "name": "Brown lentils",
+      "category": "legume",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "brown-sugar",
+      "name": "Light brown sugar",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "butter",
+      "name": "Butter",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "butter-bean",
+      "name": "Butter beans (garrofó, lima beans)",
+      "category": "legume",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "carnaroli-rice",
+      "name": "Carnaroli rice",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "carrot",
+      "name": "Carrot",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "cashew",
+      "name": "Cashew nuts",
+      "category": "nut_seed",
+      "allergens": [
+        "tree_nuts"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "celery",
+      "name": "Celery",
+      "category": "vegetable",
+      "allergens": [
+        "celery"
+      ],
+      "animal_product": "none",
+      "peak_months": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "ingredient_id": "chicken",
+      "name": "Chicken (whole, jointed)",
+      "category": "poultry",
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "chicken-breast",
+      "name": "Chicken breast",
+      "category": "poultry",
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "chicken-stock",
+      "name": "Chicken stock",
+      "category": "liquid",
+      "allergens": [
+        "celery"
+      ],
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "chicken-thigh",
+      "name": "Chicken thighs",
+      "category": "poultry",
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "chickpea",
+      "name": "Chickpeas",
+      "category": "legume",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "chili-flake",
+      "name": "Dried chili flakes",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "chili-oil",
+      "name": "Chili oil",
+      "category": "condiment",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "chipotle-chili",
+      "name": "Chipotle chili (dried smoked jalapeño)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "chopped-tomato",
+      "name": "Chopped tomatoes (tinned)",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "cinnamon",
+      "name": "Cinnamon",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "clove",
+      "name": "Cloves",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "coriander-leaf",
+      "name": "Coriander leaves (cilantro)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "coriander-seed",
+      "name": "Coriander seed",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "corn-cob",
+      "name": "Corn on the cob",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "corn-husk",
+      "name": "Dried corn husks",
+      "category": "other",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "corn-tortilla",
+      "name": "Corn tortilla",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "cornflour",
+      "name": "Cornflour (cornstarch)",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "courgette",
+      "name": "Courgette (zucchini)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "cream",
+      "name": "Double cream",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "cucumber",
+      "name": "Cucumber",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "cumin",
+      "name": "Cumin",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "currant",
+      "name": "Currants (dried)",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "curry-powder",
+      "name": "Curry powder",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "dark-brown-sugar",
+      "name": "Dark muscovado sugar",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "date",
+      "name": "Dates",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "doubanjiang",
+      "name": "Doubanjiang (Pixian chili bean paste)",
+      "category": "condiment",
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "douchi",
+      "name": "Douchi (fermented black beans)",
+      "category": "condiment",
+      "allergens": [
+        "soy"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "dried-shrimp",
+      "name": "Dried shrimp",
+      "category": "seafood",
+      "allergens": [
+        "crustaceans"
+      ],
+      "animal_product": "shellfish"
+    },
+    {
+      "ingredient_id": "egg",
+      "name": "Eggs",
+      "category": "egg",
+      "allergens": [
+        "eggs"
+      ],
+      "animal_product": "egg"
+    },
+    {
+      "ingredient_id": "egg-yolk",
+      "name": "Egg yolks",
+      "category": "egg",
+      "allergens": [
+        "eggs"
+      ],
+      "animal_product": "egg"
+    },
+    {
+      "ingredient_id": "evaporated-milk",
+      "name": "Evaporated milk",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "fish-sauce",
+      "name": "Fish sauce",
+      "category": "condiment",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "fish"
+    },
+    {
+      "ingredient_id": "flat-green-bean",
+      "name": "Flat green beans (ferraura)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "flour",
+      "name": "Wheat flour",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "garaetteok",
+      "name": "Garaetteok (cylinder rice cakes)",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "garam-masala",
+      "name": "Garam masala",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "garlic",
+      "name": "Garlic",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "garlic-chive",
+      "name": "Garlic chives",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "peak_months": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "ingredient_id": "gim",
+      "name": "Gim (laver seaweed)",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "ginger",
+      "name": "Ginger",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "gochujang",
+      "name": "Gochujang (chili paste)",
+      "category": "condiment",
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "green-bell-pepper",
+      "name": "Green bell pepper",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "green-chili",
+      "name": "Green chili",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "green-olive",
+      "name": "Green olives",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "guajillo-chili",
+      "name": "Guajillo chili (dried)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "guanciale",
+      "name": "Guanciale (cured pork cheek)",
+      "category": "meat",
+      "animal_product": "pork"
+    },
+    {
+      "ingredient_id": "honey",
+      "name": "Honey",
+      "category": "sweetener",
+      "animal_product": "honey"
+    },
+    {
+      "ingredient_id": "injera",
+      "name": "Injera (teff flatbread)",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "kamaboko",
+      "name": "Kamaboko (fish cake)",
+      "category": "seafood",
+      "allergens": [
+        "fish",
+        "eggs"
+      ],
+      "animal_product": "fish"
+    },
+    {
+      "ingredient_id": "kashmiri-chili",
+      "name": "Kashmiri chili powder",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "kasuri-methi",
+      "name": "Kasuri methi (dried fenugreek leaves)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "katsuobushi",
+      "name": "Katsuobushi (dried bonito flakes)",
+      "category": "seafood",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "fish"
+    },
+    {
+      "ingredient_id": "kefalotyri",
+      "name": "Kefalotyri cheese",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "komatsuna",
+      "name": "Komatsuna (Japanese mustard spinach)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        1,
+        2,
+        11,
+        12
+      ]
+    },
+    {
+      "ingredient_id": "kombu",
+      "name": "Kombu (kelp)",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "lamb-fat",
+      "name": "Lamb fat",
+      "category": "fat_oil",
+      "animal_product": "lamb"
+    },
+    {
+      "ingredient_id": "lamb-leg",
+      "name": "Leg of lamb",
+      "category": "meat",
+      "animal_product": "lamb"
+    },
+    {
+      "ingredient_id": "lamb-mince",
+      "name": "Minced lamb",
+      "category": "meat",
+      "animal_product": "lamb"
+    },
+    {
+      "ingredient_id": "lamb-shoulder",
+      "name": "Lamb shoulder",
+      "category": "meat",
+      "animal_product": "lamb"
+    },
+    {
+      "ingredient_id": "lard",
+      "name": "Lard",
+      "category": "fat_oil",
+      "animal_product": "pork"
+    },
+    {
+      "ingredient_id": "leek",
+      "name": "Leek",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "ingredient_id": "lemon",
+      "name": "Lemon",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "lime",
+      "name": "Lime",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "masa-harina",
+      "name": "Masa harina (nixtamalized corn flour)",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "matzo-meal",
+      "name": "Matzo meal",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mexican-chocolate",
+      "name": "Mexican table chocolate",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mexican-oregano",
+      "name": "Mexican oregano",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "milk",
+      "name": "Whole milk",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "miso",
+      "name": "Miso (rice miso)",
+      "category": "condiment",
+      "allergens": [
+        "soy"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mixed-peel",
+      "name": "Candied mixed peel",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mixed-spice",
+      "name": "Mixed spice",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mochi",
+      "name": "Mochi (kirimochi)",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mulato-chili",
+      "name": "Mulato chili (dried)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "mushroom",
+      "name": "Button mushrooms",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "ingredient_id": "napa-cabbage",
+      "name": "Napa cabbage",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        1,
+        2,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "ingredient_id": "niter-kibbeh",
+      "name": "Niter kibbeh (spiced clarified butter)",
+      "category": "fat_oil",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "nutmeg",
+      "name": "Nutmeg",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "olive-oil",
+      "name": "Olive oil",
+      "category": "fat_oil",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "onion",
+      "name": "Onion",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "orange",
+      "name": "Orange",
+      "category": "fruit",
+      "animal_product": "none",
+      "peak_months": [
+        1,
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "ingredient_id": "palm-sugar",
+      "name": "Palm sugar",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "parboiled-rice",
+      "name": "Parboiled long-grain rice",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "parmigiano-reggiano",
+      "name": "Parmigiano-Reggiano",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "parsley",
+      "name": "Flat-leaf parsley",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "pasilla-chili",
+      "name": "Pasilla chili (dried)",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "peanut",
+      "name": "Peanuts",
+      "category": "nut_seed",
+      "allergens": [
+        "peanuts"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "pearl-onion",
+      "name": "Pearl onions",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "pecorino-romano",
+      "name": "Pecorino romano",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "pork-mince",
+      "name": "Minced pork",
+      "category": "meat",
+      "animal_product": "pork"
+    },
+    {
+      "ingredient_id": "pork-shoulder",
+      "name": "Pork shoulder",
+      "category": "meat",
+      "animal_product": "pork"
+    },
+    {
+      "ingredient_id": "potato",
+      "name": "Floury potatoes",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "ingredient_id": "prawn",
+      "name": "Prawns",
+      "category": "seafood",
+      "allergens": [
+        "crustaceans"
+      ],
+      "animal_product": "shellfish"
+    },
+    {
+      "ingredient_id": "preserved-lemon",
+      "name": "Preserved lemon",
+      "category": "condiment",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "pumpkin-puree",
+      "name": "Pumpkin purée",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "ingredient_id": "rabbit",
+      "name": "Rabbit",
+      "category": "meat",
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "raisin",
+      "name": "Raisins",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "red-bell-pepper",
+      "name": "Red bell pepper",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "red-chili",
+      "name": "Fresh red chili",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "red-onion",
+      "name": "Red onion",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "red-wine",
+      "name": "Red wine",
+      "category": "liquid",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "rice",
+      "name": "Short-grain white rice",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "rice-noodle",
+      "name": "Flat rice noodles",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "ricotta",
+      "name": "Ricotta",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "rock-sugar",
+      "name": "Rock sugar",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "rosemary",
+      "name": "Rosemary",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "saffron",
+      "name": "Saffron",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "salt",
+      "name": "Salt",
+      "category": "condiment",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "scotch-bonnet",
+      "name": "Scotch bonnet chili",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "serrano-chili",
+      "name": "Serrano chili",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sesame-oil",
+      "name": "Toasted sesame oil",
+      "category": "fat_oil",
+      "allergens": [
+        "sesame"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sesame-seed",
+      "name": "Sesame seeds",
+      "category": "nut_seed",
+      "allergens": [
+        "sesame"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "shallot",
+      "name": "Shallot",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "shaoxing-wine",
+      "name": "Shaoxing rice wine",
+      "category": "liquid",
+      "allergens": [
+        "gluten",
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "sherry-vinegar",
+      "name": "Sherry vinegar",
+      "category": "condiment",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "shiitake",
+      "name": "Shiitake mushrooms",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "short-grain-rice",
+      "name": "Short-grain rice",
+      "category": "grain",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sichuan-pepper",
+      "name": "Sichuan pepper",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "snail",
+      "name": "Snails",
+      "category": "seafood",
+      "allergens": [
+        "molluscs"
+      ],
+      "animal_product": "shellfish"
+    },
+    {
+      "ingredient_id": "soup-soy-sauce",
+      "name": "Guk-ganjang (Korean soup soy sauce)",
+      "category": "condiment",
+      "allergens": [
+        "soy"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sour-cream",
+      "name": "Sour cream",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "soy-sauce",
+      "name": "Soy sauce",
+      "category": "condiment",
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "soybean-sprout",
+      "name": "Soybean sprouts",
+      "category": "vegetable",
+      "allergens": [
+        "soy"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "spaghetti",
+      "name": "Spaghetti",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "spinach",
+      "name": "Spinach",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "ingredient_id": "spring-onion",
+      "name": "Spring onions",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "star-anise",
+      "name": "Star anise",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "stout",
+      "name": "Stout",
+      "category": "liquid",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "sugar",
+      "name": "White sugar",
+      "category": "sweetener",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sultana",
+      "name": "Sultanas",
+      "category": "fruit",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sweet-paprika",
+      "name": "Sweet paprika",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "sweet-potato",
+      "name": "Sweet potato",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "ingredient_id": "tahini",
+      "name": "Tahini",
+      "category": "nut_seed",
+      "allergens": [
+        "sesame"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "tamarind-paste",
+      "name": "Tamarind paste",
+      "category": "condiment",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "thai-basil",
+      "name": "Thai basil",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "thyme",
+      "name": "Thyme",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "tofu",
+      "name": "Tofu",
+      "category": "legume",
+      "allergens": [
+        "soy"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "tomatillo",
+      "name": "Tomatillo",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "tomato",
+      "name": "Tomatoes",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "ingredient_id": "tomato-paste",
+      "name": "Tomato paste",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "turkey",
+      "name": "Turkey",
+      "category": "poultry",
+      "animal_product": "poultry"
+    },
+    {
+      "ingredient_id": "turmeric",
+      "name": "Turmeric",
+      "category": "herb_spice",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "vegetable-oil",
+      "name": "Vegetable oil",
+      "category": "fat_oil",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "vermicelli",
+      "name": "Wheat vermicelli",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "wakame",
+      "name": "Wakame (seaweed)",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "water",
+      "name": "Water",
+      "category": "liquid",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "white-fish",
+      "name": "Firm white fish (corvina or sea bass)",
+      "category": "seafood",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "fish"
+    },
+    {
+      "ingredient_id": "white-onion",
+      "name": "White onion",
+      "category": "vegetable",
+      "animal_product": "none"
+    },
+    {
+      "ingredient_id": "white-wine",
+      "name": "Dry white wine",
+      "category": "liquid",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true
+    },
+    {
+      "ingredient_id": "yogurt",
+      "name": "Plain yogurt",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy"
+    },
+    {
+      "ingredient_id": "yuzu",
+      "name": "Yuzu",
+      "category": "fruit",
+      "animal_product": "none",
+      "peak_months": [
+        11,
+        12
+      ]
+    }
+  ]
+}

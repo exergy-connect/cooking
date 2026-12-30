@@ -1,0 +1,1255 @@
+{
+  "recipe": [
+    {
+      "recipe_id": "mole-poblano",
+      "name": "Mole poblano",
+      "native_names": [
+        "mole poblano (Spanish)",
+        "mōlli (Nahuatl, 'sauce')"
+      ],
+      "cuisine_id": "mexican",
+      "summary": "Turkey in a dark, complex sauce of several dried chilies, nuts, seeds, spices, dried fruit and chocolate.",
+      "origin": {
+        "place": "Puebla, Mexico (Oaxaca also claims mole)",
+        "year_precision": "legend",
+        "note": "Wikipedia tells a colonial-era legend of the nuns of the Convent of Santa Clara in Puebla cooking a turkey in sauce for a visiting archbishop; NPR places the legend in the late 17th century at the Convent of Santa Rosa. Wikipedia says there is not enough evidence for a definite answer, and roots are traced both to pre-Columbian chili sauces and to medieval Spanish nut-thickened sauces.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 8,
+        "portion_g": 400,
+        "portion_note": "one turkey piece with sauce, rice and tortillas",
+        "prep_minutes": 60,
+        "cook_minutes": 150,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "wedding",
+        "family-celebration"
+      ],
+      "diets": [
+        "dairy_free",
+        "egg_free",
+        "shellfish_free",
+        "soy_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "toast",
+        "fry",
+        "blend",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "turkey",
+          "unit": "kg",
+          "quantity": 2,
+          "preparation": "in pieces, or chicken"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "ancho-chili",
+          "unit": "piece",
+          "quantity": 4,
+          "preparation": "dried, seeded"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "mulato-chili",
+          "unit": "piece",
+          "quantity": 4,
+          "preparation": "dried, seeded"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "pasilla-chili",
+          "unit": "piece",
+          "quantity": 4,
+          "preparation": "dried, seeded"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "chipotle-chili",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "dried"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "lard",
+          "unit": "g",
+          "quantity": 60
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "tomato",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "tomatillo",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "sliced"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 4
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "almond",
+          "unit": "g",
+          "quantity": 40
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "peanut",
+          "unit": "g",
+          "quantity": 30
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "sesame-seed",
+          "unit": "g",
+          "quantity": 40,
+          "preparation": "plus extra to garnish"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "raisin",
+          "unit": "g",
+          "quantity": 40
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "corn-tortilla",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "stale"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "bread",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "slice, stale"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "stick"
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "clove",
+          "unit": "piece",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 19
+          },
+          "ingredient_id": "aniseed",
+          "unit": "tsp",
+          "quantity": 0.5
+        },
+        {
+          "line_key": {
+            "position": 20
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "preparation": "whole"
+        },
+        {
+          "line_key": {
+            "position": 21
+          },
+          "ingredient_id": "cumin",
+          "unit": "tsp",
+          "quantity": 0.25,
+          "preparation": "seeds"
+        },
+        {
+          "line_key": {
+            "position": 22
+          },
+          "ingredient_id": "mexican-chocolate",
+          "unit": "g",
+          "quantity": 60
+        },
+        {
+          "line_key": {
+            "position": 23
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "l",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 24
+          },
+          "ingredient_id": "sugar",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 25
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Simmer the turkey in salted water until tender, keeping the broth.",
+          "minutes": 60
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Toast the chilies briefly in a dry pan, soak in hot water for 20 minutes and drain.",
+          "minutes": 25
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "In the lard, fry in turn the nuts, sesame, raisins, tortilla, bread, spices, onion and garlic; char the tomatoes and tomatillos.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Blend everything with the chilies and some broth to a smooth paste, sieving if needed.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Fry the paste in a little lard, stirring, until it darkens; add the chocolate, sugar and broth and simmer to a coating sauce.",
+          "minutes": 40
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Add the turkey and heat through. Serve sprinkled with sesame seeds.",
+          "minutes": 10
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "nut_free"
+          },
+          "note": "Replace the almonds and peanuts with extra sesame and pumpkin seeds."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Leave out the bread and use two tortillas."
+        },
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Most Mexican table chocolate has no milk, but some brands do; check the label."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "zinfandel"
+          },
+          "basis": "complement",
+          "rationale": "Ripe, spicy Zinfandel stands up to chili and chocolate."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "gewurztraminer"
+          },
+          "basis": "contrast",
+          "rationale": "A rich, aromatic white contrasts with the dark sauce."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Horchata (rice and cinnamon drink)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mole_Poblano.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Mole_Poblano.jpg",
+          "author": "Melissa Doroquez",
+          "license": "CC BY-SA 2.0",
+          "caption": "Chicken in mole poblano with sesame, rice and plantain.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-mole",
+        "npr-mole",
+        "sahagun-general-history"
+      ]
+    },
+    {
+      "recipe_id": "guacamole",
+      "name": "Guacamole",
+      "native_names": [
+        "āhuacamōlli (Classical Nahuatl, 'avocado sauce')"
+      ],
+      "cuisine_id": "mexican",
+      "summary": "Ripe avocado mashed with lime, onion, chili, cilantro and salt.",
+      "origin": {
+        "place": "Mexico",
+        "year": 1697,
+        "year_precision": "exact",
+        "note": "William Dampier's A New Voyage Round the World (1697) describes a native Central American mix of avocado, sugar and lime juice, called by Wikipedia the first known guacamole-like recipe. Avocado itself was domesticated in Mesoamerica much earlier.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "first_record": "dampier-new-voyage",
+      "serving": {
+        "servings": 4,
+        "portion_g": 120,
+        "portion_note": "one small bowl as a dip, with tortilla chips",
+        "prep_minutes": 10,
+        "cook_minutes": 0,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "sauce",
+        "snack"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "mexican-independence-day",
+        "picnic"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "mash"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "avocado",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "ripe"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "lime",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "juice"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "white-onion",
+          "unit": "g",
+          "quantity": 40,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "serrano-chili",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "tomato",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "seeded and diced",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Grind the onion, chili, half the coriander and a pinch of salt to a paste in a molcajete (or mash with a fork).",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Add the avocado and mash, leaving some texture.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Stir in the lime juice, tomato and remaining coriander; taste for salt and serve at once.",
+          "minutes": 2
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "sauvignon-blanc"
+          },
+          "basis": "complement",
+          "rationale": "Grassy, zesty Sauvignon Blanc echoes lime and cilantro."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Agua fresca de limón"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Guacamole_IMGP1289.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1289.jpg",
+          "author": "Nikodem Nijaki",
+          "license": "CC BY-SA 3.0",
+          "caption": "Guacamole.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-guacamole",
+        "dampier-new-voyage"
+      ]
+    },
+    {
+      "recipe_id": "tamales-rojos",
+      "name": "Tamales rojos (pork tamales in red chile)",
+      "native_names": [
+        "tamales (Spanish)",
+        "tamalli (Nahuatl)"
+      ],
+      "cuisine_id": "mexican",
+      "summary": "Corn masa beaten with lard, filled with pork in red chile sauce, wrapped in corn husks and steamed.",
+      "origin": {
+        "place": "Mesoamerica",
+        "year": -8000,
+        "year_precision": "approximate",
+        "note": "Wikipedia says tamales began in Mesoamerica 'as early as 8000 to 5000 BC' without citing a source; firmer evidence is the San Bartolo mural of about AD 100. Sahagún's Florentine Codex records tamales sold in Aztec markets.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "sahagun-general-history",
+      "serving": {
+        "servings": 8,
+        "portion_g": 300,
+        "portion_note": "three tamales",
+        "prep_minutes": 90,
+        "cook_minutes": 210,
+        "difficulty": "hard"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "christmas",
+        "dia-de-la-candelaria"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "simmer",
+        "beat",
+        "steam"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "pork-shoulder",
+          "unit": "g",
+          "quantity": 800,
+          "preparation": "in large chunks",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "guajillo-chili",
+          "unit": "piece",
+          "quantity": 6,
+          "preparation": "dried, seeded",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "ancho-chili",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "dried, seeded",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 3,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "cumin",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "preparation": "ground",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "mexican-oregano",
+          "unit": "tsp",
+          "quantity": 1,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "masa-harina",
+          "unit": "g",
+          "quantity": 500,
+          "group": "masa"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "lard",
+          "unit": "g",
+          "quantity": 200,
+          "preparation": "soft",
+          "group": "masa"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "baking-powder",
+          "unit": "tsp",
+          "quantity": 1,
+          "group": "masa"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "ml",
+          "quantity": 500,
+          "preparation": "warm",
+          "group": "masa"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "corn-husk",
+          "unit": "piece",
+          "quantity": 30,
+          "preparation": "soaked in hot water"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Simmer the pork in salted water until it shreds easily; keep the broth.",
+          "minutes": 120
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Soak the chilies in hot water, blend with garlic, cumin, oregano and broth, then simmer with the shredded pork until thick.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Beat the lard until fluffy, then beat in the masa harina, baking powder, salt and warm stock until a spoonful floats in water.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Spread masa on each softened husk, add a spoonful of filling, fold and stand upright in a steamer.",
+          "minutes": 45
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Steam until the masa pulls away cleanly from the husk.",
+          "minutes": 75
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Use chicken in the filling and vegetable shortening in the masa."
+        },
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Fill with beans, squash or rajas (roasted chili strips), use vegetable shortening and vegetable stock."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "zinfandel"
+          },
+          "basis": "complement",
+          "rationale": "Its ripe fruit suits the red chile pork."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "complement",
+          "rationale": "A chilled rosé tempers the heat."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Champurrado (chocolate corn drink)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tamale_Oaxaque%C3%B1o.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tamale_Oaxaque%C3%B1o.jpg",
+          "author": "Nsaum75",
+          "license": "CC BY-SA 3.0",
+          "caption": "Two Oaxacan tamales, one still in its banana leaf (a mole negro variety, not tamales rojos).",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-tamale",
+        "mexiconewsdaily-candelaria",
+        "sahagun-general-history"
+      ]
+    },
+    {
+      "recipe_id": "ceviche",
+      "name": "Ceviche (Peruvian)",
+      "native_names": [
+        "cebiche / ceviche (Spanish)"
+      ],
+      "cuisine_id": "peruvian",
+      "summary": "Raw white fish cured briefly in lime juice with red onion, chili and salt, served with sweet potato and corn.",
+      "origin": {
+        "place": "Pacific coast of Latin America, with Peru as the main claimant",
+        "year": 1820,
+        "year_precision": "exact",
+        "note": "The word is first recorded in the 1820 Peruvian patriotic song La Chicha. Archaeology suggests older practices of eating raw fish with chili and salt on the Peruvian coast; other theories point to Ecuador or Spanish escabeche. Limes and onions came with the Spanish in the 16th century.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "la-chicha-song",
+      "serving": {
+        "servings": 4,
+        "portion_g": 250,
+        "portion_note": "one plate with sweet potato and corn",
+        "prep_minutes": 25,
+        "cook_minutes": 40,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "starter",
+        "main"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "occasions": [
+        "dia-del-ceviche"
+      ],
+      "diets": [
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "cure"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "white-fish",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "very fresh corvina or sea bass, in 2 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "lime",
+          "unit": "piece",
+          "quantity": 12,
+          "preparation": "juiced (about 250 ml)"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "red-onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "very thinly sliced, rinsed"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "aji-limo",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "finely chopped, or habanero"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 1,
+          "preparation": "grated"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "sweet-potato",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "boiled and sliced",
+          "group": "to serve"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "corn-cob",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "boiled, cut into rounds",
+          "group": "to serve"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Boil the sweet potato and corn and let cool.",
+          "minutes": 40
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Season the fish with salt, garlic and chili.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Pour over the lime juice and toss for two minutes, until the outside turns opaque.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the onion and coriander and serve at once with sweet potato and corn; the juice (leche de tigre) can be drunk from a glass.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Hearts of palm or mushrooms in the same marinade make a plant-based version."
+        },
+        {
+          "note_key": {
+            "diet_id": "pescatarian"
+          },
+          "note": "Use only very fresh fish meant to be eaten raw; lime juice does not kill parasites the way cooking or freezing does."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "albarino"
+          },
+          "basis": "complement",
+          "rationale": "High acidity and saline freshness match lime and raw fish."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "sauvignon-blanc"
+          },
+          "basis": "complement",
+          "rationale": "Zesty and herbal, good with chili and coriander."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Chicha morada (purple corn drink)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Ceviche_peruano.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ceviche_peruano.jpg",
+          "author": "MiguelAlanCS",
+          "license": "CC BY-SA 4.0",
+          "caption": "Peruvian ceviche with red onion, choclo corn and sweet potato.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-ceviche"
+      ]
+    },
+    {
+      "recipe_id": "pumpkin-pie",
+      "name": "Pumpkin pie",
+      "cuisine_id": "american",
+      "summary": "Spiced custard of pumpkin, eggs and evaporated milk baked in a shortcrust shell, served after Thanksgiving dinner.",
+      "origin": {
+        "place": "England (early form); United States (custard pie)",
+        "year": 1670,
+        "year_precision": "exact",
+        "note": "Wikipedia names Hannah Woolley's The Queen-like Closet (1670) and The Gentlewoman's Companion (1673) as the earliest cookbooks with pumpkin pie: fried pumpkin slices baked in a crust with butter, sugar and raisins. The custard-style pie was first published in Amelia Simmons's American Cookery (1796).",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "first_record": "woolley-queen-like-closet",
+      "serving": {
+        "servings": 8,
+        "portion_g": 140,
+        "portion_note": "one slice, 1/8 of a 23 cm pie",
+        "prep_minutes": 30,
+        "cook_minutes": 70,
+        "rest_minutes": 150,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "dessert"
+      ],
+      "seasons": [
+        "autumn"
+      ],
+      "occasions": [
+        "thanksgiving"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 175,
+          "group": "pastry"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 90,
+          "preparation": "cold, diced",
+          "group": "pastry"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "salt",
+          "unit": "pinch",
+          "quantity": 1,
+          "group": "pastry"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "water",
+          "unit": "tbsp",
+          "quantity": 3,
+          "preparation": "ice-cold",
+          "group": "pastry"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "pumpkin-puree",
+          "unit": "g",
+          "quantity": 425,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "evaporated-milk",
+          "unit": "ml",
+          "quantity": 350,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "brown-sugar",
+          "unit": "g",
+          "quantity": 150,
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "ginger",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "preparation": "ground",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "nutmeg",
+          "unit": "tsp",
+          "quantity": 0.25,
+          "preparation": "grated",
+          "group": "filling"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "clove",
+          "unit": "pinch",
+          "quantity": 1,
+          "preparation": "ground",
+          "group": "filling"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Rub the butter into the flour and salt, bind with ice water, wrap and chill for 30 minutes.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Roll out to line a 23 cm pie dish and blind bake at 200 °C for 15 minutes.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Whisk the pumpkin, evaporated milk, eggs, sugar and spices until smooth.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Pour into the shell and bake at 180 °C until the edges are set and the centre still wobbles slightly.",
+          "minutes": 50
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Cool completely, at least two hours, before slicing.",
+          "minutes": 120
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Use coconut milk for the evaporated milk and a dairy-free fat in the pastry."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use a gluten-free pastry, or bake the filling as a crustless custard."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "tawny-port"
+          },
+          "basis": "complement",
+          "rationale": "Nutty, caramel notes suit the spice and pumpkin."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "sauternes"
+          },
+          "basis": "contrast",
+          "rationale": "Honeyed sweetness with bright acidity lifts the custard."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Hot spiced apple cider (non-alcoholic)"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Pumpkin-Pie-Whole-Slice.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Whole-Slice.jpg",
+          "author": "Evan-Amos",
+          "license": "CC BY-SA 3.0",
+          "caption": "A whole pumpkin pie with one slice cut out.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-pumpkin-pie",
+        "wikipedia-hannah-woolley",
+        "woolley-queen-like-closet",
+        "simmons-american-cookery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "recipe": [
+    {
+      "recipe_id": "tuhu",
+      "name": "Tuh'u (Babylonian lamb and beet stew)",
+      "cuisine_id": "old-babylonian",
+      "summary": "A lamb stew with beer, beet, leek and fresh herbs, from one of the oldest surviving written recipe collections.",
+      "origin": {
+        "place": "Southern Mesopotamia (Old Babylonian period; exact provenance unknown)",
+        "year": -1730,
+        "year_precision": "approximate",
+        "note": "Recorded on tablet YBC 4644 in the Yale Babylonian Collection, an Old Babylonian tablet of 25 stew recipes; Wikipedia dates three of the culinary tablets to about 1730 BCE. Ingredient identifications (e.g. 'red(?) beet', kurrat) follow the translation quoted on Wikipedia and remain uncertain.",
+        "disputed": false,
+        "historic_reconstruction": true
+      },
+      "first_record": "ybc-4644",
+      "serving": {
+        "servings": 4,
+        "portion_g": 400,
+        "portion_note": "one bowl of stew with its broth",
+        "prep_minutes": 25,
+        "cook_minutes": 90,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "diets": [
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "sear",
+        "stew"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "lamb-leg",
+          "unit": "g",
+          "quantity": 700,
+          "preparation": "cut into 3 cm pieces"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "lamb-fat",
+          "unit": "g",
+          "quantity": 30,
+          "preparation": "or olive oil"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "water",
+          "unit": "l",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "beer",
+          "unit": "ml",
+          "quantity": 250,
+          "preparation": "a cloudy wheat or barley beer"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "shallot",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "cumin",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "beetroot",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "peeled and diced"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "arugula",
+          "unit": "g",
+          "quantity": 40,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "coriander-leaf",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "leek",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "white part, finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 4,
+          "preparation": "crushed"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "coriander-seed",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground",
+          "group": "to finish"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "leek",
+          "unit": "to_taste",
+          "preparation": "green tops, finely sliced, in place of kurrat",
+          "group": "to finish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Heat the fat in a heavy pot and sear the lamb on all sides.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Add the water, salt, beer, onion, shallot, cumin and beet, and bring to a simmer.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Simmer gently, partly covered, until the lamb is tender.",
+          "minutes": 60
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Mash the leek and garlic together, stir them in with the arugula and fresh coriander, and simmer a few minutes more.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Serve sprinkled with ground coriander seed and the sliced leek greens (the tablet's kurrat, an Egyptian leek).",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use a gluten-free beer, or replace the beer with extra stock and a spoon of cider vinegar."
+        },
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Replace the beer with stock; the alcohol does not fully cook off in a gentle simmer."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "cotes-du-rhone"
+          },
+          "basis": "complement",
+          "rationale": "A soft, spicy Grenache blend matches the earthy beet and the long-cooked lamb."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Cold roasted barley tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/YBC04644_o_KW.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:YBC04644_o_KW.jpg",
+          "author": "Kwag1980",
+          "license": "CC BY-SA 4.0",
+          "caption": "Tablet YBC 4644, the Old Babylonian clay tablet that records the tuh'u recipe, Yale Babylonian Collection.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-yale-culinary-tablets",
+        "bas-babylonian-unwinding-stew",
+        "ybc-4644"
+      ]
+    },
+    {
+      "recipe_id": "libum",
+      "name": "Libum (Roman cheese cake)",
+      "native_names": [
+        "libum (Latin)"
+      ],
+      "cuisine_id": "ancient-roman",
+      "summary": "A small baked cake of fresh cheese, flour and egg, baked on bay leaves and offered to the household gods.",
+      "origin": {
+        "place": "Ancient Rome",
+        "year": -160,
+        "year_precision": "approximate",
+        "note": "Cato the Elder's De agri cultura (c. 160 BCE) holds the only recipe for libum that survives from antiquity, though the word appears earlier in Ennius's Annales. Cato's recipe has no honey; scholars debate whether honey was meant, since it was the usual sweetener for libum.",
+        "disputed": true,
+        "historic_reconstruction": true
+      },
+      "first_record": "cato-de-agri-cultura",
+      "serving": {
+        "servings": 4,
+        "portion_g": 170,
+        "portion_note": "one small cake",
+        "prep_minutes": 15,
+        "cook_minutes": 40,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "bread",
+        "dessert"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "roman-offering"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "ricotta",
+          "unit": "g",
+          "quantity": 450,
+          "preparation": "drained, or fresh curd cheese"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 225,
+          "preparation": "plain wheat flour"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "beaten"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "bay-leaf",
+          "unit": "piece",
+          "quantity": 8,
+          "preparation": "fresh"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "honey",
+          "unit": "tbsp",
+          "quantity": 4,
+          "preparation": "warmed, to pour over",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Heat the oven to 200 °C.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Mash the cheese smooth, then work in the flour and the egg to a soft dough.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Divide into four, shape into round loaves and set each on two bay leaves on a baking tray.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Bake until golden and firm, about 35 to 40 minutes.",
+          "minutes": 40
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Serve warm, plain as Cato gives it, or with warm honey poured over."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegetarian"
+          },
+          "note": "Traditional ricotta is made without animal rennet, but some fresh cheeses use it; check the label."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "A gluten-free flour blend works; the cakes will be more crumbly."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "moscato-dasti"
+          },
+          "basis": "contrast",
+          "rationale": "A light, sweet sparkling Moscato lifts the plain cheese cake, especially with honey."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Warm milk with honey",
+        "Grape juice diluted with water"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Libum_%2831575704592%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Libum_(31575704592).jpg",
+          "author": "Carole Raddato",
+          "license": "CC BY-SA 2.0",
+          "caption": "Golden, cross-scored libum cakes glazed with honey on a terracotta plate.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-libum",
+        "cato-de-agri-cultura"
+      ]
+    },
+    {
+      "recipe_id": "blank-maunger",
+      "name": "Blancmange (medieval blank maunger)",
+      "native_names": [
+        "blank maunger (Middle English)",
+        "blanc-manger (French)"
+      ],
+      "cuisine_id": "medieval-english",
+      "summary": "A white dish of shredded capon and rice simmered in almond milk with sugar, garnished with fried almonds and anise comfits.",
+      "origin": {
+        "place": "Medieval Europe (France and England), developed from the older Middle Eastern muhallebi",
+        "year": 1244,
+        "year_precision": "approximate",
+        "note": "The oldest known recipe is in the Danish cookbook of Henrik Harpestræng (died 1244). This version follows recipe XXXVI 'Blank Maunger' of The Forme of Cury, compiled about 1390 by the master cooks of Richard II. An Arab origin through rice and almonds is the long-held view, but the route has not been reconstructed.",
+        "disputed": true,
+        "historic_reconstruction": true
+      },
+      "first_record": "forme-of-cury",
+      "serving": {
+        "servings": 6,
+        "portion_g": 250,
+        "portion_note": "one bowl",
+        "prep_minutes": 30,
+        "cook_minutes": 60,
+        "rest_minutes": 60,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "medieval-feast"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "poach",
+        "simmer"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken-breast",
+          "unit": "g",
+          "quantity": 500,
+          "preparation": "or a capon, poached and finely shredded"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "l",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "almond",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "blanched"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "rice",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "short-grain"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "lard",
+          "unit": "g",
+          "quantity": 20,
+          "preparation": "the recipe's 'white grease'"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "sugar",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "almond",
+          "unit": "g",
+          "quantity": 30,
+          "preparation": "blanched, fried in a little lard",
+          "group": "garnish"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "aniseed",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "sugar-coated anise comfits if you can find them",
+          "group": "garnish",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Poach the chicken in the stock until cooked, then lift out and shred it as finely as possible.",
+          "minutes": 30
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Grind the blanched almonds, pour over 600 ml of the hot stock, leave for an hour, then strain through a cloth to make almond milk.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Cook the rice in the almond milk over low heat, stirring, until soft and thick.",
+          "minutes": 25
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Stir in the shredded chicken, lard, sugar and salt, and cook until very thick.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Serve in bowls topped with fried almonds and anise comfits.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Use butter or a neutral oil in place of lard."
+        },
+        {
+          "note_key": {
+            "diet_id": "pescatarian"
+          },
+          "note": "Medieval cooks made a fast-day version with almond milk and fish in place of capon."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "chablis"
+          },
+          "basis": "complement",
+          "rationale": "Unoaked Chardonnay is delicate enough for the mild, creamy almond and chicken."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Elderflower cordial with still water"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Blanc-manger_on_glass_platter.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Blanc-manger_on_glass_platter.jpg",
+          "author": "SKopp",
+          "license": "CC BY-SA 3.0",
+          "caption": "A modern French almond blanc-manger on a glass platter; the medieval dish was a savoury capon and rice version.",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-blancmange",
+        "forme-of-cury",
+        "cooksinfo-blancmange",
+        "harpestraeng-cookbook"
+      ]
+    }
+  ]
+}

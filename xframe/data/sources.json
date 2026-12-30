@@ -1,0 +1,879 @@
+{
+  "source": [
+    {
+      "source_id": "wikipedia-yale-culinary-tablets",
+      "title": "Yale culinary tablets (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Yale_culinary_tablets",
+        "accessed": "2026-12-30"
+      },
+      "verified": true,
+      "note": "Date (c. 1730 BCE), tablet number and the translated ingredient list for the tuh'u stew."
+    },
+    {
+      "source_id": "bas-babylonian-unwinding-stew",
+      "title": "Babylonian Unwinding Stew",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Biblical Archaeology Society"
+      },
+      "link": {
+        "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/babylonian-unwinding-stew/",
+        "accessed": "2026-12-30"
+      },
+      "note": "Confirms tablet YBC 4644 and Jean Bottéro's identification of the tablets as culinary."
+    },
+    {
+      "source_id": "ybc-4644",
+      "title": "YBC 4644 (Yale Babylonian Collection culinary tablet)",
+      "kind": "artifact",
+      "verified": false,
+      "published": {
+        "author": "Unknown Old Babylonian scribe; studied by Mary Inda Hussey, translated by Jean Bottéro",
+        "year": -1730,
+        "year_precision": "approximate"
+      },
+      "note": "Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-libum",
+      "title": "Libum (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Libum",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "cato-de-agri-cultura",
+      "title": "De agri cultura",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Cato the Elder",
+        "year": -160,
+        "year_precision": "approximate"
+      },
+      "note": "Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-blancmange",
+      "title": "Blancmange (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Blancmange",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "forme-of-cury",
+      "title": "The Forme of Cury (recipe XXXVI, 'Blank Maunger')",
+      "kind": "historic_text",
+      "verified": true,
+      "published": {
+        "author": "Master cooks of King Richard II; edited by Samuel Pegge, 1780",
+        "year": 1390,
+        "year_precision": "approximate"
+      },
+      "link": {
+        "url": "https://www.gutenberg.org/cache/epub/8102/pg8102.html",
+        "accessed": "2026-12-30"
+      },
+      "note": "Project Gutenberg edition, read for the Blank Maunger recipe."
+    },
+    {
+      "source_id": "cooksinfo-blancmange",
+      "title": "Blancmange",
+      "kind": "website",
+      "verified": true,
+      "published": {
+        "author": "CooksInfo"
+      },
+      "link": {
+        "url": "https://www.cooksinfo.com/blancmange",
+        "accessed": "2026-12-30"
+      },
+      "note": "Medieval manuscript versions and the debate over the route from Arabic dishes."
+    },
+    {
+      "source_id": "harpestraeng-cookbook",
+      "title": "Danish cookbook of Henrik Harpestræng",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Henrik Harpestræng",
+        "year": 1244,
+        "year_precision": "approximate"
+      },
+      "note": "Holds the oldest known blancmange recipe; the author died in 1244. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-risotto",
+      "title": "Risotto (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Risotto",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "italy-magazine-risotto-milanese",
+      "title": "History of Risotto alla Milanese",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Italy Magazine"
+      },
+      "link": {
+        "url": "https://italymagazine.com/news/history-risotto-alla-milanese",
+        "accessed": "2026-12-30"
+      },
+      "note": "The 1574 legend, the 1809 first recipe and the 1929 naming by Felice Luraschi."
+    },
+    {
+      "source_id": "google-arts-risotto-milanese",
+      "title": "Risotto alla milanese (story)",
+      "kind": "website",
+      "verified": true,
+      "published": {
+        "author": "Google Arts & Culture"
+      },
+      "link": {
+        "url": "https://artsandculture.google.com/story/vAUxhRe9GVJFKA",
+        "accessed": "2026-12-30"
+      },
+      "note": "The 1574 wedding legend."
+    },
+    {
+      "source_id": "wikipedia-carbonara",
+      "title": "Carbonara (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Carbonara",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "bronte-vittles-and-vice",
+      "title": "Vittles and Vice",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Patricia Bronté",
+        "year": 1952,
+        "year_precision": "exact"
+      },
+      "note": "First published carbonara recipe (Chicago). Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-beef-bourguignon",
+      "title": "Beef bourguignon (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Beef_bourguignon",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "larousse-grand-dictionnaire",
+      "title": "Grand dictionnaire universel du XIXe siècle, vol. 2",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Pierre Larousse",
+        "year": 1867,
+        "year_precision": "exact"
+      },
+      "note": "First documentation of bœuf bourguignon. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-ratatouille",
+      "title": "Ratatouille (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Ratatouille",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-paella",
+      "title": "Paella (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Paella",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-gazpacho",
+      "title": "Gazpacho (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Gazpacho",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-moussaka",
+      "title": "Moussaka (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Moussaka",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "natgeo-moussaka",
+      "title": "Everything you need to know about moussaka",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "National Geographic"
+      },
+      "link": {
+        "url": "https://www.nationalgeographic.com/travel/article/everything-you-need-to-know-about-moussaka-classic-greek-dish",
+        "accessed": "2026-12-30"
+      },
+      "note": "Kitab al-Tabikh precursor and views on Turkish origins."
+    },
+    {
+      "source_id": "tselementes-cookery-guide",
+      "title": "Odigos Mageirikis (Cookery Guide)",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Nikolaos Tselementes",
+        "year": 1930,
+        "year_precision": "approximate"
+      },
+      "note": "Gives the modern layered moussaka with béchamel; year as given in a Wikipedia reference. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-christmas-pudding",
+      "title": "Christmas pudding (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Christmas_pudding",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "kettilby-receipts",
+      "title": "A Collection of above Three Hundred Receipts in Cookery, Physick and Surgery",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Mary Kettilby",
+        "year": 1714,
+        "year_precision": "exact"
+      },
+      "note": "One of the earliest plum pudding recipes. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "acton-modern-cookery",
+      "title": "Modern Cookery for Private Families",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Eliza Acton",
+        "year": 1845,
+        "year_precision": "exact"
+      },
+      "note": "First to use the name Christmas Pudding. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-latke",
+      "title": "Latke (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Latke",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "myjewishlearning-latkes",
+      "title": "The Real History of Potato Latkes Will Surprise You",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "My Jewish Learning (The Nosher)"
+      },
+      "link": {
+        "url": "https://www.myjewishlearning.com/the-nosher/the-real-history-of-potato-latkes-will-surprise-you/",
+        "accessed": "2026-12-30"
+      },
+      "note": "The 1322 poem as the earliest mention of fried levivot at Hanukkah; cheese latkes before potato."
+    },
+    {
+      "source_id": "kalonymus-hanukkah-poem",
+      "title": "Hanukkah poem",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Kalonymus ben Kalonymus",
+        "year": 1322,
+        "year_precision": "exact"
+      },
+      "note": "Title not given in the source read. Cited through My Jewish Learning; not read."
+    },
+    {
+      "source_id": "wikipedia-tagine",
+      "title": "Tagine (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Tagine",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "gadventures-tagine",
+      "title": "Origins of the food we love: Moroccan tagine",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "G Adventures"
+      },
+      "link": {
+        "url": "https://www.gadventures.com/blog/origins-food-we-love-moroccan-tagine/",
+        "accessed": "2026-12-30"
+      },
+      "note": "Late-8th-century dating via Snodgrass's Encyclopedia of Kitchen History; Ghillie Basan on the chicken, lemon and olive tagine."
+    },
+    {
+      "source_id": "wikipedia-harira",
+      "title": "Harira (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Harira",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "natgeo-harira-ramadan",
+      "title": "To Break the Ramadan Fast in Morocco, Start With Soup",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Jeff Koehler, National Geographic",
+        "year": 2015,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup",
+        "accessed": "2026-12-30"
+      },
+      "note": "Harira at iftar, weddings and gatherings."
+    },
+    {
+      "source_id": "wikipedia-wat",
+      "title": "Doro wat (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Doro_wat",
+        "accessed": "2026-12-30"
+      },
+      "verified": true,
+      "note": "The address redirects to the article 'Wat (food)'."
+    },
+    {
+      "source_id": "tastingtable-doro-wat",
+      "title": "Hard-Boiled Eggs Are A Key Ingredient In The National Dish Of Ethiopia",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Tasting Table"
+      },
+      "link": {
+        "url": "https://tastingtable.com/1312903/hard-boiled-eggs-key-ingredient-national-dish-ethiopia",
+        "accessed": "2026-12-30"
+      },
+      "note": "Amhara origin; holidays and large family events."
+    },
+    {
+      "source_id": "wikipedia-chana-masala",
+      "title": "Chana masala (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Chana_masala",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "betterindia-chole-bhature",
+      "title": "How Chole Bhature Travelled Through History & Made India Fall in Love",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Krystelle Dsouza, The Better India",
+        "year": 2022,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://www.thebetterindia.com/295271/origin-of-chole-bhature-in-india-partition-food-history/",
+        "accessed": "2026-12-30"
+      },
+      "note": "Chole bhature in Delhi after the 1947 Partition, with competing accounts."
+    },
+    {
+      "source_id": "wikipedia-butter-chicken",
+      "title": "Butter chicken (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-hummus",
+      "title": "Hummus (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Hummus",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "kitab-al-wuslah",
+      "title": "Kitab al-Wuslah ila l-habib",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "attributed to Ibn al-Adim of Aleppo",
+        "year": 1200,
+        "year_precision": "century"
+      },
+      "note": "13th-century cookbook with the earliest chickpea, sesame and lemon dish. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-jollof-rice",
+      "title": "Jollof rice (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Jollof_rice",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-mapo-tofu",
+      "title": "Mapo tofu (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Mapo_tofu",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-jiaozi",
+      "title": "Jiaozi (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Jiaozi",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "guangya",
+      "title": "Guangya",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Zhang Yi",
+        "year": 220,
+        "year_precision": "approximate"
+      },
+      "note": "Three Kingdoms dictionary (AD 220–280) that mentions jiaozi. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-miso-soup",
+      "title": "Miso soup (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Miso_soup",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "jetro-miso",
+      "title": "MISO - UMAMI 101",
+      "kind": "website",
+      "verified": true,
+      "published": {
+        "author": "JETRO (Japan External Trade Organization)"
+      },
+      "link": {
+        "url": "https://japan-food.jetro.go.jp/odan/us/miso/",
+        "accessed": "2026-12-30"
+      },
+      "note": "Miso's arrival in Japan in the Kamakura era; seasonal versions of the soup."
+    },
+    {
+      "source_id": "wikipedia-zoni",
+      "title": "Z%C5%8Dni (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Z%C5%8Dni",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-bibimbap",
+      "title": "Bibimbap (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Bibimbap",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "gijae-historical-notes",
+      "title": "Historical Notes of Gijae",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Bak Dongnyang",
+        "year": 1590,
+        "year_precision": "approximate"
+      },
+      "note": "First known use of the name hondon-ban. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "siuijeonseo",
+      "title": "Siuijeonseo",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Anonymous",
+        "year": 1800,
+        "year_precision": "century"
+      },
+      "note": "Late-19th-century cookbook with the first known bibimbap recipe. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-tteokguk",
+      "title": "Tteokguk (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Tteokguk",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "dongguksesigi",
+      "title": "Dongguksesigi",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Unknown",
+        "year": 1800,
+        "year_precision": "century"
+      },
+      "note": "19th-century book of customs that mentions tteokguk. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-pad-thai",
+      "title": "Pad thai (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Pad_thai",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-pho",
+      "title": "Pho (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Pho",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "morphy-recipes-of-all-nations",
+      "title": "Recipes of All Nations",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Countess Morphy",
+        "year": 1935,
+        "year_precision": "exact"
+      },
+      "note": "Possibly the earliest English-language mention of phở. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-mole",
+      "title": "Mole (sauce) (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Mole_(sauce)",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "npr-mole",
+      "title": "Mexican Mole Has Many Flavors, Many Mothers",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "NPR, The Salt",
+        "year": 2013,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://www.npr.org/sections/thesalt/2013/01/18/165494749/mexican-mole-has-many-flavors-many-mothers",
+        "accessed": "2026-12-30"
+      },
+      "note": "The convent legend in the late 17th century, and pre-Columbian and Spanish roots."
+    },
+    {
+      "source_id": "sahagun-general-history",
+      "title": "General History of the Things of New Spain (Florentine Codex)",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Bernardino de Sahagún"
+      },
+      "note": "Describes mollis and tamales sold in Aztec markets; the articles read give no date for it. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-guacamole",
+      "title": "Guacamole (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Guacamole",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "dampier-new-voyage",
+      "title": "A New Voyage Round the World",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "William Dampier",
+        "year": 1697,
+        "year_precision": "exact"
+      },
+      "note": "Describes an avocado, sugar and lime mixture, the first known guacamole-like recipe. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-tamale",
+      "title": "Tamale (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Tamale",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "mexiconewsdaily-candelaria",
+      "title": "Tamales and dressing baby Jesus: Mexican La Candelaria traditions",
+      "kind": "article",
+      "verified": true,
+      "published": {
+        "author": "Mexico News Daily",
+        "year": 2023,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://mexiconewsdaily.com/culture/tamales-baby-jesus-mexico-candelaria-traditions/",
+        "accessed": "2026-12-30"
+      },
+      "note": "Tamales on Día de la Candelaria, 2 February."
+    },
+    {
+      "source_id": "wikipedia-ceviche",
+      "title": "Ceviche (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Ceviche",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "la-chicha-song",
+      "title": "La Chicha (patriotic song)",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "year": 1820,
+        "year_precision": "exact"
+      },
+      "note": "First written use of the word ceviche. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-pumpkin-pie",
+      "title": "Pumpkin pie (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Pumpkin_pie",
+        "accessed": "2026-12-30"
+      },
+      "verified": true
+    },
+    {
+      "source_id": "wikipedia-hannah-woolley",
+      "title": "Hannah Woolley (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Hannah_Woolley",
+        "accessed": "2026-12-30"
+      },
+      "verified": true,
+      "note": "Dates of The Queen-like Closet (1670) and The Gentlewoman's Companion (1673)."
+    },
+    {
+      "source_id": "woolley-queen-like-closet",
+      "title": "The Queen-like Closet",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Hannah Woolley",
+        "year": 1670,
+        "year_precision": "exact"
+      },
+      "note": "Among the earliest cookbooks with a pumpkin pie ('pumpion pye'). Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "simmons-american-cookery",
+      "title": "American Cookery",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Amelia Simmons",
+        "year": 1796,
+        "year_precision": "exact"
+      },
+      "note": "First published custard-style pumpkin pie. Cited through the Wikipedia article; the text itself was not read for this data."
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "wine_style": [
+    {
+      "wine_style_id": "red-burgundy",
+      "name": "Red Burgundy (Pinot Noir)",
+      "color": "red",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Pinot Noir"
+      ],
+      "regions": [
+        "Burgundy"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Burgundy_wine"
+    },
+    {
+      "wine_style_id": "beaujolais",
+      "name": "Beaujolais (Gamay)",
+      "color": "red",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Gamay"
+      ],
+      "regions": [
+        "Beaujolais"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Beaujolais"
+    },
+    {
+      "wine_style_id": "cotes-du-rhone",
+      "name": "Côtes du Rhône (Grenache blend)",
+      "color": "red",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Grenache",
+        "Syrah",
+        "Mourvèdre"
+      ],
+      "regions": [
+        "Southern Rhône"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC"
+    },
+    {
+      "wine_style_id": "rioja-crianza",
+      "name": "Rioja Crianza (Tempranillo)",
+      "color": "red",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Tempranillo",
+        "Garnacha"
+      ],
+      "regions": [
+        "Rioja"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Rioja_(wine)"
+    },
+    {
+      "wine_style_id": "agiorgitiko",
+      "name": "Agiorgitiko (Nemea)",
+      "color": "red",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Agiorgitiko"
+      ],
+      "regions": [
+        "Nemea"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Agiorgitiko"
+    },
+    {
+      "wine_style_id": "zinfandel",
+      "name": "Zinfandel",
+      "color": "red",
+      "body": "full",
+      "sweetness": "dry",
+      "grapes": [
+        "Zinfandel"
+      ],
+      "regions": [
+        "California"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Zinfandel"
+    },
+    {
+      "wine_style_id": "dry-rose",
+      "name": "Dry rosé",
+      "color": "rose",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Grenache",
+        "Cinsault",
+        "Tempranillo"
+      ],
+      "regions": [
+        "Provence",
+        "Navarra",
+        "Tavel"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ros%C3%A9"
+    },
+    {
+      "wine_style_id": "chablis",
+      "name": "Chablis (unoaked Chardonnay)",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Chardonnay"
+      ],
+      "regions": [
+        "Chablis"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Chablis_wine"
+    },
+    {
+      "wine_style_id": "sauvignon-blanc",
+      "name": "Sauvignon Blanc",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Sauvignon Blanc"
+      ],
+      "regions": [
+        "Loire (Sancerre)",
+        "Marlborough"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Sauvignon_blanc"
+    },
+    {
+      "wine_style_id": "albarino",
+      "name": "Albariño",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Albariño"
+      ],
+      "regions": [
+        "Rías Baixas",
+        "Vinho Verde"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Albari%C3%B1o"
+    },
+    {
+      "wine_style_id": "frascati",
+      "name": "Frascati",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Malvasia",
+        "Trebbiano"
+      ],
+      "regions": [
+        "Lazio"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Frascati_DOC"
+    },
+    {
+      "wine_style_id": "vermentino",
+      "name": "Vermentino",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Vermentino"
+      ],
+      "regions": [
+        "Sardinia",
+        "Liguria",
+        "Tuscany"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Vermentino"
+    },
+    {
+      "wine_style_id": "assyrtiko",
+      "name": "Assyrtiko (Santorini)",
+      "color": "white",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Assyrtiko"
+      ],
+      "regions": [
+        "Santorini"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Assyrtiko"
+    },
+    {
+      "wine_style_id": "gruner-veltliner",
+      "name": "Grüner Veltliner",
+      "color": "white",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Grüner Veltliner"
+      ],
+      "regions": [
+        "Lower Austria"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Gr%C3%BCner_Veltliner"
+    },
+    {
+      "wine_style_id": "off-dry-riesling",
+      "name": "Off-dry Riesling (Kabinett)",
+      "color": "white",
+      "body": "light",
+      "sweetness": "off_dry",
+      "grapes": [
+        "Riesling"
+      ],
+      "regions": [
+        "Mosel",
+        "Rheingau"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Riesling"
+    },
+    {
+      "wine_style_id": "gewurztraminer",
+      "name": "Gewürztraminer",
+      "color": "white",
+      "body": "full",
+      "sweetness": "off_dry",
+      "grapes": [
+        "Gewürztraminer"
+      ],
+      "regions": [
+        "Alsace"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Gew%C3%BCrztraminer"
+    },
+    {
+      "wine_style_id": "champagne",
+      "name": "Champagne and traditional-method sparkling",
+      "color": "sparkling",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Chardonnay",
+        "Pinot Noir",
+        "Pinot Meunier"
+      ],
+      "regions": [
+        "Champagne"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Champagne"
+    },
+    {
+      "wine_style_id": "franciacorta",
+      "name": "Franciacorta",
+      "color": "sparkling",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Chardonnay",
+        "Pinot Noir"
+      ],
+      "regions": [
+        "Lombardy"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Franciacorta_DOCG"
+    },
+    {
+      "wine_style_id": "fino-sherry",
+      "name": "Fino sherry",
+      "color": "fortified",
+      "body": "light",
+      "sweetness": "dry",
+      "grapes": [
+        "Palomino"
+      ],
+      "regions": [
+        "Jerez"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Sherry"
+    },
+    {
+      "wine_style_id": "tawny-port",
+      "name": "Tawny port",
+      "color": "fortified",
+      "body": "full",
+      "sweetness": "sweet",
+      "grapes": [
+        "Touriga Nacional",
+        "Tinta Roriz"
+      ],
+      "regions": [
+        "Douro"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Port_wine"
+    },
+    {
+      "wine_style_id": "sauternes",
+      "name": "Sauternes",
+      "color": "dessert",
+      "body": "full",
+      "sweetness": "sweet",
+      "grapes": [
+        "Sémillon",
+        "Sauvignon Blanc"
+      ],
+      "regions": [
+        "Bordeaux"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Sauternes_wine"
+    },
+    {
+      "wine_style_id": "moscato-dasti",
+      "name": "Moscato d'Asti",
+      "color": "sparkling",
+      "body": "light",
+      "sweetness": "sweet",
+      "grapes": [
+        "Moscato Bianco"
+      ],
+      "regions": [
+        "Piedmont"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Moscato_d%27Asti"
+    }
+  ]
+}

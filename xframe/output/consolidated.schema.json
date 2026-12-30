@@ -1,0 +1,1256 @@
+{
+  "$schema": "https://json-schema.org/draft-2020-12/schema",
+  "title": "Consolidated Data Model",
+  "description": "Consolidated entity schemas from data model files",
+  "$defs": {
+    "cuisine": {
+      "type": "object",
+      "properties": {
+        "cuisine_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'italian' or 'sichuan'."
+        },
+        "name": {
+          "type": "string",
+          "description": "English name, e.g. 'Italian cuisine'."
+        },
+        "world_region": {
+          "type": "string",
+          "description": "Broad world region, for grouping and map views.",
+          "enum": [
+            "africa",
+            "east_asia",
+            "south_asia",
+            "southeast_asia",
+            "middle_east",
+            "europe",
+            "north_america",
+            "latin_america"
+          ]
+        },
+        "parent_cuisine_id": {
+          "type": "string",
+          "description": "Broader cuisine this one belongs to, e.g. 'chinese' for Sichuan. Omit for top-level cuisines.",
+          "x-foreignKeys": [
+            {
+              "entity": "cuisine"
+            }
+          ]
+        },
+        "period": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "integer",
+              "description": "Earliest year covered (negative for BCE).",
+              "minimum": -5000,
+              "maximum": 2099
+            },
+            "to": {
+              "type": "integer",
+              "description": "Latest year covered (negative for BCE).",
+              "minimum": -5000,
+              "maximum": 2099
+            }
+          },
+          "required": [
+            "from"
+          ],
+          "additionalProperties": false,
+          "description": "For historical cuisines known only from records: the years they cover. Omit for living cuisines."
+        },
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences on what characterizes the cuisine."
+        },
+        "wikipedia": {
+          "type": "string",
+          "description": "English Wikipedia article about the cuisine."
+        }
+      },
+      "description": "A national, regional or historical culinary tradition. A historical cuisine (e.g. Old Babylonian, Ancient Roman) is one known only from records; it carries the years it covers in period.",
+      "required": [
+        "cuisine_id",
+        "name",
+        "world_region",
+        "summary"
+      ],
+      "x-primaryKey": "cuisine_id"
+    },
+    "diet": {
+      "type": "object",
+      "properties": {
+        "diet_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'gluten_free'."
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name, e.g. 'Gluten-free'."
+        },
+        "description": {
+          "type": "string",
+          "description": "What the diet excludes, in plain words."
+        },
+        "excluded_animal_products": {
+          "type": "array",
+          "description": "Values of ingredient.animal_product this diet excludes.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "beef",
+              "pork",
+              "lamb",
+              "poultry",
+              "fish",
+              "shellfish",
+              "dairy",
+              "egg",
+              "honey"
+            ]
+          }
+        },
+        "excluded_allergens": {
+          "type": "array",
+          "description": "Values of ingredient.allergens this diet excludes.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "gluten",
+              "crustaceans",
+              "eggs",
+              "fish",
+              "peanuts",
+              "soy",
+              "milk",
+              "tree_nuts",
+              "celery",
+              "mustard",
+              "sesame",
+              "sulphites",
+              "lupin",
+              "molluscs"
+            ]
+          }
+        },
+        "excludes_alcohol": {
+          "type": "boolean",
+          "description": "True when ingredients that contain alcohol are excluded."
+        },
+        "advice": {
+          "type": "array",
+          "description": "Practical kitchen advice for cooking for this diet: hidden sources to check on labels and common substitutes. General guidance only.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "wikipedia": {
+          "type": "string",
+          "description": "English Wikipedia article about the diet."
+        }
+      },
+      "description": "A dietary restriction such as vegan, gluten-free or nut-free. A recipe satisfies a diet when none of its non-optional ingredients has an excluded animal product or allergen, and, for alcohol-free, none contains alcohol.",
+      "required": [
+        "diet_id",
+        "name",
+        "description"
+      ],
+      "x-primaryKey": "diet_id"
+    },
+    "allergen": {
+      "type": "object",
+      "properties": {
+        "allergen_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'tree_nuts'."
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name."
+        },
+        "description": {
+          "type": "string",
+          "description": "What the allergen covers and common hidden sources."
+        }
+      },
+      "description": "One of the 14 allergens that EU Regulation (EU) No 1169/2011 (Annex II) requires food businesses to declare. Display names and descriptions for the allergen_id values used by ingredient.allergens and diet.excluded_allergens.",
+      "required": [
+        "allergen_id",
+        "name",
+        "description"
+      ],
+      "x-primaryKey": "allergen_id"
+    },
+    "ingredient": {
+      "type": "object",
+      "properties": {
+        "ingredient_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'olive-oil'."
+        },
+        "name": {
+          "type": "string",
+          "description": "English name."
+        },
+        "category": {
+          "type": "string",
+          "description": "Kind of ingredient, for shopping lists and grouping.",
+          "enum": [
+            "vegetable",
+            "fruit",
+            "grain",
+            "legume",
+            "nut_seed",
+            "meat",
+            "poultry",
+            "seafood",
+            "dairy",
+            "egg",
+            "fat_oil",
+            "herb_spice",
+            "condiment",
+            "sweetener",
+            "liquid",
+            "other"
+          ]
+        },
+        "allergens": {
+          "type": "array",
+          "description": "Declarable allergens the ingredient contains (the 14 EU allergens; names and descriptions are in the allergen table). Omit when none.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "gluten",
+              "crustaceans",
+              "eggs",
+              "fish",
+              "peanuts",
+              "soy",
+              "milk",
+              "tree_nuts",
+              "celery",
+              "mustard",
+              "sesame",
+              "sulphites",
+              "lupin",
+              "molluscs"
+            ]
+          }
+        },
+        "animal_product": {
+          "type": "string",
+          "description": "Animal origin of the ingredient, used by vegan, vegetarian, pescatarian and pork-free filters. 'none' for plant, mineral and fungal ingredients. Animal fats count as their animal (lard is pork, suet is beef).",
+          "enum": [
+            "none",
+            "beef",
+            "pork",
+            "lamb",
+            "poultry",
+            "fish",
+            "shellfish",
+            "dairy",
+            "egg",
+            "honey"
+          ]
+        },
+        "contains_alcohol": {
+          "type": "boolean",
+          "description": "True when the ingredient is or contains an alcoholic drink (wine, beer, brandy, rice wine)."
+        },
+        "peak_months": {
+          "type": "array",
+          "description": "Months (1-12) a fresh ingredient is at its seasonal best in the temperate Northern Hemisphere; shift by six months for the Southern Hemisphere. Omit for pantry ingredients that are not seasonal.",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "wikipedia": {
+          "type": "string",
+          "description": "English Wikipedia article about the ingredient."
+        }
+      },
+      "description": "A single ingredient as bought or prepared (e.g. 'guanciale', 'tahini', 'dashi'). Allergens follow the 14 allergens that EU Regulation 1169/2011 requires to be declared. A prepared ingredient (stock, curry paste) lists the allergens and animal products of its usual commercial form; recipes can note substitutes in their dietary notes.",
+      "required": [
+        "ingredient_id",
+        "name",
+        "category",
+        "animal_product"
+      ],
+      "x-primaryKey": "ingredient_id"
+    },
+    "occasion": {
+      "type": "object",
+      "properties": {
+        "occasion_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'lunar-new-year'."
+        },
+        "name": {
+          "type": "string",
+          "description": "English name."
+        },
+        "kind": {
+          "type": "string",
+          "description": "What kind of occasion this is.",
+          "enum": [
+            "religious",
+            "new_year",
+            "national",
+            "harvest",
+            "family",
+            "historic_ritual",
+            "everyday"
+          ]
+        },
+        "timing": {
+          "type": "string",
+          "description": "When it falls, in words (e.g. 'fourth Thursday of November in the US'). Many dates follow lunar calendars and move each year."
+        },
+        "months": {
+          "type": "array",
+          "description": "Gregorian months (1-12) the occasion usually falls in; omit for occasions that can fall any time.",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences on the occasion and its food customs."
+        },
+        "wikipedia": {
+          "type": "string",
+          "description": "English Wikipedia article about the occasion."
+        }
+      },
+      "description": "A holiday, religious observance, family celebration, ritual or everyday setting (e.g. 'Lunar New Year', 'Ramadan iftar', 'weeknight dinner').",
+      "required": [
+        "occasion_id",
+        "name",
+        "kind",
+        "summary"
+      ],
+      "x-primaryKey": "occasion_id"
+    },
+    "season": {
+      "type": "object",
+      "properties": {
+        "season_id": {
+          "type": "string",
+          "description": "Unique identifier: spring, summer, autumn, winter or year_round."
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name."
+        },
+        "months": {
+          "type": "array",
+          "description": "Months (1-12) the season covers in the Northern Hemisphere; shift by six months for the Southern Hemisphere.",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "summary": {
+          "type": "string",
+          "description": "What is in season and how cooking changes."
+        }
+      },
+      "description": "A season of the temperate Northern Hemisphere, with the months it covers, plus 'year_round' for dishes not tied to a season. Display names and months for the values recipe.seasons uses; ingredients list their peak months, so a browser can suggest what is in season.",
+      "required": [
+        "season_id",
+        "name",
+        "months",
+        "summary"
+      ],
+      "x-primaryKey": "season_id"
+    },
+    "recipe": {
+      "type": "object",
+      "properties": {
+        "recipe_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'paella-valenciana'."
+        },
+        "name": {
+          "type": "string",
+          "description": "English name of the dish."
+        },
+        "native_names": {
+          "type": "array",
+          "description": "Names of the dish in its own languages and scripts (e.g. '麻婆豆腐 (mápó dòufu)').",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cuisine_id": {
+          "type": "string",
+          "description": "Cuisine the dish belongs to.",
+          "x-foreignKeys": [
+            {
+              "entity": "cuisine"
+            }
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences describing the dish."
+        },
+        "origin": {
+          "type": "object",
+          "properties": {
+            "place": {
+              "type": "string",
+              "description": "Where the dish is said to come from, as the sources put it."
+            },
+            "year": {
+              "type": "integer",
+              "description": "Year of the earliest dated record or attribution of the dish (negative for BCE). For a decade or century, the first year of it. Omit when no source gives a date.",
+              "minimum": -10000,
+              "maximum": 2099
+            },
+            "year_precision": {
+              "type": "string",
+              "description": "How firm origin_year is: 'exact' (a dated document), 'decade', 'century', 'approximate' (a dated period or estimate), 'legend' (a traditional story the sources do not confirm), or 'unknown' when there is no date.",
+              "enum": [
+                "exact",
+                "decade",
+                "century",
+                "approximate",
+                "legend",
+                "unknown"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "description": "What the earliest record is and, if the origin is disputed, what the competing accounts are."
+            },
+            "disputed": {
+              "type": "boolean",
+              "description": "True when sources disagree about where or when the dish began."
+            },
+            "historic_reconstruction": {
+              "type": "boolean",
+              "description": "True when this recipe reconstructs a dish from an ancient or medieval text rather than a living tradition."
+            }
+          },
+          "required": [
+            "place",
+            "year_precision",
+            "note",
+            "disputed",
+            "historic_reconstruction"
+          ],
+          "additionalProperties": false,
+          "description": "Where and when the dish is first recorded, and how firm that is. Claims are attributed to the recipe's sources."
+        },
+        "first_record": {
+          "type": "string",
+          "description": "Historical text, cookbook or artifact the dish (or its name) first appears in, when known.",
+          "x-foreignKeys": [
+            {
+              "entity": "source"
+            }
+          ]
+        },
+        "serving": {
+          "type": "object",
+          "properties": {
+            "servings": {
+              "type": "integer",
+              "description": "Number of portions the ingredient quantities make.",
+              "minimum": 1,
+              "maximum": 50
+            },
+            "portion_g": {
+              "type": "integer",
+              "description": "Approximate weight of one cooked portion in grams, as served.",
+              "minimum": 10,
+              "maximum": 1500
+            },
+            "portion_note": {
+              "type": "string",
+              "description": "What one portion looks like (e.g. 'one bowl with broth', 'one slice, 1/8 of a 23 cm pie')."
+            },
+            "prep_minutes": {
+              "type": "integer",
+              "description": "Hands-on preparation time in minutes.",
+              "minimum": 0
+            },
+            "cook_minutes": {
+              "type": "integer",
+              "description": "Cooking time in minutes, including simmering and baking.",
+              "minimum": 0
+            },
+            "rest_minutes": {
+              "type": "integer",
+              "description": "Unattended time for marinating, soaking, rising, chilling or maturing, in minutes.",
+              "minimum": 0
+            },
+            "difficulty": {
+              "type": "string",
+              "description": "How demanding the recipe is.",
+              "enum": [
+                "easy",
+                "medium",
+                "hard"
+              ]
+            }
+          },
+          "required": [
+            "servings",
+            "portion_g",
+            "prep_minutes",
+            "cook_minutes",
+            "difficulty"
+          ],
+          "additionalProperties": false,
+          "description": "How many the recipe serves, how big a portion is, how long it takes and how hard it is."
+        },
+        "courses": {
+          "type": "array",
+          "description": "Where the dish sits in a meal; some dishes serve as more than one course.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "starter",
+              "soup",
+              "main",
+              "side",
+              "dessert",
+              "bread",
+              "snack",
+              "sauce"
+            ]
+          }
+        },
+        "seasons": {
+          "type": "array",
+          "description": "Seasons the dish is traditionally eaten in or best made in (temperate Northern Hemisphere), or 'year_round' when not seasonal; the season table holds each season's months.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "spring",
+              "summer",
+              "autumn",
+              "winter",
+              "year_round"
+            ]
+          }
+        },
+        "occasions": {
+          "type": "array",
+          "description": "Occasions the dish is traditionally cooked for.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "diets": {
+          "type": "array",
+          "description": "Diets the recipe satisfies as written (checked against ingredient allergens and animal products, ignoring optional ingredients).",
+          "items": {
+            "type": "string"
+          }
+        },
+        "techniques": {
+          "type": "array",
+          "description": "Main cooking techniques used (e.g. 'braise', 'stir-fry', 'bake').",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ingredients": {
+          "type": "array",
+          "description": "Ingredients with quantities, in order of use. Every recipe has at least one.",
+          "items": {
+            "$ref": "#/$defs/recipe_ingredient"
+          }
+        },
+        "steps": {
+          "type": "array",
+          "description": "Method, one step per record, in order. Every recipe has at least one.",
+          "items": {
+            "$ref": "#/$defs/recipe_step"
+          }
+        },
+        "dietary_notes": {
+          "type": "array",
+          "description": "How to adapt the recipe for diets it does not satisfy as written, and other dietary advice for it.",
+          "items": {
+            "$ref": "#/$defs/dietary_note"
+          }
+        },
+        "wine_pairings": {
+          "type": "array",
+          "description": "Suggested wine styles, best first.",
+          "items": {
+            "$ref": "#/$defs/wine_pairing"
+          }
+        },
+        "alcohol_free_pairings": {
+          "type": "array",
+          "description": "Drinks without alcohol that suit the dish.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "images": {
+          "type": "array",
+          "description": "Photos of the dish, best first, each with its author and licence for attribution.",
+          "items": {
+            "$ref": "#/$defs/recipe_image"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "description": "Sources for the origin, dates and traditions given for this recipe; the dish's Wikipedia article is one of them.",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "A dish from a cuisine, with where and when it is first recorded, how many it serves and how big a portion is, what it is cooked for, and how to cook it. Historical recipes reconstructed from ancient or medieval texts set historic_reconstruction=true and name the text in first_record. Origin claims are attributed to sources; disputed origins set origin.disputed=true and explain in origin.note. Ingredient quantities, steps, portions and pairings are a practical modern version written for this collection, not a transcription of any one source.",
+      "required": [
+        "recipe_id",
+        "name",
+        "cuisine_id",
+        "summary",
+        "origin",
+        "serving",
+        "courses",
+        "seasons",
+        "sources"
+      ],
+      "x-primaryKey": "recipe_id"
+    },
+    "recipe_ingredient": {
+      "type": "object",
+      "properties": {
+        "line_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "position": {
+              "type": "integer",
+              "description": "Position of the line in the ingredient list, from 1.",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "recipe_id",
+            "position"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the line's position, so lines keep their order.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "ingredient_id": {
+          "type": "string",
+          "description": "The ingredient.",
+          "x-foreignKeys": [
+            {
+              "entity": "ingredient"
+            }
+          ]
+        },
+        "quantity": {
+          "type": "number",
+          "description": "Amount in the given unit. Omit with unit 'to_taste'.",
+          "minimum": 0
+        },
+        "unit": {
+          "type": "string",
+          "description": "Unit of quantity. Metric weights and volumes are preferred; 'piece' counts whole items (eggs, onions).",
+          "enum": [
+            "g",
+            "kg",
+            "ml",
+            "l",
+            "tsp",
+            "tbsp",
+            "piece",
+            "clove",
+            "pinch",
+            "to_taste"
+          ]
+        },
+        "preparation": {
+          "type": "string",
+          "description": "How the ingredient is prepared before use (e.g. 'finely chopped')."
+        },
+        "group": {
+          "type": "string",
+          "description": "Part of the dish the line belongs to (e.g. 'sauce', 'topping')."
+        },
+        "optional": {
+          "type": "boolean",
+          "description": "True for garnishes and optional additions; optional lines are ignored when checking diets."
+        }
+      },
+      "description": "One ingredient with its quantity for the recipe's servings. Nests under recipe.ingredients; the recipe_id part of the key is implied by nesting.",
+      "required": [
+        "line_key",
+        "ingredient_id",
+        "unit"
+      ],
+      "x-primaryKey": "line_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "ingredients"
+        }
+      ]
+    },
+    "recipe_step": {
+      "type": "object",
+      "properties": {
+        "step_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "step": {
+              "type": "integer",
+              "description": "Step number, from 1.",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "recipe_id",
+            "step"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the step number.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "instruction": {
+          "type": "string",
+          "description": "What to do."
+        },
+        "minutes": {
+          "type": "integer",
+          "description": "Approximate time the step takes.",
+          "minimum": 0
+        }
+      },
+      "description": "One instruction. Nests under recipe.steps; the recipe_id part of the key is implied by nesting.",
+      "required": [
+        "step_key",
+        "instruction"
+      ],
+      "x-primaryKey": "step_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "steps"
+        }
+      ]
+    },
+    "dietary_note": {
+      "type": "object",
+      "properties": {
+        "note_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "diet_id": {
+              "type": "string",
+              "description": "Diet the note is about.",
+              "x-foreignKeys": [
+                {
+                  "entity": "diet"
+                }
+              ]
+            }
+          },
+          "required": [
+            "recipe_id",
+            "diet_id"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the diet the note is about.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            },
+            {
+              "entity": "diet"
+            }
+          ]
+        },
+        "note": {
+          "type": "string",
+          "description": "The adaptation or caution."
+        }
+      },
+      "description": "Advice for making a recipe fit a diet it does not satisfy as written, or a caution about it for that diet. Nests under recipe.dietary_notes.",
+      "required": [
+        "note_key",
+        "note"
+      ],
+      "x-primaryKey": "note_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "dietary_notes"
+        }
+      ]
+    },
+    "wine_pairing": {
+      "type": "object",
+      "properties": {
+        "pairing_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "wine_style_id": {
+              "type": "string",
+              "description": "Suggested wine style.",
+              "x-foreignKeys": [
+                {
+                  "entity": "wine_style"
+                }
+              ]
+            }
+          },
+          "required": [
+            "recipe_id",
+            "wine_style_id"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the wine style.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            },
+            {
+              "entity": "wine_style"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "description": "Why it works: 'regional' (wine from the dish's own region), 'complement' (similar weight or flavours), 'contrast' (acidity, sweetness or bubbles against richness, salt or heat), or 'tradition' (customarily served together).",
+          "enum": [
+            "regional",
+            "complement",
+            "contrast",
+            "tradition"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "description": "One sentence on why the pairing works."
+        }
+      },
+      "description": "A wine style suggested with a recipe and why. Pairings are suggestions written for this collection, not claims from the cited sources. Nests under recipe.wine_pairings.",
+      "required": [
+        "pairing_key",
+        "basis",
+        "rationale"
+      ],
+      "x-primaryKey": "pairing_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "wine_pairings"
+        }
+      ]
+    },
+    "recipe_image": {
+      "type": "object",
+      "properties": {
+        "image_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "position": {
+              "type": "integer",
+              "description": "Position of the photo, from 1 (the main photo).",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "recipe_id",
+            "position"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the photo's position.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "url": {
+          "type": "string",
+          "description": "Address of the original image file on upload.wikimedia.org."
+        },
+        "page": {
+          "type": "string",
+          "description": "The image's Wikimedia Commons file page, which holds its full licence and history."
+        },
+        "author": {
+          "type": "string",
+          "description": "Author as the Commons page credits them."
+        },
+        "license": {
+          "type": "string",
+          "description": "Licence as the Commons page states it, short form (e.g. 'CC BY-SA 4.0', 'Public domain')."
+        },
+        "license_url": {
+          "type": "string",
+          "description": "Address of the licence text, when there is one."
+        },
+        "caption": {
+          "type": "string",
+          "description": "What the photo shows."
+        }
+      },
+      "description": "A freely licensed photo of the dish, hosted on Wikimedia Commons, with the author and licence a page must show when it displays the photo. The url is the original file; viewers may request a smaller rendition through Commons' standard thumbnail path. Nests under recipe.images.",
+      "required": [
+        "image_key",
+        "url",
+        "page",
+        "author",
+        "license",
+        "caption"
+      ],
+      "x-primaryKey": "image_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "images"
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'wikipedia-paella' or 'cato-de-agri-cultura'."
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the article, book, text or artifact as published."
+        },
+        "kind": {
+          "type": "string",
+          "description": "What kind of source this is.",
+          "enum": [
+            "wikipedia",
+            "historic_text",
+            "artifact",
+            "cookbook",
+            "article",
+            "website"
+          ]
+        },
+        "published": {
+          "type": "object",
+          "properties": {
+            "author": {
+              "type": "string",
+              "description": "Author, compiler or publisher, when known."
+            },
+            "year": {
+              "type": "integer",
+              "description": "Year the source was written or published; negative for BCE. For a historical text this is the date of the text itself, not of a modern edition.",
+              "minimum": -5000,
+              "maximum": 2099
+            },
+            "year_precision": {
+              "type": "string",
+              "description": "How exact the year is: 'exact', 'decade', 'century' or 'approximate' (e.g. 'c. 160 BCE').",
+              "enum": [
+                "exact",
+                "decade",
+                "century",
+                "approximate"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "description": "Who wrote or published the source and when."
+        },
+        "link": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "description": "Web address where the source (or a digitized edition) can be read."
+            },
+            "accessed": {
+              "type": "string",
+              "format": "date",
+              "description": "Date the web address was read when writing this data, as YYYY-MM-DD."
+            }
+          },
+          "required": [],
+          "additionalProperties": false,
+          "description": "Where the source can be read, and when that address was read."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "True when the facts attributed to this source were checked against it when the data was written; false when the source is cited second-hand (e.g. named by another source) and was not read."
+        },
+        "note": {
+          "type": "string",
+          "description": "What this source supports, or caveats about it."
+        }
+      },
+      "description": "A Wikipedia article, historical cookbook or text, archaeological artifact, or other article. A historical text (kind 'historic_text') is the document a recipe was first recorded in; the other kinds are where the fact was read. Entries with verified=false were not read when the data was written and should be checked before being relied on.",
+      "required": [
+        "source_id",
+        "title",
+        "kind",
+        "verified"
+      ],
+      "x-primaryKey": "source_id"
+    },
+    "wine_style": {
+      "type": "object",
+      "properties": {
+        "wine_style_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'red-burgundy'."
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name."
+        },
+        "color": {
+          "type": "string",
+          "description": "Colour or type of wine.",
+          "enum": [
+            "red",
+            "white",
+            "rose",
+            "sparkling",
+            "fortified",
+            "dessert",
+            "orange"
+          ]
+        },
+        "body": {
+          "type": "string",
+          "description": "Weight of the wine in the mouth.",
+          "enum": [
+            "light",
+            "medium",
+            "full"
+          ]
+        },
+        "sweetness": {
+          "type": "string",
+          "description": "Sweetness level.",
+          "enum": [
+            "dry",
+            "off_dry",
+            "sweet"
+          ]
+        },
+        "grapes": {
+          "type": "array",
+          "description": "Grape varieties the style is usually made from.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regions": {
+          "type": "array",
+          "description": "Regions the style is associated with.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "wikipedia": {
+          "type": "string",
+          "description": "English Wikipedia article about the style or its main grape."
+        }
+      },
+      "description": "A style or appellation of wine, described broadly enough to be found in most shops (e.g. 'Red Burgundy (Pinot Noir)', 'Off-dry Riesling', 'Fino sherry').",
+      "required": [
+        "wine_style_id",
+        "name",
+        "color",
+        "body",
+        "sweetness"
+      ],
+      "x-primaryKey": "wine_style_id"
+    },
+    "change": {
+      "type": "object",
+      "description": "Change log entry describing a versioned modification to the consolidated data model or data.",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "description": "Unique change identifier (monotonically increasing)"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of the change"
+        },
+        "author": {
+          "type": "string",
+          "description": "Author of the change"
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional note describing the change"
+        },
+        "git_commit_hash": {
+          "type": "string",
+          "description": "Git commit hash corresponding to this change"
+        }
+      },
+      "required": [
+        "id",
+        "timestamp"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "cuisine": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cuisine"
+      }
+    },
+    "diet": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/diet"
+      }
+    },
+    "allergen": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/allergen"
+      }
+    },
+    "ingredient": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ingredient"
+      }
+    },
+    "occasion": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/occasion"
+      }
+    },
+    "season": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/season"
+      }
+    },
+    "recipe": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    },
+    "recipe_ingredient": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_ingredient"
+      }
+    },
+    "recipe_step": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_step"
+      }
+    },
+    "dietary_note": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dietary_note"
+      }
+    },
+    "wine_pairing": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/wine_pairing"
+      }
+    },
+    "recipe_image": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_image"
+      }
+    },
+    "source": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "wine_style": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/wine_style"
+      }
+    },
+    "change": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/change"
+      }
+    }
+  },
+  "additionalProperties": false
+}

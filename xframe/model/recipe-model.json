@@ -1,0 +1,751 @@
+{
+  "name": "Recipe Model",
+  "version": "26.12.30.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Recipes with their origin and dates, ingredients with quantities, steps, portion sizes, seasons, occasions, diets, dietary adaptations and wine pairings. Each recipe belongs to a cuisine and carries an origin year (negative for BCE) so a browser can place it on a timeline and colour it by age, the way the Physics browser does for theories. Quantities are for the recipe's stated servings.",
+  "entities": [
+    {
+      "name": "recipe",
+      "brief": "A dish and how to cook it",
+      "description": "A dish from a cuisine, with where and when it is first recorded, how many it serves and how big a portion is, what it is cooked for, and how to cook it. Historical recipes reconstructed from ancient or medieval texts set historic_reconstruction=true and name the text in first_record. Origin claims are attributed to sources; disputed origins set origin.disputed=true and explain in origin.note. Ingredient quantities, steps, portions and pairings are a practical modern version written for this collection, not a transcription of any one source.",
+      "primary_key": "recipe_id",
+      "fields": [
+        {
+          "name": "recipe_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'paella-valenciana'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "English name of the dish.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "native_names",
+          "description": "Names of the dish in its own languages and scripts (e.g. '麻婆豆腐 (mápó dòufu)').",
+          "type": {
+            "array": {
+              "primitive": "string"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "cuisine_id",
+          "description": "Cuisine the dish belongs to.",
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "cuisine"
+              }
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "summary",
+          "description": "One or two sentences describing the dish.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "origin",
+          "description": "Where and when the dish is first recorded, and how firm that is. Claims are attributed to the recipe's sources.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "place",
+                "description": "Where the dish is said to come from, as the sources put it.",
+                "type": {
+                  "primitive": "string"
+                },
+                "required": true
+              },
+              {
+                "name": "year",
+                "description": "Year of the earliest dated record or attribution of the dish (negative for BCE). For a decade or century, the first year of it. Omit when no source gives a date.",
+                "type": {
+                  "primitive": "integer",
+                  "min": -10000,
+                  "max": 2099
+                },
+                "required": false
+              },
+              {
+                "name": "year_precision",
+                "description": "How firm origin_year is: 'exact' (a dated document), 'decade', 'century', 'approximate' (a dated period or estimate), 'legend' (a traditional story the sources do not confirm), or 'unknown' when there is no date.",
+                "type": {
+                  "primitive": "string",
+                  "enum": [
+                    "exact",
+                    "decade",
+                    "century",
+                    "approximate",
+                    "legend",
+                    "unknown"
+                  ]
+                },
+                "required": true
+              },
+              {
+                "name": "note",
+                "description": "What the earliest record is and, if the origin is disputed, what the competing accounts are.",
+                "type": {
+                  "primitive": "string"
+                },
+                "required": true
+              },
+              {
+                "name": "disputed",
+                "description": "True when sources disagree about where or when the dish began.",
+                "type": {
+                  "primitive": "boolean"
+                },
+                "required": true
+              },
+              {
+                "name": "historic_reconstruction",
+                "description": "True when this recipe reconstructs a dish from an ancient or medieval text rather than a living tradition.",
+                "type": {
+                  "primitive": "boolean"
+                },
+                "required": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "first_record",
+          "description": "Historical text, cookbook or artifact the dish (or its name) first appears in, when known.",
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "source"
+              }
+            ]
+          },
+          "required": false
+        },
+        {
+          "name": "serving",
+          "description": "How many the recipe serves, how big a portion is, how long it takes and how hard it is.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "servings",
+                "description": "Number of portions the ingredient quantities make.",
+                "type": {
+                  "primitive": "integer",
+                  "min": 1,
+                  "max": 50
+                },
+                "required": true
+              },
+              {
+                "name": "portion_g",
+                "description": "Approximate weight of one cooked portion in grams, as served.",
+                "type": {
+                  "primitive": "integer",
+                  "min": 10,
+                  "max": 1500
+                },
+                "required": true
+              },
+              {
+                "name": "portion_note",
+                "description": "What one portion looks like (e.g. 'one bowl with broth', 'one slice, 1/8 of a 23 cm pie').",
+                "type": {
+                  "primitive": "string"
+                },
+                "required": false
+              },
+              {
+                "name": "prep_minutes",
+                "description": "Hands-on preparation time in minutes.",
+                "type": {
+                  "primitive": "integer",
+                  "min": 0
+                },
+                "required": true
+              },
+              {
+                "name": "cook_minutes",
+                "description": "Cooking time in minutes, including simmering and baking.",
+                "type": {
+                  "primitive": "integer",
+                  "min": 0
+                },
+                "required": true
+              },
+              {
+                "name": "rest_minutes",
+                "description": "Unattended time for marinating, soaking, rising, chilling or maturing, in minutes.",
+                "type": {
+                  "primitive": "integer",
+                  "min": 0
+                },
+                "required": false
+              },
+              {
+                "name": "difficulty",
+                "description": "How demanding the recipe is.",
+                "type": {
+                  "primitive": "string",
+                  "enum": [
+                    "easy",
+                    "medium",
+                    "hard"
+                  ]
+                },
+                "required": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "courses",
+          "description": "Where the dish sits in a meal; some dishes serve as more than one course.",
+          "type": {
+            "array": {
+              "primitive": "string",
+              "enum": [
+                "starter",
+                "soup",
+                "main",
+                "side",
+                "dessert",
+                "bread",
+                "snack",
+                "sauce"
+              ]
+            }
+          },
+          "required": true
+        },
+        {
+          "name": "seasons",
+          "description": "Seasons the dish is traditionally eaten in or best made in (temperate Northern Hemisphere), or 'year_round' when not seasonal; the season table holds each season's months.",
+          "type": {
+            "array": {
+              "primitive": "string",
+              "enum": [
+                "spring",
+                "summer",
+                "autumn",
+                "winter",
+                "year_round"
+              ]
+            }
+          },
+          "required": true
+        },
+        {
+          "name": "occasions",
+          "description": "Occasions the dish is traditionally cooked for.",
+          "type": {
+            "array": {
+              "entity": "occasion"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "diets",
+          "description": "Diets the recipe satisfies as written (checked against ingredient allergens and animal products, ignoring optional ingredients).",
+          "type": {
+            "array": {
+              "entity": "diet"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "techniques",
+          "description": "Main cooking techniques used (e.g. 'braise', 'stir-fry', 'bake').",
+          "type": {
+            "array": {
+              "primitive": "string"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "ingredients",
+          "description": "Ingredients with quantities, in order of use. Every recipe has at least one.",
+          "type": {
+            "array": {
+              "entity": "recipe_ingredient"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "steps",
+          "description": "Method, one step per record, in order. Every recipe has at least one.",
+          "type": {
+            "array": {
+              "entity": "recipe_step"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "dietary_notes",
+          "description": "How to adapt the recipe for diets it does not satisfy as written, and other dietary advice for it.",
+          "type": {
+            "array": {
+              "entity": "dietary_note"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "wine_pairings",
+          "description": "Suggested wine styles, best first.",
+          "type": {
+            "array": {
+              "entity": "wine_pairing"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "alcohol_free_pairings",
+          "description": "Drinks without alcohol that suit the dish.",
+          "type": {
+            "array": {
+              "primitive": "string"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "images",
+          "description": "Photos of the dish, best first, each with its author and licence for attribution.",
+          "type": {
+            "array": {
+              "entity": "recipe_image"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "sources",
+          "description": "Sources for the origin, dates and traditions given for this recipe; the dish's Wikipedia article is one of them.",
+          "type": {
+            "array": {
+              "entity": "source"
+            }
+          },
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "recipe_ingredient",
+      "brief": "An ingredient line in a recipe",
+      "description": "One ingredient with its quantity for the recipe's servings. Nests under recipe.ingredients; the recipe_id part of the key is implied by nesting.",
+      "primary_key": "line_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "ingredients"
+        }
+      ],
+      "fields": [
+        {
+          "name": "line_key",
+          "description": "Composite key: owning recipe plus the line's position, so lines keep their order.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "position",
+                "description": "Position of the line in the ingredient list, from 1.",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "ingredient_id",
+          "description": "The ingredient.",
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "ingredient"
+              }
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "quantity",
+          "description": "Amount in the given unit. Omit with unit 'to_taste'.",
+          "type": {
+            "primitive": "number",
+            "min": 0
+          },
+          "required": false
+        },
+        {
+          "name": "unit",
+          "description": "Unit of quantity. Metric weights and volumes are preferred; 'piece' counts whole items (eggs, onions).",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "g",
+              "kg",
+              "ml",
+              "l",
+              "tsp",
+              "tbsp",
+              "piece",
+              "clove",
+              "pinch",
+              "to_taste"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "preparation",
+          "description": "How the ingredient is prepared before use (e.g. 'finely chopped').",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "group",
+          "description": "Part of the dish the line belongs to (e.g. 'sauce', 'topping').",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "optional",
+          "description": "True for garnishes and optional additions; optional lines are ignored when checking diets.",
+          "type": {
+            "primitive": "boolean"
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "recipe_step",
+      "brief": "A step in a recipe's method",
+      "description": "One instruction. Nests under recipe.steps; the recipe_id part of the key is implied by nesting.",
+      "primary_key": "step_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "steps"
+        }
+      ],
+      "fields": [
+        {
+          "name": "step_key",
+          "description": "Composite key: owning recipe plus the step number.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "step",
+                "description": "Step number, from 1.",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "instruction",
+          "description": "What to do.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "minutes",
+          "description": "Approximate time the step takes.",
+          "type": {
+            "primitive": "integer",
+            "min": 0
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "dietary_note",
+      "brief": "How to adapt a recipe for a diet",
+      "description": "Advice for making a recipe fit a diet it does not satisfy as written, or a caution about it for that diet. Nests under recipe.dietary_notes.",
+      "primary_key": "note_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "dietary_notes"
+        }
+      ],
+      "fields": [
+        {
+          "name": "note_key",
+          "description": "Composite key: owning recipe plus the diet the note is about.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "diet_id",
+                "description": "Diet the note is about.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "diet"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "note",
+          "description": "The adaptation or caution.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "wine_pairing",
+      "brief": "A suggested wine for a recipe",
+      "description": "A wine style suggested with a recipe and why. Pairings are suggestions written for this collection, not claims from the cited sources. Nests under recipe.wine_pairings.",
+      "primary_key": "pairing_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "wine_pairings"
+        }
+      ],
+      "fields": [
+        {
+          "name": "pairing_key",
+          "description": "Composite key: owning recipe plus the wine style.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "wine_style_id",
+                "description": "Suggested wine style.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "wine_style"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "basis",
+          "description": "Why it works: 'regional' (wine from the dish's own region), 'complement' (similar weight or flavours), 'contrast' (acidity, sweetness or bubbles against richness, salt or heat), or 'tradition' (customarily served together).",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "regional",
+              "complement",
+              "contrast",
+              "tradition"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "rationale",
+          "description": "One sentence on why the pairing works.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "recipe_image",
+      "brief": "A credited photo of a dish",
+      "description": "A freely licensed photo of the dish, hosted on Wikimedia Commons, with the author and licence a page must show when it displays the photo. The url is the original file; viewers may request a smaller rendition through Commons' standard thumbnail path. Nests under recipe.images.",
+      "primary_key": "image_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "images"
+        }
+      ],
+      "fields": [
+        {
+          "name": "image_key",
+          "description": "Composite key: owning recipe plus the photo's position.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "position",
+                "description": "Position of the photo, from 1 (the main photo).",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "url",
+          "description": "Address of the original image file on upload.wikimedia.org.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "page",
+          "description": "The image's Wikimedia Commons file page, which holds its full licence and history.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "author",
+          "description": "Author as the Commons page credits them.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "license",
+          "description": "Licence as the Commons page states it, short form (e.g. 'CC BY-SA 4.0', 'Public domain').",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "license_url",
+          "description": "Address of the licence text, when there is one.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "caption",
+          "description": "What the photo shows.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "occasion": [
+    {
+      "occasion_id": "lunar-new-year",
+      "name": "Lunar New Year (Chinese New Year)",
+      "kind": "new_year",
+      "timing": "New moon between 21 January and 20 February",
+      "months": [
+        1,
+        2
+      ],
+      "summary": "Families gather on New Year's Eve; in northern China jiaozi are made together and eaten at midnight.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chinese_New_Year"
+    },
+    {
+      "occasion_id": "seollal",
+      "name": "Seollal (Korean New Year)",
+      "kind": "new_year",
+      "timing": "First day of the Korean lunar calendar, January or February",
+      "months": [
+        1,
+        2
+      ],
+      "summary": "Ancestral rites and a bowl of tteokguk, said to add a year to one's age.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Korean_New_Year"
+    },
+    {
+      "occasion_id": "japanese-new-year",
+      "name": "Shōgatsu (Japanese New Year)",
+      "kind": "new_year",
+      "timing": "1 to 3 January",
+      "months": [
+        1
+      ],
+      "summary": "Osechi boxes and zōni soup with mochi on New Year's morning.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Japanese_New_Year"
+    },
+    {
+      "occasion_id": "ramadan-iftar",
+      "name": "Ramadan iftar",
+      "kind": "religious",
+      "timing": "Sunset meal each day of Ramadan, the ninth month of the Islamic calendar; moves about 11 days earlier each year",
+      "summary": "The fast is broken with dates, milk or water and, in Morocco, a bowl of harira.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Iftar"
+    },
+    {
+      "occasion_id": "yom-kippur-break-fast",
+      "name": "Yom Kippur break-fast",
+      "kind": "religious",
+      "timing": "Evening at the end of Yom Kippur, September or October",
+      "months": [
+        9,
+        10
+      ],
+      "summary": "The meal that ends the Day of Atonement fast; Moroccan Jews often start with harira.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yom_Kippur"
+    },
+    {
+      "occasion_id": "hanukkah",
+      "name": "Hanukkah",
+      "kind": "religious",
+      "timing": "Eight days from 25 Kislev, late November to late December",
+      "months": [
+        11,
+        12
+      ],
+      "summary": "Foods fried in oil, such as latkes and doughnuts, recall the oil that burned for eight days in the Temple.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hanukkah"
+    },
+    {
+      "occasion_id": "shabbat-dinner",
+      "name": "Shabbat dinner",
+      "kind": "religious",
+      "timing": "Friday evening",
+      "summary": "The festive Friday-night meal; Sephardi and North African families often serve a tagine.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shabbat"
+    },
+    {
+      "occasion_id": "christmas",
+      "name": "Christmas",
+      "kind": "religious",
+      "timing": "25 December (Christmas Eve for many in Latin America)",
+      "months": [
+        12
+      ],
+      "summary": "Feast dishes such as Christmas pudding in Britain and tamales in Central America and Mexico.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Christmas"
+    },
+    {
+      "occasion_id": "stir-up-sunday",
+      "name": "Stir-up Sunday",
+      "kind": "religious",
+      "timing": "Fifth Sunday before Christmas, late November",
+      "months": [
+        11
+      ],
+      "summary": "The day English households traditionally make the Christmas pudding, each person taking a turn to stir.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stir-up_Sunday"
+    },
+    {
+      "occasion_id": "dia-de-la-candelaria",
+      "name": "Día de la Candelaria (Candlemas)",
+      "kind": "religious",
+      "timing": "2 February",
+      "months": [
+        2
+      ],
+      "summary": "In Mexico, whoever found the baby Jesus figure in the Rosca de Reyes on 6 January hosts a tamal party.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Candlemas"
+    },
+    {
+      "occasion_id": "thanksgiving",
+      "name": "Thanksgiving",
+      "kind": "harvest",
+      "timing": "Fourth Thursday of November in the US; second Monday of October in Canada",
+      "months": [
+        10,
+        11
+      ],
+      "summary": "A harvest feast ending, by tradition, with pumpkin pie.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Thanksgiving"
+    },
+    {
+      "occasion_id": "mexican-independence-day",
+      "name": "Mexican Independence Day",
+      "kind": "national",
+      "timing": "16 September",
+      "months": [
+        9
+      ],
+      "summary": "National celebrations with green, white and red foods; 16 September is also National Guacamole Day.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Independence_Day_(Mexico)"
+    },
+    {
+      "occasion_id": "dia-del-ceviche",
+      "name": "Día del Ceviche",
+      "kind": "national",
+      "timing": "28 June",
+      "months": [
+        6
+      ],
+      "summary": "Peru's national ceviche day; Peru declared ceviche national cultural heritage in 2004."
+    },
+    {
+      "occasion_id": "world-jollof-day",
+      "name": "World Jollof Day",
+      "kind": "national",
+      "timing": "22 August",
+      "months": [
+        8
+      ],
+      "summary": "An annual celebration of jollof rice, observed since 2015."
+    },
+    {
+      "occasion_id": "day-of-pho",
+      "name": "Day of Phở",
+      "kind": "national",
+      "timing": "12 December",
+      "months": [
+        12
+      ],
+      "summary": "Vietnam's day for phở, first held in 2017."
+    },
+    {
+      "occasion_id": "roman-offering",
+      "name": "Roman household offering",
+      "kind": "historic_ritual",
+      "timing": "At sacrifices and festivals",
+      "summary": "Cakes such as libum were offered to the gods and household spirits; the name is tied to libare, to offer."
+    },
+    {
+      "occasion_id": "medieval-feast",
+      "name": "Medieval feast and fast days",
+      "kind": "historic_ritual",
+      "timing": "Through the church year",
+      "summary": "Great households served elaborate dishes on feast days and almond-milk and fish versions on fast days."
+    },
+    {
+      "occasion_id": "wedding",
+      "name": "Wedding feast",
+      "kind": "family",
+      "summary": "A celebration meal; mole is a classic Mexican wedding dish, and legend sets the birth of saffron risotto at a Milan wedding."
+    },
+    {
+      "occasion_id": "family-celebration",
+      "name": "Family celebration",
+      "kind": "family",
+      "summary": "Birthdays, holidays and large gatherings that call for a dish that takes hours, made in quantity."
+    },
+    {
+      "occasion_id": "dinner-party",
+      "name": "Dinner party",
+      "kind": "everyday",
+      "summary": "A dish that can be made ahead or shown off at the table."
+    },
+    {
+      "occasion_id": "sunday-lunch",
+      "name": "Sunday lunch",
+      "kind": "everyday",
+      "summary": "The long weekend family meal."
+    },
+    {
+      "occasion_id": "weeknight-dinner",
+      "name": "Weeknight dinner",
+      "kind": "everyday",
+      "summary": "Ready in under an hour or so of mostly hands-off time."
+    },
+    {
+      "occasion_id": "breakfast",
+      "name": "Breakfast",
+      "kind": "everyday",
+      "summary": "Morning meals, such as Japanese rice and miso soup or a bowl of phở."
+    },
+    {
+      "occasion_id": "picnic",
+      "name": "Picnic and summer table",
+      "kind": "everyday",
+      "summary": "Dishes served cold or at room temperature on hot days."
+    },
+    {
+      "occasion_id": "meze",
+      "name": "Meze",
+      "kind": "everyday",
+      "summary": "Small shared plates served together across the eastern Mediterranean.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Meze"
+    }
+  ],
+  "season": [
+    {
+      "season_id": "spring",
+      "name": "Spring",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "summary": "Young greens, spring onions, herbs and the first peas and asparagus."
+    },
+    {
+      "season_id": "summer",
+      "name": "Summer",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "summary": "Tomatoes, peppers, courgettes, aubergines and corn; cold soups and raw dishes."
+    },
+    {
+      "season_id": "autumn",
+      "name": "Autumn",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "summary": "Pumpkins, beets, mushrooms and the last of the summer vegetables; braises return."
+    },
+    {
+      "season_id": "winter",
+      "name": "Winter",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "summary": "Roots, leeks, cabbages and citrus; long-cooked stews, soups and festive baking."
+    },
+    {
+      "season_id": "year_round",
+      "name": "Year-round",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "summary": "Dishes made from pantry ingredients or not tied to a season."
+    }
+  ]
+}

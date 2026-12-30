@@ -1,0 +1,251 @@
+{
+  "diet": [
+    {
+      "diet_id": "vegan",
+      "name": "Vegan",
+      "description": "No animal products: no meat, fish, shellfish, dairy, eggs or honey.",
+      "excluded_animal_products": [
+        "beef",
+        "pork",
+        "lamb",
+        "poultry",
+        "fish",
+        "shellfish",
+        "dairy",
+        "egg",
+        "honey"
+      ],
+      "advice": [
+        "Check stock, curry pastes and Asian sauces for fish, shrimp or meat extracts.",
+        "Make dashi with kombu and dried shiitake instead of bonito.",
+        "Some sugar and wine are processed with animal products; look for vegan labels if that matters to you."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Veganism"
+    },
+    {
+      "diet_id": "vegetarian",
+      "name": "Vegetarian",
+      "description": "No meat, poultry, fish or shellfish; dairy, eggs and honey are allowed.",
+      "excluded_animal_products": [
+        "beef",
+        "pork",
+        "lamb",
+        "poultry",
+        "fish",
+        "shellfish"
+      ],
+      "advice": [
+        "Hard cheeses such as Parmigiano-Reggiano and pecorino are traditionally made with animal rennet.",
+        "Fish sauce, Worcestershire sauce and bonito dashi are not vegetarian.",
+        "Suet is beef fat; vegetable suet works in puddings."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Vegetarianism"
+    },
+    {
+      "diet_id": "pescatarian",
+      "name": "Pescatarian",
+      "description": "No meat or poultry; fish, shellfish, dairy and eggs are allowed.",
+      "excluded_animal_products": [
+        "beef",
+        "pork",
+        "lamb",
+        "poultry"
+      ],
+      "advice": [
+        "Stock is often chicken or beef; use fish or vegetable stock.",
+        "Only use fish meant to be eaten raw for ceviche and similar dishes."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Pescetarianism"
+    },
+    {
+      "diet_id": "gluten_free",
+      "name": "Gluten-free",
+      "description": "No wheat, rye, barley or oats unless certified gluten-free.",
+      "excluded_allergens": [
+        "gluten"
+      ],
+      "advice": [
+        "Soy sauce, gochujang, doubanjiang and many stock cubes contain wheat; use tamari and certified products.",
+        "Beer and stout contain gluten; Shaoxing wine usually does too.",
+        "Check that oats and teff products are certified, as cross-contact with wheat is common."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Gluten-free_diet"
+    },
+    {
+      "diet_id": "dairy_free",
+      "name": "Dairy-free",
+      "description": "No milk or milk products.",
+      "excluded_allergens": [
+        "milk"
+      ],
+      "excluded_animal_products": [
+        "dairy"
+      ],
+      "advice": [
+        "Butter, ghee and niter kibbeh are dairy; use oil.",
+        "Coconut milk or cream can stand in for cream in curries."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Milk_allergy"
+    },
+    {
+      "diet_id": "egg_free",
+      "name": "Egg-free",
+      "description": "No eggs.",
+      "excluded_allergens": [
+        "eggs"
+      ],
+      "excluded_animal_products": [
+        "egg"
+      ],
+      "advice": [
+        "Fresh pasta, kamaboko and some noodles contain egg.",
+        "Potato starch or a flax-seed paste can bind fritters."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Egg_allergy"
+    },
+    {
+      "diet_id": "nut_free",
+      "name": "Nut-free",
+      "description": "No peanuts or tree nuts.",
+      "excluded_allergens": [
+        "peanuts",
+        "tree_nuts"
+      ],
+      "advice": [
+        "Many moles, curries and Thai dishes use nuts; seeds such as pumpkin or sunflower are common substitutes.",
+        "Check oils, pestos and baked goods for nut content and cross-contact."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Tree_nut_allergy"
+    },
+    {
+      "diet_id": "shellfish_free",
+      "name": "Shellfish-free",
+      "description": "No crustaceans or molluscs.",
+      "excluded_allergens": [
+        "crustaceans",
+        "molluscs"
+      ],
+      "advice": [
+        "Dried shrimp, shrimp paste and oyster sauce are hidden sources in Asian cooking.",
+        "Paella valenciana's snails count as molluscs."
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Shellfish_allergy"
+    },
+    {
+      "diet_id": "sesame_free",
+      "name": "Sesame-free",
+      "description": "No sesame seeds, oil or paste.",
+      "excluded_allergens": [
+        "sesame"
+      ],
+      "advice": [
+        "Tahini, sesame oil and sesame seeds are central to Levantine, Korean and many Chinese dishes."
+      ]
+    },
+    {
+      "diet_id": "soy_free",
+      "name": "Soy-free",
+      "description": "No soybeans or soy products.",
+      "excluded_allergens": [
+        "soy"
+      ],
+      "advice": [
+        "Miso, tofu, soy sauce and bean pastes are soy; coconut aminos can replace soy sauce."
+      ]
+    },
+    {
+      "diet_id": "pork_free",
+      "name": "Pork-free",
+      "description": "No pork, bacon, ham, guanciale or lard.",
+      "excluded_animal_products": [
+        "pork"
+      ],
+      "advice": [
+        "Lard is pork fat and is traditional in Mexican tamales and moles; vegetable shortening or oil works.",
+        "Check sausages and stock for pork."
+      ]
+    },
+    {
+      "diet_id": "alcohol_free",
+      "name": "Alcohol-free",
+      "description": "No wine, beer, spirits or rice wine as ingredients.",
+      "excludes_alcohol": true,
+      "advice": [
+        "Simmering does not remove all alcohol from wine or beer in a sauce.",
+        "Stock with a splash of vinegar or lemon can stand in for wine; vanilla extract and some vinegars contain small amounts of alcohol."
+      ]
+    }
+  ],
+  "allergen": [
+    {
+      "allergen_id": "gluten",
+      "name": "Cereals containing gluten",
+      "description": "Wheat, rye, barley and oats; hidden in soy sauce, beer, stock cubes, many chili pastes and breadcrumbs."
+    },
+    {
+      "allergen_id": "crustaceans",
+      "name": "Crustaceans",
+      "description": "Prawns, shrimp, crab and lobster, including dried shrimp and shrimp paste."
+    },
+    {
+      "allergen_id": "eggs",
+      "name": "Eggs",
+      "description": "Eggs and egg yolks; also in fresh pasta, mayonnaise and some fish cakes."
+    },
+    {
+      "allergen_id": "fish",
+      "name": "Fish",
+      "description": "All fish, including fish sauce, bonito flakes (dashi) and anchovy in sauces."
+    },
+    {
+      "allergen_id": "peanuts",
+      "name": "Peanuts",
+      "description": "Peanuts and peanut oil or butter."
+    },
+    {
+      "allergen_id": "soy",
+      "name": "Soybeans",
+      "description": "Soybeans and soy products: tofu, miso, soy sauce, fermented bean pastes, soybean sprouts."
+    },
+    {
+      "allergen_id": "milk",
+      "name": "Milk",
+      "description": "Milk and dairy products, including butter, ghee, cream, yogurt and cheese."
+    },
+    {
+      "allergen_id": "tree_nuts",
+      "name": "Tree nuts",
+      "description": "Almonds, cashews, walnuts, hazelnuts, pistachios and other tree nuts."
+    },
+    {
+      "allergen_id": "celery",
+      "name": "Celery",
+      "description": "Celery stalks, leaves, seed and celeriac; often in stock and soup bases."
+    },
+    {
+      "allergen_id": "mustard",
+      "name": "Mustard",
+      "description": "Mustard seeds, powder, leaves and prepared mustard."
+    },
+    {
+      "allergen_id": "sesame",
+      "name": "Sesame",
+      "description": "Sesame seeds, tahini and sesame oil."
+    },
+    {
+      "allergen_id": "sulphites",
+      "name": "Sulphur dioxide and sulphites",
+      "description": "Above 10 mg/kg; common in wine, vinegar, dried fruit and some cured products."
+    },
+    {
+      "allergen_id": "lupin",
+      "name": "Lupin",
+      "description": "Lupin flour and seeds, sometimes in gluten-free bakery products."
+    },
+    {
+      "allergen_id": "molluscs",
+      "name": "Molluscs",
+      "description": "Snails, squid, octopus, mussels, clams, oysters and oyster sauce."
+    }
+  ]
+}
