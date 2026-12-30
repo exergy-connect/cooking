@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "timestamp": "2026-12-30T04:07:45Z",
+  "version": 3,
+  "timestamp": "2026-12-30T04:32:55Z",
   "model": {
     "name": "Cuisine Model",
     "version": "26.12.30.1",
@@ -96,6 +96,13 @@
         "author": "jbemmel",
         "note": "(no change) Check that the workflow consolidates all inputs",
         "git_commit_hash": "9697ed288e213b4e2d9a4dcaff8555aef0ae0359"
+      },
+      "000000000003": {
+        "id": 3,
+        "timestamp": "2026-12-30T04:32:55Z",
+        "author": "jbemmel",
+        "note": "(no change) CI consolidate after changes to xframe/model/diet-model.json xframe/model/ingredient-model.json xframe/model/occasion-model.json xframe/model/recipe-model.json (e6ad06d9e400bf8c80ddf7453b78de714c674a55)",
+        "git_commit_hash": "e6ad06d9e400bf8c80ddf7453b78de714c674a55"
       }
     },
     "cuisine": {
