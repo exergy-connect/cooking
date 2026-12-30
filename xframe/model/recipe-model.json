@@ -1,6 +1,6 @@
 {
   "name": "Recipe Model",
-  "version": "26.12.30.3",
+  "version": "26.12.30.4",
   "author": "Exergy ∞ LLC",
   "description": "Recipes with their origin and dates, ingredients with quantities, steps, portion sizes, seasons, occasions, diets, dietary adaptations and wine pairings. Each recipe belongs to a cuisine and carries an origin year (negative for BCE) so a browser can place it on a timeline and colour it by age, the way the Physics browser does for theories. Quantities are for the recipe's stated servings.",
   "entities": [
@@ -891,12 +891,13 @@
               },
               {
                 "name": "language",
-                "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian.",
+                "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
                 "required": true,
                 "type": {
                   "primitive": "string",
                   "enum": [
-                    "it"
+                    "it",
+                    "es"
                   ]
                 }
               }

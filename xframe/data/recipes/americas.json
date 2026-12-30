@@ -427,6 +427,72 @@
               "preparation": "semi"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Mole poblano",
+          "summary": "Pavo en una salsa oscura y compleja de varios chiles secos, frutos secos, semillas, especias, fruta deshidratada y chocolate.",
+          "portion_note": "una pieza de pavo con salsa, arroz y tortillas",
+          "steps": [
+            "Cuece el pavo a fuego lento en agua con sal hasta que esté tierno y reserva el caldo.",
+            "Tuesta brevemente los chiles en una sartén sin aceite, ponlos en remojo en agua caliente durante 20 minutos y escúrrelos.",
+            "En la manteca de cerdo, fríe por turnos los frutos secos, el sésamo, las pasas, la tortilla, el pan, las especias, la cebolla y el ajo; asa los tomates y los tomatillos hasta que se tuesten por fuera.",
+            "Tritura todo con los chiles y un poco de caldo hasta obtener una pasta homogénea, y pásala por un colador si hace falta.",
+            "Fríe la pasta en un poco de manteca, removiendo, hasta que se oscurezca; añade el chocolate, el azúcar y el caldo, y cuece a fuego lento hasta obtener una salsa que cubra bien.",
+            "Añade el pavo y deja que se caliente bien. Sirve espolvoreado con semillas de sésamo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "en trozos, o pollo"
+            },
+            {
+              "position": 2,
+              "preparation": "seco, sin semillas"
+            },
+            {
+              "position": 3,
+              "preparation": "seco, sin semillas"
+            },
+            {
+              "position": 4,
+              "preparation": "seco, sin semillas"
+            },
+            {
+              "position": 5,
+              "preparation": "seco"
+            },
+            {
+              "position": 9,
+              "preparation": "cortada en rodajas"
+            },
+            {
+              "position": 13,
+              "preparation": "y unas cuantas más para decorar"
+            },
+            {
+              "position": 15,
+              "preparation": "dura"
+            },
+            {
+              "position": 16,
+              "preparation": "una rebanada, duro"
+            },
+            {
+              "position": 17,
+              "preparation": "en rama"
+            },
+            {
+              "position": 20,
+              "preparation": "en grano"
+            },
+            {
+              "position": 21,
+              "preparation": "en grano"
+            }
+          ]
         }
       ]
     },
@@ -636,6 +702,45 @@
             {
               "position": 6,
               "preparation": "senza semi, a dadini"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Guacamole",
+          "summary": "Aguacate maduro machacado con lima, cebolla, chile, cilantro y sal.",
+          "portion_note": "un cuenco pequeño para mojar, con totopos",
+          "steps": [
+            "Machaca en un molcajete la cebolla, el chile, la mitad del cilantro y una pizca de sal hasta formar una pasta (o aplástalos con un tenedor).",
+            "Añade el aguacate y aplástalo, dejando algo de textura.",
+            "Incorpora el zumo de lima, el tomate y el resto del cilantro; prueba de sal y sirve enseguida."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "maduro"
+            },
+            {
+              "position": 2,
+              "preparation": "exprimida"
+            },
+            {
+              "position": 3,
+              "preparation": "picada finamente"
+            },
+            {
+              "position": 4,
+              "preparation": "picado finamente"
+            },
+            {
+              "position": 5,
+              "preparation": "picado"
+            },
+            {
+              "position": 6,
+              "preparation": "sin semillas y cortados en dados"
             }
           ]
         }
@@ -961,6 +1066,73 @@
               "preparation": "ammollate in acqua calda"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tamales rojos (tamales de cerdo en chile rojo)",
+          "summary": "Masa de maíz batida con manteca de cerdo, rellena de cerdo en salsa de chile rojo, envuelta en hojas de maíz y cocida al vapor.",
+          "portion_note": "tres tamales",
+          "steps": [
+            "Cuece el cerdo a fuego lento en agua con sal hasta que se deshebre con facilidad; reserva el caldo.",
+            "Pon los chiles en remojo en agua caliente, tritúralos con el ajo, el comino, el orégano y caldo, y luego cuécelos a fuego lento con el cerdo deshebrado hasta que espese.",
+            "Bate la manteca hasta que esté esponjosa y luego incorpora, sin dejar de batir, la masa harina, la levadura química, la sal y el caldo tibio, hasta que una cucharada de masa flote en el agua.",
+            "Extiende masa sobre cada hoja ablandada, añade una cucharada de relleno, dobla la hoja y coloca los tamales de pie en una vaporera.",
+            "Cuece al vapor hasta que la masa se despegue limpiamente de la hoja."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "en trozos grandes",
+              "group": "relleno"
+            },
+            {
+              "position": 2,
+              "preparation": "seco, sin semillas",
+              "group": "relleno"
+            },
+            {
+              "position": 3,
+              "preparation": "seco, sin semillas",
+              "group": "relleno"
+            },
+            {
+              "position": 4,
+              "group": "relleno"
+            },
+            {
+              "position": 5,
+              "preparation": "molido",
+              "group": "relleno"
+            },
+            {
+              "position": 6,
+              "group": "relleno"
+            },
+            {
+              "position": 8,
+              "group": "masa"
+            },
+            {
+              "position": 9,
+              "preparation": "blanda",
+              "group": "masa"
+            },
+            {
+              "position": 10,
+              "group": "masa"
+            },
+            {
+              "position": 11,
+              "preparation": "tibio",
+              "group": "masa"
+            },
+            {
+              "position": 12,
+              "preparation": "remojadas en agua caliente"
+            }
+          ]
         }
       ]
     },
@@ -1225,6 +1397,56 @@
               "position": 9,
               "preparation": "lessata, tagliata a rondelle",
               "group": "per servire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Ceviche peruano",
+          "summary": "Pescado blanco crudo marinado brevemente en zumo de lima con cebolla morada, ají y sal, servido con boniato y maíz.",
+          "portion_note": "un plato con boniato y maíz",
+          "steps": [
+            "Hierve el boniato y el maíz y déjalos enfriar.",
+            "Sazona el pescado con la sal, el ajo y el ají.",
+            "Vierte por encima el zumo de lima y mezcla durante dos minutos, hasta que el exterior se vuelva opaco.",
+            "Añade la cebolla y el cilantro y sirve enseguida con el boniato y el maíz; el jugo (leche de tigre) se puede beber en un vaso."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "muy fresco, corvina o lubina, en dados de 2 cm"
+            },
+            {
+              "position": 2,
+              "preparation": "exprimida (unos 250 ml de zumo)"
+            },
+            {
+              "position": 3,
+              "preparation": "cortada en rodajas muy finas, enjuagada"
+            },
+            {
+              "position": 4,
+              "preparation": "picado finamente, o habanero"
+            },
+            {
+              "position": 5,
+              "preparation": "rallado"
+            },
+            {
+              "position": 6,
+              "preparation": "picado"
+            },
+            {
+              "position": 8,
+              "preparation": "hervido y cortado en rodajas",
+              "group": "para servir"
+            },
+            {
+              "position": 9,
+              "preparation": "hervida, cortada en rodajas",
+              "group": "para servir"
             }
           ]
         }
@@ -1549,6 +1771,77 @@
               "position": 12,
               "preparation": "macinati",
               "group": "ripieno"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tarta de calabaza",
+          "summary": "Crema especiada de calabaza, huevos y leche evaporada horneada sobre una base de masa quebrada, que se sirve después de la cena de Acción de Gracias.",
+          "portion_note": "una porción, 1/8 de una tarta de 23 cm",
+          "steps": [
+            "Integra la mantequilla en la harina y la sal frotando con los dedos, liga con agua helada, envuelve la masa y refrigérala durante 30 minutos.",
+            "Estira la masa, forra con ella un molde para tarta de 23 cm y hornéala en blanco a 200 °C durante 15 minutos.",
+            "Bate la calabaza, la leche evaporada, los huevos, el azúcar y las especias hasta obtener una mezcla homogénea.",
+            "Vierte la mezcla en la base y hornea a 180 °C hasta que los bordes estén cuajados y el centro aún tiemble ligeramente.",
+            "Deja enfriar por completo, al menos dos horas, antes de cortar."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "masa"
+            },
+            {
+              "position": 2,
+              "preparation": "fría, en dados",
+              "group": "masa"
+            },
+            {
+              "position": 3,
+              "group": "masa"
+            },
+            {
+              "position": 4,
+              "preparation": "helada",
+              "group": "masa"
+            },
+            {
+              "position": 5,
+              "group": "relleno"
+            },
+            {
+              "position": 6,
+              "group": "relleno"
+            },
+            {
+              "position": 7,
+              "group": "relleno"
+            },
+            {
+              "position": 8,
+              "group": "relleno"
+            },
+            {
+              "position": 9,
+              "preparation": "molida",
+              "group": "relleno"
+            },
+            {
+              "position": 10,
+              "preparation": "molido",
+              "group": "relleno"
+            },
+            {
+              "position": 11,
+              "preparation": "rallada",
+              "group": "relleno"
+            },
+            {
+              "position": 12,
+              "preparation": "molido",
+              "group": "relleno"
             }
           ]
         }

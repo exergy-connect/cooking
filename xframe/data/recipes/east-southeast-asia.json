@@ -291,6 +291,56 @@
               "group": "guarnizione"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Mapo tofu",
+          "summary": "Tofu tierno y carne picada de ternera en una salsa muy picante, que adormece la boca, de pasta de habas y chile, soja negra fermentada y pimienta de Sichuan.",
+          "portion_note": "una ración con arroz, como uno de varios platos para compartir",
+          "steps": [
+            "Escalda los dados de tofu en agua con sal a fuego suave durante dos minutos y escúrrelos.",
+            "Fríe la carne en el aceite hasta que esté crujiente y dorada.",
+            "Añade el doubanjiang y sofríe hasta que el aceite se vuelva rojo; después añade la soja negra fermentada, el aceite de chile, el ajo y el jengibre.",
+            "Incorpora el caldo, la salsa de soja y el tofu y cuece a fuego suave, empujando en lugar de remover para que el tofu se mantenga entero.",
+            "Espesa con la maicena disuelta, añadiéndola en dos o tres veces; sirve con pimienta de Sichuan y cebolleta esparcidas por encima."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "blando, cortado en dados de 2 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "pasta de habas y chile de Pixian"
+            },
+            {
+              "position": 5,
+              "preparation": "soja negra fermentada, picada"
+            },
+            {
+              "position": 7,
+              "preparation": "picado"
+            },
+            {
+              "position": 8,
+              "preparation": "fresco, picado"
+            },
+            {
+              "position": 11,
+              "preparation": "disuelta en 3 cucharadas de agua"
+            },
+            {
+              "position": 12,
+              "preparation": "tostada y molida"
+            },
+            {
+              "position": 13,
+              "preparation": "cortadas en rodajas",
+              "group": "para decorar"
+            }
+          ]
         }
       ]
     },
@@ -617,6 +667,75 @@
               "group": "salsa"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Jiaozi (empanadillas de cerdo y col)",
+          "summary": "Empanadillas hervidas en forma de media luna, de masa fina de trigo rellena de cerdo, col china, jengibre y cebolleta, que se comen en el Año Nuevo chino.",
+          "portion_note": "diez empanadillas",
+          "steps": [
+            "Mezcla la harina y el agua hasta obtener una masa firme, amásala hasta que quede lisa y déjala reposar tapada durante 30 minutos.",
+            "Mezcla los ingredientes del relleno, removiendo siempre en el mismo sentido hasta que la mezcla quede pegajosa.",
+            "Forma un cilindro con la masa, córtalo en 40 trozos y estira cada uno en un disco fino de unos 8 cm de diámetro.",
+            "Pon una cucharadita de relleno en cada disco, dóblalo en forma de media luna y pliega el borde para sellarlo.",
+            "Hierve las empanadillas por tandas; cada vez que el agua vuelva a hervir, añade una taza de agua fría, y cuando hierva por tercera vez, las empanadillas estarán listas.",
+            "Sírvelas con la salsa para mojar de vinagre y soja. Esconder una moneda en una de las empanadillas es una costumbre de Año Nuevo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "común"
+            },
+            {
+              "position": 2,
+              "preparation": "fría"
+            },
+            {
+              "position": 3,
+              "group": "relleno"
+            },
+            {
+              "position": 4,
+              "preparation": "picada finamente, salada y exprimida",
+              "group": "relleno"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, rallado",
+              "group": "relleno"
+            },
+            {
+              "position": 6,
+              "preparation": "picadas finamente",
+              "group": "relleno"
+            },
+            {
+              "position": 7,
+              "group": "relleno"
+            },
+            {
+              "position": 8,
+              "group": "relleno"
+            },
+            {
+              "position": 9,
+              "group": "relleno"
+            },
+            {
+              "position": 10,
+              "group": "relleno"
+            },
+            {
+              "position": 11,
+              "group": "para mojar"
+            },
+            {
+              "position": 12,
+              "group": "para mojar"
+            }
+          ]
         }
       ]
     },
@@ -851,6 +970,52 @@
               "position": 7,
               "preparation": "affettati sottili",
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Sopa de miso",
+          "summary": "Caldo dashi con miso, tofu sedoso, wakame y cebolleta, parte de la comida diaria japonesa de una sopa y tres platos.",
+          "portion_note": "un cuenco lacado pequeño",
+          "steps": [
+            "Prepara el dashi: deja el kombu en remojo en el agua durante 30 minutos, caliéntalo hasta justo antes de que empiece a hervir y retíralo, añade el katsuobushi, cuece a fuego suave un minuto, deja reposar y cuela.",
+            "Lleva 800 ml de dashi a un hervor suave y añade el tofu y el wakame.",
+            "Disuelve el miso en un cucharón de dashi caliente y vuelve a incorporarlo removiendo; no dejes que vuelva a hervir.",
+            "Sirve enseguida con la cebolleta."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "dashi"
+            },
+            {
+              "position": 2,
+              "preparation": "un trozo de 10 cm",
+              "group": "dashi"
+            },
+            {
+              "position": 3,
+              "group": "dashi"
+            },
+            {
+              "position": 4,
+              "preparation": "seco, rehidratado en remojo"
+            },
+            {
+              "position": 5,
+              "preparation": "sedoso, en dados"
+            },
+            {
+              "position": 6,
+              "preparation": "blanco o mixto"
+            },
+            {
+              "position": 7,
+              "preparation": "cortadas en rodajas finas",
+              "group": "para decorar"
             }
           ]
         }
@@ -1121,6 +1286,60 @@
               "position": 10,
               "preparation": "la scorza, a striscioline sottili",
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Ozōni (sopa de Año Nuevo al estilo de Kantō)",
+          "summary": "Sopa clara de dashi con mochi a la parrilla, pollo, kamaboko y verduras de hoja, que se toma la mañana de Año Nuevo.",
+          "portion_note": "un cuenco con uno o dos mochi",
+          "steps": [
+            "Prepara el dashi: deja el kombu en remojo en el agua durante 30 minutos, caliéntalo hasta justo antes de que empiece a hervir y retíralo, añade el katsuobushi, cuece a fuego suave un minuto, deja reposar y cuela.",
+            "Cuece el pollo en el dashi a fuego suave hasta que esté hecho; sazona con la salsa de soja y la sal.",
+            "Asa o tuesta los mochi hasta que se inflen y se doren ligeramente.",
+            "Pon mochi, kamaboko y komatsuna en cada cuenco, vierte por encima el caldo caliente con el pollo y termina con la piel de yuzu."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "group": "dashi"
+            },
+            {
+              "position": 2,
+              "preparation": "un trozo de 10 cm",
+              "group": "dashi"
+            },
+            {
+              "position": 3,
+              "group": "dashi"
+            },
+            {
+              "position": 4,
+              "preparation": "deshuesados, en trozos de un bocado"
+            },
+            {
+              "position": 5,
+              "preparation": "clara (usukuchi)"
+            },
+            {
+              "position": 7,
+              "preparation": "kirimochi cuadrado"
+            },
+            {
+              "position": 8,
+              "preparation": "en lonchas"
+            },
+            {
+              "position": 9,
+              "preparation": "escaldada, cortada en trozos de 4 cm"
+            },
+            {
+              "position": 10,
+              "preparation": "la piel, en tiras finas",
+              "group": "para decorar"
             }
           ]
         }
@@ -1455,6 +1674,67 @@
               "preparation": "tostati"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Bibimbap",
+          "summary": "Arroz cubierto de verduras aliñadas, ternera, un huevo frito y gochujang, que se mezcla en la mesa.",
+          "portion_note": "un cuenco grande",
+          "steps": [
+            "Marina la ternera en la mitad de la salsa de soja con el azúcar, un diente de ajo y un poco de aceite de sésamo.",
+            "Aliña por separado las espinacas escaldadas y los brotes con aceite de sésamo, ajo y sal.",
+            "Saltea la zanahoria, el calabacín y las setas de uno en uno en un poco de aceite, y después saltea la ternera.",
+            "Fríe los huevos por un solo lado, con la yema hacia arriba.",
+            "Pon arroz en cada cuenco, coloca las verduras y la ternera alrededor por encima, y añade un huevo, gochujang y semillas de sésamo; mézclalo todo bien antes de comer."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cocido"
+            },
+            {
+              "position": 2,
+              "preparation": "en tiras finas"
+            },
+            {
+              "position": 3,
+              "preparation": "para la ternera y las verduras"
+            },
+            {
+              "position": 5,
+              "preparation": "machacado"
+            },
+            {
+              "position": 7,
+              "preparation": "escaldadas y escurridas"
+            },
+            {
+              "position": 8,
+              "preparation": "escaldados"
+            },
+            {
+              "position": 9,
+              "preparation": "en juliana"
+            },
+            {
+              "position": 10,
+              "preparation": "en juliana"
+            },
+            {
+              "position": 11,
+              "preparation": "laminadas"
+            },
+            {
+              "position": 14,
+              "preparation": "aligerado con un poco de aceite de sésamo y agua"
+            },
+            {
+              "position": 15,
+              "preparation": "tostadas"
+            }
+          ]
         }
       ]
     },
@@ -1716,6 +1996,49 @@
             {
               "position": 10,
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tteokguk (sopa de pasta de arroz)",
+          "summary": "Rodajas de pasta de arroz en un caldo claro de ternera con tiras de huevo, alga nori y cebolleta, que se toma en el Año Nuevo coreano.",
+          "portion_note": "un cuenco grande",
+          "steps": [
+            "Cuece el pecho de ternera a fuego suave en el agua con el ajo hasta que esté tierno; sácalo, desmenúzalo y reserva el caldo.",
+            "Sazona el caldo con la salsa de soja para sopas y la sal y llévalo a ebullición.",
+            "Añade las rodajas de pasta de arroz y cuécelas hasta que estén blandas y floten.",
+            "Reparte la sopa en cuencos con un cucharón y cubre con la ternera, las tiras de huevo, el gim, la cebolleta, el aceite de sésamo y la pimienta."
+          ],
+          "lines": [
+            {
+              "position": 3,
+              "preparation": "machacado"
+            },
+            {
+              "position": 4,
+              "preparation": "cortados en diagonal, en remojo 30 minutos"
+            },
+            {
+              "position": 7,
+              "preparation": "con la clara y la yema separadas, fritos en láminas finas y cortados en tiras",
+              "group": "para decorar"
+            },
+            {
+              "position": 8,
+              "preparation": "en lámina, tostado y desmenuzado",
+              "group": "para decorar"
+            },
+            {
+              "position": 9,
+              "preparation": "cortadas en rodajas",
+              "group": "para decorar"
+            },
+            {
+              "position": 10,
+              "group": "para decorar"
             }
           ]
         }
@@ -2061,6 +2384,73 @@
             {
               "position": 16,
               "group": "guarnizione"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Pad thai",
+          "summary": "Fideos de arroz salteados con tamarindo, salsa de pescado, azúcar de palma, huevo, tofu y gambas secas, cubiertos de cacahuetes y lima.",
+          "portion_note": "un plato",
+          "steps": [
+            "Cuece a fuego suave el tamarindo, la salsa de pescado y el azúcar de palma hasta que el azúcar se disuelva.",
+            "Saltea el ajo, la chalota, el tofu, las gambas secas y las gambas peladas en el aceite en un wok bien caliente.",
+            "Añade los fideos escurridos y la salsa y mezcla hasta que los fideos estén blandos.",
+            "Aparta todo a un lado, revuelve los huevos y después mézclalo todo con los brotes de soja y el cebollino.",
+            "Sirve con cacahuetes, lima y copos de guindilla."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "planos y secos (sen lek), remojados en agua tibia"
+            },
+            {
+              "position": 2,
+              "group": "salsa"
+            },
+            {
+              "position": 3,
+              "group": "salsa"
+            },
+            {
+              "position": 4,
+              "group": "salsa"
+            },
+            {
+              "position": 6,
+              "preparation": "picado"
+            },
+            {
+              "position": 7,
+              "preparation": "picada"
+            },
+            {
+              "position": 8,
+              "preparation": "firme, en dados pequeños"
+            },
+            {
+              "position": 10,
+              "preparation": "peladas"
+            },
+            {
+              "position": 13,
+              "preparation": "en trozos de 4 cm"
+            },
+            {
+              "position": 14,
+              "preparation": "tostados, picados",
+              "group": "para decorar"
+            },
+            {
+              "position": 15,
+              "preparation": "en gajos",
+              "group": "para decorar"
+            },
+            {
+              "position": 16,
+              "group": "para decorar"
             }
           ]
         }
@@ -2458,6 +2848,76 @@
               "position": 21,
               "preparation": "affettato",
               "group": "per servire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Phở bò (sopa de fideos con ternera)",
+          "summary": "Caldo claro de ternera especiado con cebolla y jengibre tostados al fuego, anís estrellado y canela, sobre fideos de arroz planos con ternera en lonchas y hierbas frescas.",
+          "portion_note": "un cuenco grande con caldo",
+          "steps": [
+            "Escalda los huesos en agua hirviendo durante 5 minutos, escúrrelos y acláralos para que el caldo quede claro.",
+            "Tuesta la cebolla y el jengibre directamente sobre la llama o bajo el grill hasta que se chamusquen; tuesta las especias en una sartén sin aceite.",
+            "Cuece a fuego suave en el agua los huesos, el pecho, la cebolla, el jengibre, las especias y el azúcar cande, espumando; saca el pecho cuando esté tierno, al cabo de unas 2 horas.",
+            "Cuela el caldo y sazónalo con la salsa de pescado y la sal.",
+            "Cuece los fideos, ponlos en cuencos con el pecho en lonchas y el solomillo crudo, y vierte encima el caldo hirviendo para que se cocine la carne.",
+            "Sirve con las hierbas, los brotes, la lima y el chile aparte."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "de caña con tuétano y de rodilla, escaldados"
+            },
+            {
+              "position": 4,
+              "preparation": "partida por la mitad, chamuscada"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, partido por la mitad, chamuscado"
+            },
+            {
+              "position": 7,
+              "preparation": "en rama"
+            },
+            {
+              "position": 14,
+              "preparation": "planos (bánh phở)"
+            },
+            {
+              "position": 15,
+              "preparation": "en lonchas muy finas, crudo",
+              "group": "para servir"
+            },
+            {
+              "position": 16,
+              "group": "para servir"
+            },
+            {
+              "position": 17,
+              "group": "para servir"
+            },
+            {
+              "position": 18,
+              "preparation": "cortadas en rodajas",
+              "group": "para servir"
+            },
+            {
+              "position": 19,
+              "group": "para servir"
+            },
+            {
+              "position": 20,
+              "preparation": "en gajos",
+              "group": "para servir"
+            },
+            {
+              "position": 21,
+              "preparation": "cortado en rodajas",
+              "group": "para servir"
             }
           ]
         }

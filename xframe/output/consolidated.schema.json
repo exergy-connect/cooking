@@ -75,9 +75,10 @@
             "properties": {
               "language": {
                 "type": "string",
-                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
                 "enum": [
-                  "it"
+                  "it",
+                  "es"
                 ]
               },
               "name": {
@@ -301,9 +302,10 @@
             "properties": {
               "language": {
                 "type": "string",
-                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
                 "enum": [
-                  "it"
+                  "it",
+                  "es"
                 ]
               },
               "name": {
@@ -1125,9 +1127,10 @@
             },
             "language": {
               "type": "string",
-              "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian.",
+              "description": "Language of the text, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
               "enum": [
-                "it"
+                "it",
+                "es"
               ]
             }
           },

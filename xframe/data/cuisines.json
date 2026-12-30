@@ -13,6 +13,10 @@
         {
           "language": "it",
           "name": "Cucina paleobabilonese"
+        },
+        {
+          "language": "es",
+          "name": "Cocina paleobabilónica"
         }
       ]
     },
@@ -30,6 +34,10 @@
         {
           "language": "it",
           "name": "Cucina dell'antica Roma"
+        },
+        {
+          "language": "es",
+          "name": "Cocina de la antigua Roma"
         }
       ]
     },
@@ -47,6 +55,10 @@
         {
           "language": "it",
           "name": "Cucina inglese medievale"
+        },
+        {
+          "language": "es",
+          "name": "Cocina inglesa medieval"
         }
       ]
     },
@@ -60,6 +72,10 @@
         {
           "language": "it",
           "name": "Cucina italiana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina italiana"
         }
       ]
     },
@@ -73,6 +89,10 @@
         {
           "language": "it",
           "name": "Cucina francese"
+        },
+        {
+          "language": "es",
+          "name": "Cocina francesa"
         }
       ]
     },
@@ -86,6 +106,10 @@
         {
           "language": "it",
           "name": "Cucina spagnola"
+        },
+        {
+          "language": "es",
+          "name": "Cocina española"
         }
       ]
     },
@@ -100,6 +124,10 @@
         {
           "language": "it",
           "name": "Cucina valenciana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina valenciana"
         }
       ]
     },
@@ -113,6 +141,10 @@
         {
           "language": "it",
           "name": "Cucina greca"
+        },
+        {
+          "language": "es",
+          "name": "Cocina griega"
         }
       ]
     },
@@ -126,6 +158,10 @@
         {
           "language": "it",
           "name": "Cucina britannica"
+        },
+        {
+          "language": "es",
+          "name": "Cocina británica"
         }
       ]
     },
@@ -139,6 +175,10 @@
         {
           "language": "it",
           "name": "Cucina ebraica aschenazita"
+        },
+        {
+          "language": "es",
+          "name": "Cocina judía asquenazí"
         }
       ]
     },
@@ -152,6 +192,10 @@
         {
           "language": "it",
           "name": "Cucina marocchina"
+        },
+        {
+          "language": "es",
+          "name": "Cocina marroquí"
         }
       ]
     },
@@ -165,6 +209,10 @@
         {
           "language": "it",
           "name": "Cucina etiope"
+        },
+        {
+          "language": "es",
+          "name": "Cocina etíope"
         }
       ]
     },
@@ -178,6 +226,10 @@
         {
           "language": "it",
           "name": "Cucina dell'Africa occidentale"
+        },
+        {
+          "language": "es",
+          "name": "Cocina de África occidental"
         }
       ]
     },
@@ -191,6 +243,10 @@
         {
           "language": "it",
           "name": "Cucina levantina"
+        },
+        {
+          "language": "es",
+          "name": "Cocina levantina"
         }
       ]
     },
@@ -204,6 +260,10 @@
         {
           "language": "it",
           "name": "Cucina indiana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina india"
         }
       ]
     },
@@ -217,6 +277,10 @@
         {
           "language": "it",
           "name": "Cucina cinese"
+        },
+        {
+          "language": "es",
+          "name": "Cocina china"
         }
       ]
     },
@@ -231,6 +295,10 @@
         {
           "language": "it",
           "name": "Cucina del Sichuan"
+        },
+        {
+          "language": "es",
+          "name": "Cocina de Sichuan"
         }
       ]
     },
@@ -244,6 +312,10 @@
         {
           "language": "it",
           "name": "Cucina giapponese"
+        },
+        {
+          "language": "es",
+          "name": "Cocina japonesa"
         }
       ]
     },
@@ -257,6 +329,10 @@
         {
           "language": "it",
           "name": "Cucina coreana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina coreana"
         }
       ]
     },
@@ -270,6 +346,10 @@
         {
           "language": "it",
           "name": "Cucina thailandese"
+        },
+        {
+          "language": "es",
+          "name": "Cocina tailandesa"
         }
       ]
     },
@@ -283,6 +363,10 @@
         {
           "language": "it",
           "name": "Cucina vietnamita"
+        },
+        {
+          "language": "es",
+          "name": "Cocina vietnamita"
         }
       ]
     },
@@ -296,6 +380,10 @@
         {
           "language": "it",
           "name": "Cucina messicana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina mexicana"
         }
       ]
     },
@@ -309,6 +397,10 @@
         {
           "language": "it",
           "name": "Cucina peruviana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina peruana"
         }
       ]
     },
@@ -322,6 +414,10 @@
         {
           "language": "it",
           "name": "Cucina americana"
+        },
+        {
+          "language": "es",
+          "name": "Cocina estadounidense"
         }
       ]
     }

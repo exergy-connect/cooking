@@ -282,6 +282,54 @@
               "group": "per finire"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Risotto alla milanese",
+          "summary": "Risotto de Milán de color amarillo azafrán, cocinado con mantequilla, tuétano y caldo, y terminado con parmesano.",
+          "portion_note": "un cuenco poco profundo",
+          "steps": [
+            "Derrite la mantequilla con el tuétano y rehoga la cebolla sin que tome color.",
+            "Añade el arroz y remueve hasta que los granos estén calientes y bien impregnados.",
+            "Vierte el vino y deja que se evapore.",
+            "Añade el caldo caliente cazo a cazo, sin dejar de remover, y espera a que cada cazo se absorba antes de añadir el siguiente.",
+            "Incorpora el azafrán con su líquido y cocina hasta que el arroz esté cremoso pero todavía firme al morderlo.",
+            "Fuera del fuego, incorpora batiendo la mantequilla fría y el parmesano, tapa y deja reposar dos minutos antes de servir."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "mantenido caliente"
+            },
+            {
+              "position": 2,
+              "preparation": "en hebras, remojado en un cazo del caldo caliente"
+            },
+            {
+              "position": 4,
+              "preparation": "de vacuno, picado"
+            },
+            {
+              "position": 5,
+              "preparation": "picada finamente"
+            },
+            {
+              "position": 7,
+              "preparation": "seco"
+            },
+            {
+              "position": 8,
+              "preparation": "fría, en dados",
+              "group": "para terminar"
+            },
+            {
+              "position": 9,
+              "preparation": "rallado fino",
+              "group": "para terminar"
+            }
+          ]
         }
       ]
     },
@@ -508,6 +556,39 @@
             {
               "position": 7,
               "preparation": "per l'acqua della pasta"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Spaghetti alla carbonara",
+          "summary": "Pasta romana con guanciale crujiente, yemas de huevo, pecorino romano y abundante pimienta negra, cremosa sin necesidad de nata.",
+          "portion_note": "un plato, 100 g de pasta seca",
+          "steps": [
+            "Cuece los espaguetis en agua hirviendo bien salada hasta que estén justo al dente.",
+            "Mientras tanto, dora el guanciale en una sartén sin aceite a fuego medio hasta que suelte la grasa y quede crujiente; después apaga el fuego.",
+            "Bate las yemas, el huevo, el pecorino y la mayor parte de la pimienta hasta obtener una pasta espesa.",
+            "Escurre la pasta, reservando una taza del agua de cocción, y mézclala en la sartén del guanciale fuera del fuego.",
+            "Añade la mezcla de huevo con un chorrito del agua de la pasta y mezcla rápidamente hasta que quede cremosa; no dejes que el huevo se cuaje. Sirve con más pecorino y pimienta."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "cortado en tiras cortas"
+            },
+            {
+              "position": 5,
+              "preparation": "rallado fino, y un poco más para servir"
+            },
+            {
+              "position": 6,
+              "preparation": "molida gruesa"
+            },
+            {
+              "position": 7,
+              "preparation": "para el agua de la pasta"
             }
           ]
         }
@@ -876,6 +957,66 @@
               "group": "guarnizione"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Bœuf bourguignon",
+          "summary": "Ternera guisada lentamente en vino tinto con dados de panceta, cebollitas y champiñones.",
+          "portion_note": "un cucharón de guiso con verduras, acompañado de patatas o pan",
+          "steps": [
+            "Precalienta el horno a 160 °C. Dora la panceta en el aceite en una cazuela y luego retírala.",
+            "Seca bien la ternera y dórala por tandas en la grasa; resérvala.",
+            "Rehoga la cebolla y la zanahoria en la misma cazuela y luego incorpora el ajo, la harina y el concentrado de tomate.",
+            "Devuelve la ternera y la panceta a la cazuela, añade el vino, el caldo y las hierbas atadas en un manojo, y lleva a ebullición suave.",
+            "Tapa y guisa en el horno hasta que la ternera esté muy tierna.",
+            "Mientras tanto, dora las cebollitas y los champiñones en mantequilla; añádelos al guiso durante los últimos 20 minutos. Salpimienta y retira las hierbas."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cortada en dados de 5 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "cortada en rodajas"
+            },
+            {
+              "position": 5,
+              "preparation": "cortada en rodajas"
+            },
+            {
+              "position": 6,
+              "preparation": "machacado"
+            },
+            {
+              "position": 9,
+              "preparation": "un tinto joven de Borgoña"
+            },
+            {
+              "position": 11,
+              "preparation": "en ramitas"
+            },
+            {
+              "position": 13,
+              "preparation": "solo los tallos"
+            },
+            {
+              "position": 14,
+              "preparation": "peladas",
+              "group": "para decorar"
+            },
+            {
+              "position": 15,
+              "preparation": "pequeños, cortados en cuartos",
+              "group": "para decorar"
+            },
+            {
+              "position": 16,
+              "group": "para decorar"
+            }
+          ]
         }
       ]
     },
@@ -1158,6 +1299,55 @@
             {
               "position": 10,
               "preparation": "spezzettato"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Ratatouille",
+          "summary": "Guiso provenzal de berenjena, calabacín, pimientos y tomate en aceite de oliva con hierbas, la forma clásica de aprovechar la abundancia de finales del verano.",
+          "portion_note": "un cucharón generoso como plato principal, la mitad como guarnición",
+          "steps": [
+            "Fríe la berenjena en la mitad del aceite hasta que esté dorada; resérvala. Haz lo mismo con el calabacín.",
+            "Rehoga la cebolla y los pimientos en el aceite restante y luego añade el ajo.",
+            "Añade los tomates, el tomillo y el laurel, y cuece a fuego lento hasta que espese.",
+            "Devuelve la berenjena y el calabacín a la cazuela y cuece a fuego suave hasta que todo esté tierno pero sin deshacerse.",
+            "Salpimienta, retira el laurel y el tomillo, y termina con la albahaca troceada. Sirve caliente, templado o frío."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "cortada en rodajas"
+            },
+            {
+              "position": 3,
+              "preparation": "cortado en tiras"
+            },
+            {
+              "position": 4,
+              "preparation": "cortada en dados de 2 cm"
+            },
+            {
+              "position": 5,
+              "preparation": "cortado en dados de 2 cm"
+            },
+            {
+              "position": 6,
+              "preparation": "laminado"
+            },
+            {
+              "position": 7,
+              "preparation": "pelados y picados"
+            },
+            {
+              "position": 8,
+              "preparation": "en ramitas"
+            },
+            {
+              "position": 10,
+              "preparation": "troceada con las manos"
             }
           ]
         }
@@ -1456,6 +1646,51 @@
               "preparation": "pulite, cotte"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Paella valenciana",
+          "summary": "Arroz cocinado en una paellera ancha y poco profunda con pollo, conejo, judías verdes y garrofón, aromatizado con azafrán y romero.",
+          "portion_note": "un plato servido de la paellera, con algo de socarrat",
+          "steps": [
+            "Calienta el aceite en una paellera de 40 cm y dora el pollo y el conejo lentamente con un poco de sal.",
+            "Añade las judías verdes y el garrofón y sofríe unos minutos; luego, el tomate y el pimentón.",
+            "Vierte el agua, añade el azafrán y los caracoles, y cuece a fuego lento para hacer un caldo; prueba de sal.",
+            "Reparte el arroz de manera uniforme por toda la paellera y no vuelvas a removerlo. Cocina a fuego fuerte y luego bájalo a medida que el arroz absorbe el caldo.",
+            "Pon el romero por encima durante los últimos minutos, deja que se tueste el fondo (socarrat) y luego deja reposar la paellera fuera del fuego antes de servir."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "troceado en piezas pequeñas"
+            },
+            {
+              "position": 3,
+              "preparation": "troceado en piezas pequeñas"
+            },
+            {
+              "position": 4,
+              "preparation": "despuntadas y cortadas por la mitad"
+            },
+            {
+              "position": 5,
+              "preparation": "fresco, o seco y remojado (garrofó)"
+            },
+            {
+              "position": 6,
+              "preparation": "rallados"
+            },
+            {
+              "position": 11,
+              "preparation": "una ramita"
+            },
+            {
+              "position": 12,
+              "preparation": "limpios y cocidos"
+            }
+          ]
         }
       ]
     },
@@ -1695,6 +1930,46 @@
             {
               "position": 8,
               "preparation": "fredda"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Gazpacho",
+          "summary": "Sopa fría andaluza de tomate crudo, pepino, pimiento, ajo, pan, aceite de oliva y vinagre.",
+          "portion_note": "un cuenco o dos vasos altos",
+          "steps": [
+            "Tritura el tomate, el pepino, el pimiento, el ajo y el pan remojado hasta que quede muy fino.",
+            "Con la batidora en marcha, añade el aceite de oliva y después el vinagre y la sal.",
+            "Pásalo por un colador para que quede fino, aligéralo con agua fría y prueba.",
+            "Enfría en la nevera al menos dos horas y sirve muy frío."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "muy maduros, picados"
+            },
+            {
+              "position": 2,
+              "preparation": "pelado y picado"
+            },
+            {
+              "position": 3,
+              "preparation": "picado"
+            },
+            {
+              "position": 5,
+              "preparation": "del día anterior, remojado en agua"
+            },
+            {
+              "position": 6,
+              "preparation": "virgen extra"
+            },
+            {
+              "position": 8,
+              "preparation": "fría"
             }
           ]
         }
@@ -2053,6 +2328,74 @@
               "group": "besciamella"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Musaca",
+          "summary": "Capas horneadas de berenjena frita y cordero especiado en tomate, bajo una gruesa capa gratinada de bechamel.",
+          "portion_note": "un cuadrado, 1/6 de una fuente de 23 x 30 cm",
+          "steps": [
+            "Enjuaga y seca la berenjena salada y fríela (o úntala con aceite y ásala en el horno) hasta que esté dorada.",
+            "Dora el cordero con la cebolla y el ajo, añade el vino, los tomates, la canela y la pimienta de Jamaica, y cuece a fuego lento hasta que espese.",
+            "Para la bechamel, cocina juntas la mantequilla y la harina, incorpora la leche batiendo con unas varillas y cuece a fuego lento hasta que espese; fuera del fuego, incorpora batiendo las yemas, la nuez moscada y la mitad del queso.",
+            "En una fuente, coloca por capas la mitad de la berenjena, toda la carne y el resto de la berenjena; extiende la bechamel por encima y espolvorea el queso restante.",
+            "Hornea a 180 °C hasta que esté muy dorada y luego deja reposar 20 minutos antes de cortar."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "cortada en rodajas de 1 cm de grosor y salada"
+            },
+            {
+              "position": 4,
+              "preparation": "picada finamente"
+            },
+            {
+              "position": 5,
+              "preparation": "machacado"
+            },
+            {
+              "position": 7,
+              "preparation": "de lata"
+            },
+            {
+              "position": 8,
+              "preparation": "molida"
+            },
+            {
+              "position": 9,
+              "preparation": "molida"
+            },
+            {
+              "position": 10,
+              "group": "bechamel"
+            },
+            {
+              "position": 11,
+              "group": "bechamel"
+            },
+            {
+              "position": 12,
+              "preparation": "tibia",
+              "group": "bechamel"
+            },
+            {
+              "position": 13,
+              "group": "bechamel"
+            },
+            {
+              "position": 14,
+              "preparation": "rallada",
+              "group": "bechamel"
+            },
+            {
+              "position": 15,
+              "preparation": "rallado, o parmesano",
+              "group": "bechamel"
+            }
+          ]
         }
       ]
     },
@@ -2367,6 +2710,51 @@
               "preparation": "per lo stampo"
             }
           ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Pudin de Navidad",
+          "summary": "Pudin oscuro y contundente cocido al vapor, de fruta desecada, sebo, miga de pan, especias y brandy, que se prepara con semanas de antelación y se sirve flambeado.",
+          "portion_note": "una porción, 1/8 de un pudin de 1,2 litros",
+          "steps": [
+            "Deja la fruta desecada y la piel confitada en remojo toda la noche en el brandy, la cerveza stout y el zumo de naranja.",
+            "Mezcla todos los ingredientes restantes con la fruta remojada; tradicionalmente esto se hace el Stir-up Sunday, y todos los de la casa participan removiendo.",
+            "Pasa la mezcla a un molde para pudin de 1,2 litros untado con mantequilla, presionándola bien, cúbrelo con papel de horno plisado y papel de aluminio, y átalo con cordel.",
+            "Cuece al vapor durante 6 horas, reponiendo el agua hirviendo. Deja enfriar, vuelve a cubrirlo y guárdalo en un lugar fresco de 4 a 8 semanas.",
+            "El día de Navidad, vuelve a cocerlo al vapor durante 2 horas, desmóldalo y, si quieres, flambéalo con brandy templado."
+          ],
+          "lines": [
+            {
+              "position": 4,
+              "preparation": "picada"
+            },
+            {
+              "position": 7,
+              "preparation": "la ralladura y el zumo"
+            },
+            {
+              "position": 8,
+              "preparation": "rallado"
+            },
+            {
+              "position": 9,
+              "preparation": "blanca y fresca"
+            },
+            {
+              "position": 10,
+              "preparation": "con levadura incorporada"
+            },
+            {
+              "position": 14,
+              "preparation": "batidos"
+            },
+            {
+              "position": 15,
+              "preparation": "para untar el molde"
+            }
+          ]
         }
       ]
     },
@@ -2615,6 +3003,42 @@
             {
               "position": 9,
               "group": "per servire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Latkes de patata",
+          "summary": "Tortitas fritas y crujientes de patata y cebolla ralladas, que se comen en Janucá con nata agria o compota de manzana.",
+          "portion_note": "cuatro latkes",
+          "steps": [
+            "Escurre con fuerza la patata y la cebolla ralladas en un paño para eliminar todo el líquido posible; conserva el almidón que se deposita en el fondo del líquido.",
+            "Mezcla la patata, la cebolla y el almidón con los huevos, la harina de matzá, la sal y la pimienta.",
+            "Calienta 1 cm de aceite en una sartén de fondo grueso y fríe cucharadas aplanadas de la mezcla hasta que estén muy doradas y crujientes por ambos lados.",
+            "Escúrrelas sobre papel absorbente y sírvelas calientes con nata agria o compota de manzana."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "harinosas, peladas y ralladas en tiras gruesas"
+            },
+            {
+              "position": 2,
+              "preparation": "rallada"
+            },
+            {
+              "position": 7,
+              "preparation": "para freír"
+            },
+            {
+              "position": 8,
+              "group": "para servir"
+            },
+            {
+              "position": 9,
+              "group": "para servir"
             }
           ]
         }

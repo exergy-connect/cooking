@@ -1,6 +1,6 @@
 {
   "name": "Ingredient Model",
-  "version": "26.12.30.2",
+  "version": "26.12.30.3",
   "author": "Exergy ∞ LLC",
   "description": "Ingredients used by recipes, with the properties diet and allergen filters need (allergens, animal origin, alcohol) and the months a fresh ingredient is in season, so recipes can be filtered by diet and suggested by season.",
   "entities": [
@@ -134,12 +134,13 @@
               "composite": [
                 {
                   "name": "language",
-                  "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian.",
+                  "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
                   "required": true,
                   "type": {
                     "primitive": "string",
                     "enum": [
-                      "it"
+                      "it",
+                      "es"
                     ]
                   }
                 },
