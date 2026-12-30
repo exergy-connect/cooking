@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "timestamp": "2026-12-30T03:54:47Z",
+  "version": 2,
+  "timestamp": "2026-12-30T04:07:45Z",
   "model": {
     "name": "Cuisine Model",
     "version": "26.12.30.1",
@@ -89,6 +89,13 @@
         "timestamp": "2026-12-30T03:54:47Z",
         "author": "J vanBemmel",
         "note": "Initial cooking model: recipes with origins, dates and sources, cuisines, ingredients, occasions, seasons, diets, allergens, wine styles and credited photos; 32 sample recipes (forced --clean)"
+      },
+      "000000000002": {
+        "id": 2,
+        "timestamp": "2026-12-30T04:07:45Z",
+        "author": "jbemmel",
+        "note": "(no change) Check that the workflow consolidates all inputs",
+        "git_commit_hash": "9697ed288e213b4e2d9a4dcaff8555aef0ae0359"
       }
     },
     "cuisine": {
@@ -102,8 +109,7 @@
         },
         "summary": "Cooking of southern Mesopotamia known from the Yale culinary tablets: meat and vegetable stews built on fat, beer, onion, leek and garlic.",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "ancient-roman": {
         "cuisine_id": "ancient-roman",
@@ -116,8 +122,7 @@
         "summary": "Food of the Roman world, known from Cato, Apicius and other writers: cereals, cheese, olive oil, honey, wine and fish sauce.",
         "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Roman_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "medieval-english": {
         "cuisine_id": "medieval-english",
@@ -130,8 +135,7 @@
         "summary": "Court and household cooking of medieval England, known from rolls such as The Forme of Cury: almond milk, spices, sugar and colourful feast dishes.",
         "wikipedia": "https://en.wikipedia.org/wiki/Medieval_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "italian": {
         "cuisine_id": "italian",
@@ -140,8 +144,7 @@
         "summary": "Regional cooking built on pasta, rice, olive oil, cured pork and cheese, with strong local identities from Lombardy to Lazio.",
         "wikipedia": "https://en.wikipedia.org/wiki/Italian_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "french": {
         "cuisine_id": "french",
@@ -150,8 +153,7 @@
         "summary": "Bourgeois and regional French cooking: braises in wine, butter and stock-based sauces, and the vegetable dishes of Provence.",
         "wikipedia": "https://en.wikipedia.org/wiki/French_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "spanish": {
         "cuisine_id": "spanish",
@@ -160,8 +162,7 @@
         "summary": "Olive oil, garlic, paprika and saffron, from Andalusian cold soups to rice dishes of the east coast.",
         "wikipedia": "https://en.wikipedia.org/wiki/Spanish_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "valencian": {
         "cuisine_id": "valencian",
@@ -171,8 +172,7 @@
         "summary": "Rice cooking of the Valencia region and the Albufera lagoon, home of paella.",
         "wikipedia": "https://en.wikipedia.org/wiki/Valencian_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "greek": {
         "cuisine_id": "greek",
@@ -181,8 +181,7 @@
         "summary": "Olive oil, vegetables, lamb, cheese and herbs, with layered baked dishes and many fast-day versions.",
         "wikipedia": "https://en.wikipedia.org/wiki/Greek_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "british": {
         "cuisine_id": "british",
@@ -191,8 +190,7 @@
         "summary": "Roasts, pies and steamed puddings, with dried fruit and spice for festive baking.",
         "wikipedia": "https://en.wikipedia.org/wiki/British_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "ashkenazi-jewish": {
         "cuisine_id": "ashkenazi-jewish",
@@ -201,8 +199,7 @@
         "summary": "Cooking of the Jewish communities of Central and Eastern Europe, shaped by kashrut and the festival calendar.",
         "wikipedia": "https://en.wikipedia.org/wiki/Ashkenazi_Jewish_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "moroccan": {
         "cuisine_id": "moroccan",
@@ -211,8 +208,7 @@
         "summary": "Slow-cooked tagines and soups with saffron, ginger, cumin, preserved lemon and olives.",
         "wikipedia": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "ethiopian": {
         "cuisine_id": "ethiopian",
@@ -221,8 +217,7 @@
         "summary": "Spiced stews (wat) with berbere and niter kibbeh, eaten with injera, and many vegan fasting dishes.",
         "wikipedia": "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "west-african": {
         "cuisine_id": "west-african",
@@ -231,8 +226,7 @@
         "summary": "Rice, tomato, pepper and palm or groundnut oil, with one-pot rice dishes at the heart of celebrations.",
         "wikipedia": "https://en.wikipedia.org/wiki/West_African_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "levantine": {
         "cuisine_id": "levantine",
@@ -241,8 +235,7 @@
         "summary": "The meze tradition of the eastern Mediterranean: chickpeas, sesame, olive oil, lemon and herbs.",
         "wikipedia": "https://en.wikipedia.org/wiki/Levantine_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "indian": {
         "cuisine_id": "indian",
@@ -251,8 +244,7 @@
         "summary": "Regional cooking built on spice blends, legumes, rice and breads; North Indian Punjabi dishes are widely known abroad.",
         "wikipedia": "https://en.wikipedia.org/wiki/Indian_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "chinese": {
         "cuisine_id": "chinese",
@@ -261,8 +253,7 @@
         "summary": "Many regional traditions; wheat dumplings and noodles in the north, rice in the south.",
         "wikipedia": "https://en.wikipedia.org/wiki/Chinese_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "sichuan": {
         "cuisine_id": "sichuan",
@@ -272,8 +263,7 @@
         "summary": "Bold, numbing and hot flavours from chili bean paste, chili oil and Sichuan pepper.",
         "wikipedia": "https://en.wikipedia.org/wiki/Sichuan_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "japanese": {
         "cuisine_id": "japanese",
@@ -282,8 +272,7 @@
         "summary": "Rice, dashi, miso and soy, seasonal ingredients and a meal pattern of one soup and three dishes.",
         "wikipedia": "https://en.wikipedia.org/wiki/Japanese_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "korean": {
         "cuisine_id": "korean",
@@ -292,8 +281,7 @@
         "summary": "Rice, fermented pastes and sauces (gochujang, ganjang), banchan side dishes and rice cakes.",
         "wikipedia": "https://en.wikipedia.org/wiki/Korean_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "thai": {
         "cuisine_id": "thai",
@@ -302,8 +290,7 @@
         "summary": "Balances sour, sweet, salty and hot with tamarind, palm sugar, fish sauce, lime and chili.",
         "wikipedia": "https://en.wikipedia.org/wiki/Thai_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "vietnamese": {
         "cuisine_id": "vietnamese",
@@ -312,8 +299,7 @@
         "summary": "Clear broths, rice noodles, fish sauce and plenty of fresh herbs.",
         "wikipedia": "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "mexican": {
         "cuisine_id": "mexican",
@@ -322,8 +308,7 @@
         "summary": "Maize, chilies, beans and tomatoes from Mesoamerica, joined after 1521 by pork, lard and spices from Spain.",
         "wikipedia": "https://en.wikipedia.org/wiki/Mexican_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "peruvian": {
         "cuisine_id": "peruvian",
@@ -332,8 +317,7 @@
         "summary": "Coastal seafood, Andean potatoes and corn, and ají chilies, with Spanish, African, Chinese and Japanese influences.",
         "wikipedia": "https://en.wikipedia.org/wiki/Peruvian_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       },
       "american": {
         "cuisine_id": "american",
@@ -342,8 +326,7 @@
         "summary": "Regional cooking of the United States, with holiday dishes such as those of Thanksgiving.",
         "wikipedia": "https://en.wikipedia.org/wiki/American_cuisine",
         "c": 1,
-        "v": 1,
-        "f": 1
+        "v": 1
       }
     },
     "diet": {
@@ -369,8 +352,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Veganism",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "vegetarian": {
         "diet_id": "vegetarian",
@@ -391,8 +373,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Vegetarianism",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "pescatarian": {
         "diet_id": "pescatarian",
@@ -410,8 +391,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Pescetarianism",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "gluten_free": {
         "diet_id": "gluten_free",
@@ -427,8 +407,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Gluten-free_diet",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "dairy_free": {
         "diet_id": "dairy_free",
@@ -446,8 +425,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Milk_allergy",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "egg_free": {
         "diet_id": "egg_free",
@@ -465,8 +443,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Egg_allergy",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "nut_free": {
         "diet_id": "nut_free",
@@ -482,8 +459,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Tree_nut_allergy",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "shellfish_free": {
         "diet_id": "shellfish_free",
@@ -499,8 +475,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Shellfish_allergy",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "sesame_free": {
         "diet_id": "sesame_free",
@@ -513,8 +488,7 @@
           "Tahini, sesame oil and sesame seeds are central to Levantine, Korean and many Chinese dishes."
         ],
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "soy_free": {
         "diet_id": "soy_free",
@@ -527,8 +501,7 @@
           "Miso, tofu, soy sauce and bean pastes are soy; coconut aminos can replace soy sauce."
         ],
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "pork_free": {
         "diet_id": "pork_free",
@@ -542,8 +515,7 @@
           "Check sausages and stock for pork."
         ],
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "alcohol_free": {
         "diet_id": "alcohol_free",
@@ -555,8 +527,7 @@
           "Stock with a splash of vinegar or lemon can stand in for wine; vanilla extract and some vinegars contain small amounts of alcohol."
         ],
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       }
     },
     "allergen": {
@@ -565,112 +536,98 @@
         "name": "Cereals containing gluten",
         "description": "Wheat, rye, barley and oats; hidden in soy sauce, beer, stock cubes, many chili pastes and breadcrumbs.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "crustaceans": {
         "allergen_id": "crustaceans",
         "name": "Crustaceans",
         "description": "Prawns, shrimp, crab and lobster, including dried shrimp and shrimp paste.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "eggs": {
         "allergen_id": "eggs",
         "name": "Eggs",
         "description": "Eggs and egg yolks; also in fresh pasta, mayonnaise and some fish cakes.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "fish": {
         "allergen_id": "fish",
         "name": "Fish",
         "description": "All fish, including fish sauce, bonito flakes (dashi) and anchovy in sauces.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "peanuts": {
         "allergen_id": "peanuts",
         "name": "Peanuts",
         "description": "Peanuts and peanut oil or butter.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "soy": {
         "allergen_id": "soy",
         "name": "Soybeans",
         "description": "Soybeans and soy products: tofu, miso, soy sauce, fermented bean pastes, soybean sprouts.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "milk": {
         "allergen_id": "milk",
         "name": "Milk",
         "description": "Milk and dairy products, including butter, ghee, cream, yogurt and cheese.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "tree_nuts": {
         "allergen_id": "tree_nuts",
         "name": "Tree nuts",
         "description": "Almonds, cashews, walnuts, hazelnuts, pistachios and other tree nuts.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "celery": {
         "allergen_id": "celery",
         "name": "Celery",
         "description": "Celery stalks, leaves, seed and celeriac; often in stock and soup bases.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "mustard": {
         "allergen_id": "mustard",
         "name": "Mustard",
         "description": "Mustard seeds, powder, leaves and prepared mustard.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "sesame": {
         "allergen_id": "sesame",
         "name": "Sesame",
         "description": "Sesame seeds, tahini and sesame oil.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "sulphites": {
         "allergen_id": "sulphites",
         "name": "Sulphur dioxide and sulphites",
         "description": "Above 10 mg/kg; common in wine, vinegar, dried fruit and some cured products.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "lupin": {
         "allergen_id": "lupin",
         "name": "Lupin",
         "description": "Lupin flour and seeds, sometimes in gluten-free bakery products.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       },
       "molluscs": {
         "allergen_id": "molluscs",
         "name": "Molluscs",
         "description": "Snails, squid, octopus, mussels, clams, oysters and oyster sauce.",
         "c": 1,
-        "v": 1,
-        "f": 2
+        "v": 1
       }
     },
     "ingredient": {
@@ -680,8 +637,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "allspice": {
         "ingredient_id": "allspice",
@@ -689,8 +645,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "almond": {
         "ingredient_id": "almond",
@@ -701,8 +656,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "amchur": {
         "ingredient_id": "amchur",
@@ -710,8 +664,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "ancho-chili": {
         "ingredient_id": "ancho-chili",
@@ -719,8 +672,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "aniseed": {
         "ingredient_id": "aniseed",
@@ -728,8 +680,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "applesauce": {
         "ingredient_id": "applesauce",
@@ -737,8 +688,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "arugula": {
         "ingredient_id": "arugula",
@@ -754,8 +704,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "aubergine": {
         "ingredient_id": "aubergine",
@@ -768,8 +717,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "avocado": {
         "ingredient_id": "avocado",
@@ -777,8 +725,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bacon-lardons": {
         "ingredient_id": "bacon-lardons",
@@ -786,8 +733,7 @@
         "category": "meat",
         "animal_product": "pork",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "baking-powder": {
         "ingredient_id": "baking-powder",
@@ -795,8 +741,7 @@
         "category": "other",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "baking-soda": {
         "ingredient_id": "baking-soda",
@@ -804,8 +749,7 @@
         "category": "other",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "basil": {
         "ingredient_id": "basil",
@@ -819,8 +763,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bay-leaf": {
         "ingredient_id": "bay-leaf",
@@ -828,8 +771,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bean-sprout": {
         "ingredient_id": "bean-sprout",
@@ -837,8 +779,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-bone": {
         "ingredient_id": "beef-bone",
@@ -846,8 +787,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-brisket": {
         "ingredient_id": "beef-brisket",
@@ -855,8 +795,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-chuck": {
         "ingredient_id": "beef-chuck",
@@ -864,8 +803,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-mince": {
         "ingredient_id": "beef-mince",
@@ -873,8 +811,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-sirloin": {
         "ingredient_id": "beef-sirloin",
@@ -882,8 +819,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-stock": {
         "ingredient_id": "beef-stock",
@@ -894,8 +830,7 @@
         ],
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beef-suet": {
         "ingredient_id": "beef-suet",
@@ -906,8 +841,7 @@
         ],
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beer": {
         "ingredient_id": "beer",
@@ -919,8 +853,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "beetroot": {
         "ingredient_id": "beetroot",
@@ -935,8 +868,7 @@
           11
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "berbere": {
         "ingredient_id": "berbere",
@@ -944,8 +876,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "black-cardamom": {
         "ingredient_id": "black-cardamom",
@@ -953,8 +884,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "black-pepper": {
         "ingredient_id": "black-pepper",
@@ -962,8 +892,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "black-treacle": {
         "ingredient_id": "black-treacle",
@@ -971,8 +900,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "black-vinegar": {
         "ingredient_id": "black-vinegar",
@@ -983,8 +911,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bomba-rice": {
         "ingredient_id": "bomba-rice",
@@ -992,8 +919,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bone-marrow": {
         "ingredient_id": "bone-marrow",
@@ -1001,8 +927,7 @@
         "category": "meat",
         "animal_product": "beef",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "brandy": {
         "ingredient_id": "brandy",
@@ -1011,8 +936,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "bread": {
         "ingredient_id": "bread",
@@ -1023,8 +947,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "breadcrumb": {
         "ingredient_id": "breadcrumb",
@@ -1035,8 +958,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "brown-lentil": {
         "ingredient_id": "brown-lentil",
@@ -1044,8 +966,7 @@
         "category": "legume",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "brown-sugar": {
         "ingredient_id": "brown-sugar",
@@ -1053,8 +974,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "butter": {
         "ingredient_id": "butter",
@@ -1065,8 +985,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "butter-bean": {
         "ingredient_id": "butter-bean",
@@ -1079,8 +998,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "carnaroli-rice": {
         "ingredient_id": "carnaroli-rice",
@@ -1088,8 +1006,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "carrot": {
         "ingredient_id": "carrot",
@@ -1097,8 +1014,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cashew": {
         "ingredient_id": "cashew",
@@ -1109,8 +1025,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "celery": {
         "ingredient_id": "celery",
@@ -1127,8 +1042,7 @@
           11
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chicken": {
         "ingredient_id": "chicken",
@@ -1136,8 +1050,7 @@
         "category": "poultry",
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chicken-breast": {
         "ingredient_id": "chicken-breast",
@@ -1145,8 +1058,7 @@
         "category": "poultry",
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chicken-stock": {
         "ingredient_id": "chicken-stock",
@@ -1157,8 +1069,7 @@
         ],
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chicken-thigh": {
         "ingredient_id": "chicken-thigh",
@@ -1166,8 +1077,7 @@
         "category": "poultry",
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chickpea": {
         "ingredient_id": "chickpea",
@@ -1175,8 +1085,7 @@
         "category": "legume",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chili-flake": {
         "ingredient_id": "chili-flake",
@@ -1184,8 +1093,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chili-oil": {
         "ingredient_id": "chili-oil",
@@ -1193,8 +1101,7 @@
         "category": "condiment",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chipotle-chili": {
         "ingredient_id": "chipotle-chili",
@@ -1202,8 +1109,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "chopped-tomato": {
         "ingredient_id": "chopped-tomato",
@@ -1211,8 +1117,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cinnamon": {
         "ingredient_id": "cinnamon",
@@ -1220,8 +1125,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "clove": {
         "ingredient_id": "clove",
@@ -1229,8 +1133,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "coriander-leaf": {
         "ingredient_id": "coriander-leaf",
@@ -1238,8 +1141,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "coriander-seed": {
         "ingredient_id": "coriander-seed",
@@ -1247,8 +1149,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "corn-cob": {
         "ingredient_id": "corn-cob",
@@ -1261,8 +1162,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "corn-husk": {
         "ingredient_id": "corn-husk",
@@ -1270,8 +1170,7 @@
         "category": "other",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "corn-tortilla": {
         "ingredient_id": "corn-tortilla",
@@ -1279,8 +1178,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cornflour": {
         "ingredient_id": "cornflour",
@@ -1288,8 +1186,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "courgette": {
         "ingredient_id": "courgette",
@@ -1303,8 +1200,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cream": {
         "ingredient_id": "cream",
@@ -1315,8 +1211,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cucumber": {
         "ingredient_id": "cucumber",
@@ -1330,8 +1225,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "cumin": {
         "ingredient_id": "cumin",
@@ -1339,8 +1233,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "currant": {
         "ingredient_id": "currant",
@@ -1348,8 +1241,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "curry-powder": {
         "ingredient_id": "curry-powder",
@@ -1357,8 +1249,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "dark-brown-sugar": {
         "ingredient_id": "dark-brown-sugar",
@@ -1366,8 +1257,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "date": {
         "ingredient_id": "date",
@@ -1375,8 +1265,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "doubanjiang": {
         "ingredient_id": "doubanjiang",
@@ -1388,8 +1277,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "douchi": {
         "ingredient_id": "douchi",
@@ -1400,8 +1288,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "dried-shrimp": {
         "ingredient_id": "dried-shrimp",
@@ -1412,8 +1299,7 @@
         ],
         "animal_product": "shellfish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "egg": {
         "ingredient_id": "egg",
@@ -1424,8 +1310,7 @@
         ],
         "animal_product": "egg",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "egg-yolk": {
         "ingredient_id": "egg-yolk",
@@ -1436,8 +1321,7 @@
         ],
         "animal_product": "egg",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "evaporated-milk": {
         "ingredient_id": "evaporated-milk",
@@ -1448,8 +1332,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "fish-sauce": {
         "ingredient_id": "fish-sauce",
@@ -1460,8 +1343,7 @@
         ],
         "animal_product": "fish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "flat-green-bean": {
         "ingredient_id": "flat-green-bean",
@@ -1475,8 +1357,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "flour": {
         "ingredient_id": "flour",
@@ -1487,8 +1368,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "garaetteok": {
         "ingredient_id": "garaetteok",
@@ -1496,8 +1376,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "garam-masala": {
         "ingredient_id": "garam-masala",
@@ -1505,8 +1384,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "garlic": {
         "ingredient_id": "garlic",
@@ -1514,8 +1392,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "garlic-chive": {
         "ingredient_id": "garlic-chive",
@@ -1530,8 +1407,7 @@
           8
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "gim": {
         "ingredient_id": "gim",
@@ -1539,8 +1415,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "ginger": {
         "ingredient_id": "ginger",
@@ -1548,8 +1423,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "gochujang": {
         "ingredient_id": "gochujang",
@@ -1561,8 +1435,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "green-bell-pepper": {
         "ingredient_id": "green-bell-pepper",
@@ -1575,8 +1448,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "green-chili": {
         "ingredient_id": "green-chili",
@@ -1584,8 +1456,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "green-olive": {
         "ingredient_id": "green-olive",
@@ -1593,8 +1464,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "guajillo-chili": {
         "ingredient_id": "guajillo-chili",
@@ -1602,8 +1472,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "guanciale": {
         "ingredient_id": "guanciale",
@@ -1611,8 +1480,7 @@
         "category": "meat",
         "animal_product": "pork",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "honey": {
         "ingredient_id": "honey",
@@ -1620,8 +1488,7 @@
         "category": "sweetener",
         "animal_product": "honey",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "injera": {
         "ingredient_id": "injera",
@@ -1632,8 +1499,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "kamaboko": {
         "ingredient_id": "kamaboko",
@@ -1645,8 +1511,7 @@
         ],
         "animal_product": "fish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "kashmiri-chili": {
         "ingredient_id": "kashmiri-chili",
@@ -1654,8 +1519,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "kasuri-methi": {
         "ingredient_id": "kasuri-methi",
@@ -1663,8 +1527,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "katsuobushi": {
         "ingredient_id": "katsuobushi",
@@ -1675,8 +1538,7 @@
         ],
         "animal_product": "fish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "kefalotyri": {
         "ingredient_id": "kefalotyri",
@@ -1687,8 +1549,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "komatsuna": {
         "ingredient_id": "komatsuna",
@@ -1702,8 +1563,7 @@
           12
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "kombu": {
         "ingredient_id": "kombu",
@@ -1711,8 +1571,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lamb-fat": {
         "ingredient_id": "lamb-fat",
@@ -1720,8 +1579,7 @@
         "category": "fat_oil",
         "animal_product": "lamb",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lamb-leg": {
         "ingredient_id": "lamb-leg",
@@ -1729,8 +1587,7 @@
         "category": "meat",
         "animal_product": "lamb",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lamb-mince": {
         "ingredient_id": "lamb-mince",
@@ -1738,8 +1595,7 @@
         "category": "meat",
         "animal_product": "lamb",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lamb-shoulder": {
         "ingredient_id": "lamb-shoulder",
@@ -1747,8 +1603,7 @@
         "category": "meat",
         "animal_product": "lamb",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lard": {
         "ingredient_id": "lard",
@@ -1756,8 +1611,7 @@
         "category": "fat_oil",
         "animal_product": "pork",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "leek": {
         "ingredient_id": "leek",
@@ -1773,8 +1627,7 @@
           12
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lemon": {
         "ingredient_id": "lemon",
@@ -1782,8 +1635,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "lime": {
         "ingredient_id": "lime",
@@ -1791,8 +1643,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "masa-harina": {
         "ingredient_id": "masa-harina",
@@ -1800,8 +1651,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "matzo-meal": {
         "ingredient_id": "matzo-meal",
@@ -1812,8 +1662,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mexican-chocolate": {
         "ingredient_id": "mexican-chocolate",
@@ -1821,8 +1670,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mexican-oregano": {
         "ingredient_id": "mexican-oregano",
@@ -1830,8 +1678,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "milk": {
         "ingredient_id": "milk",
@@ -1842,8 +1689,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "miso": {
         "ingredient_id": "miso",
@@ -1854,8 +1700,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mixed-peel": {
         "ingredient_id": "mixed-peel",
@@ -1863,8 +1708,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mixed-spice": {
         "ingredient_id": "mixed-spice",
@@ -1872,8 +1716,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mochi": {
         "ingredient_id": "mochi",
@@ -1881,8 +1724,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mulato-chili": {
         "ingredient_id": "mulato-chili",
@@ -1890,8 +1732,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "mushroom": {
         "ingredient_id": "mushroom",
@@ -1904,8 +1745,7 @@
           11
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "napa-cabbage": {
         "ingredient_id": "napa-cabbage",
@@ -1920,8 +1760,7 @@
           12
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "niter-kibbeh": {
         "ingredient_id": "niter-kibbeh",
@@ -1932,8 +1771,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "nutmeg": {
         "ingredient_id": "nutmeg",
@@ -1941,8 +1779,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "olive-oil": {
         "ingredient_id": "olive-oil",
@@ -1950,8 +1787,7 @@
         "category": "fat_oil",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "onion": {
         "ingredient_id": "onion",
@@ -1959,8 +1795,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "orange": {
         "ingredient_id": "orange",
@@ -1974,8 +1809,7 @@
           12
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "palm-sugar": {
         "ingredient_id": "palm-sugar",
@@ -1983,8 +1817,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "parboiled-rice": {
         "ingredient_id": "parboiled-rice",
@@ -1992,8 +1825,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "parmigiano-reggiano": {
         "ingredient_id": "parmigiano-reggiano",
@@ -2004,8 +1836,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "parsley": {
         "ingredient_id": "parsley",
@@ -2013,8 +1844,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pasilla-chili": {
         "ingredient_id": "pasilla-chili",
@@ -2022,8 +1852,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "peanut": {
         "ingredient_id": "peanut",
@@ -2034,8 +1863,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pearl-onion": {
         "ingredient_id": "pearl-onion",
@@ -2043,8 +1871,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pecorino-romano": {
         "ingredient_id": "pecorino-romano",
@@ -2055,8 +1882,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pork-mince": {
         "ingredient_id": "pork-mince",
@@ -2064,8 +1890,7 @@
         "category": "meat",
         "animal_product": "pork",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pork-shoulder": {
         "ingredient_id": "pork-shoulder",
@@ -2073,8 +1898,7 @@
         "category": "meat",
         "animal_product": "pork",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "potato": {
         "ingredient_id": "potato",
@@ -2087,8 +1911,7 @@
           10
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "prawn": {
         "ingredient_id": "prawn",
@@ -2099,8 +1922,7 @@
         ],
         "animal_product": "shellfish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "preserved-lemon": {
         "ingredient_id": "preserved-lemon",
@@ -2108,8 +1930,7 @@
         "category": "condiment",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "pumpkin-puree": {
         "ingredient_id": "pumpkin-puree",
@@ -2122,8 +1943,7 @@
           11
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "rabbit": {
         "ingredient_id": "rabbit",
@@ -2131,8 +1951,7 @@
         "category": "meat",
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "raisin": {
         "ingredient_id": "raisin",
@@ -2140,8 +1959,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "red-bell-pepper": {
         "ingredient_id": "red-bell-pepper",
@@ -2154,8 +1972,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "red-chili": {
         "ingredient_id": "red-chili",
@@ -2163,8 +1980,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "red-onion": {
         "ingredient_id": "red-onion",
@@ -2172,8 +1988,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "red-wine": {
         "ingredient_id": "red-wine",
@@ -2185,8 +2000,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "rice": {
         "ingredient_id": "rice",
@@ -2194,8 +2008,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "rice-noodle": {
         "ingredient_id": "rice-noodle",
@@ -2203,8 +2016,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "ricotta": {
         "ingredient_id": "ricotta",
@@ -2215,8 +2027,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "rock-sugar": {
         "ingredient_id": "rock-sugar",
@@ -2224,8 +2035,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "rosemary": {
         "ingredient_id": "rosemary",
@@ -2233,8 +2043,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "saffron": {
         "ingredient_id": "saffron",
@@ -2242,8 +2051,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "salt": {
         "ingredient_id": "salt",
@@ -2251,8 +2059,7 @@
         "category": "condiment",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "scotch-bonnet": {
         "ingredient_id": "scotch-bonnet",
@@ -2260,8 +2067,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "serrano-chili": {
         "ingredient_id": "serrano-chili",
@@ -2269,8 +2075,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sesame-oil": {
         "ingredient_id": "sesame-oil",
@@ -2281,8 +2086,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sesame-seed": {
         "ingredient_id": "sesame-seed",
@@ -2293,8 +2097,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "shallot": {
         "ingredient_id": "shallot",
@@ -2302,8 +2105,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "shaoxing-wine": {
         "ingredient_id": "shaoxing-wine",
@@ -2316,8 +2118,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sherry-vinegar": {
         "ingredient_id": "sherry-vinegar",
@@ -2328,8 +2129,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "shiitake": {
         "ingredient_id": "shiitake",
@@ -2337,8 +2137,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "short-grain-rice": {
         "ingredient_id": "short-grain-rice",
@@ -2346,8 +2145,7 @@
         "category": "grain",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sichuan-pepper": {
         "ingredient_id": "sichuan-pepper",
@@ -2355,8 +2153,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "snail": {
         "ingredient_id": "snail",
@@ -2367,8 +2164,7 @@
         ],
         "animal_product": "shellfish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "soup-soy-sauce": {
         "ingredient_id": "soup-soy-sauce",
@@ -2379,8 +2175,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sour-cream": {
         "ingredient_id": "sour-cream",
@@ -2391,8 +2186,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "soy-sauce": {
         "ingredient_id": "soy-sauce",
@@ -2404,8 +2198,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "soybean-sprout": {
         "ingredient_id": "soybean-sprout",
@@ -2416,8 +2209,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "spaghetti": {
         "ingredient_id": "spaghetti",
@@ -2428,8 +2220,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "spinach": {
         "ingredient_id": "spinach",
@@ -2444,8 +2235,7 @@
           10
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "spring-onion": {
         "ingredient_id": "spring-onion",
@@ -2461,8 +2251,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "star-anise": {
         "ingredient_id": "star-anise",
@@ -2470,8 +2259,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "stout": {
         "ingredient_id": "stout",
@@ -2483,8 +2271,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sugar": {
         "ingredient_id": "sugar",
@@ -2492,8 +2279,7 @@
         "category": "sweetener",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sultana": {
         "ingredient_id": "sultana",
@@ -2501,8 +2287,7 @@
         "category": "fruit",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sweet-paprika": {
         "ingredient_id": "sweet-paprika",
@@ -2510,8 +2295,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "sweet-potato": {
         "ingredient_id": "sweet-potato",
@@ -2524,8 +2308,7 @@
           11
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tahini": {
         "ingredient_id": "tahini",
@@ -2536,8 +2319,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tamarind-paste": {
         "ingredient_id": "tamarind-paste",
@@ -2545,8 +2327,7 @@
         "category": "condiment",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "thai-basil": {
         "ingredient_id": "thai-basil",
@@ -2554,8 +2335,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "thyme": {
         "ingredient_id": "thyme",
@@ -2563,8 +2343,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tofu": {
         "ingredient_id": "tofu",
@@ -2575,8 +2354,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tomatillo": {
         "ingredient_id": "tomatillo",
@@ -2589,8 +2367,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tomato": {
         "ingredient_id": "tomato",
@@ -2603,8 +2380,7 @@
           9
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "tomato-paste": {
         "ingredient_id": "tomato-paste",
@@ -2612,8 +2388,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "turkey": {
         "ingredient_id": "turkey",
@@ -2621,8 +2396,7 @@
         "category": "poultry",
         "animal_product": "poultry",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "turmeric": {
         "ingredient_id": "turmeric",
@@ -2630,8 +2404,7 @@
         "category": "herb_spice",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "vegetable-oil": {
         "ingredient_id": "vegetable-oil",
@@ -2639,8 +2412,7 @@
         "category": "fat_oil",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "vermicelli": {
         "ingredient_id": "vermicelli",
@@ -2651,8 +2423,7 @@
         ],
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "wakame": {
         "ingredient_id": "wakame",
@@ -2660,8 +2431,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "water": {
         "ingredient_id": "water",
@@ -2669,8 +2439,7 @@
         "category": "liquid",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "white-fish": {
         "ingredient_id": "white-fish",
@@ -2681,8 +2450,7 @@
         ],
         "animal_product": "fish",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "white-onion": {
         "ingredient_id": "white-onion",
@@ -2690,8 +2458,7 @@
         "category": "vegetable",
         "animal_product": "none",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "white-wine": {
         "ingredient_id": "white-wine",
@@ -2703,8 +2470,7 @@
         "animal_product": "none",
         "contains_alcohol": true,
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "yogurt": {
         "ingredient_id": "yogurt",
@@ -2715,8 +2481,7 @@
         ],
         "animal_product": "dairy",
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       },
       "yuzu": {
         "ingredient_id": "yuzu",
@@ -2728,8 +2493,7 @@
           12
         ],
         "c": 1,
-        "v": 1,
-        "f": 3
+        "v": 1
       }
     },
     "occasion": {
@@ -2745,8 +2509,7 @@
         "summary": "Families gather on New Year's Eve; in northern China jiaozi are made together and eaten at midnight.",
         "wikipedia": "https://en.wikipedia.org/wiki/Chinese_New_Year",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "seollal": {
         "occasion_id": "seollal",
@@ -2760,8 +2523,7 @@
         "summary": "Ancestral rites and a bowl of tteokguk, said to add a year to one's age.",
         "wikipedia": "https://en.wikipedia.org/wiki/Korean_New_Year",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "japanese-new-year": {
         "occasion_id": "japanese-new-year",
@@ -2774,8 +2536,7 @@
         "summary": "Osechi boxes and zōni soup with mochi on New Year's morning.",
         "wikipedia": "https://en.wikipedia.org/wiki/Japanese_New_Year",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "ramadan-iftar": {
         "occasion_id": "ramadan-iftar",
@@ -2785,8 +2546,7 @@
         "summary": "The fast is broken with dates, milk or water and, in Morocco, a bowl of harira.",
         "wikipedia": "https://en.wikipedia.org/wiki/Iftar",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "yom-kippur-break-fast": {
         "occasion_id": "yom-kippur-break-fast",
@@ -2800,8 +2560,7 @@
         "summary": "The meal that ends the Day of Atonement fast; Moroccan Jews often start with harira.",
         "wikipedia": "https://en.wikipedia.org/wiki/Yom_Kippur",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "hanukkah": {
         "occasion_id": "hanukkah",
@@ -2815,8 +2574,7 @@
         "summary": "Foods fried in oil, such as latkes and doughnuts, recall the oil that burned for eight days in the Temple.",
         "wikipedia": "https://en.wikipedia.org/wiki/Hanukkah",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "shabbat-dinner": {
         "occasion_id": "shabbat-dinner",
@@ -2826,8 +2584,7 @@
         "summary": "The festive Friday-night meal; Sephardi and North African families often serve a tagine.",
         "wikipedia": "https://en.wikipedia.org/wiki/Shabbat",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "christmas": {
         "occasion_id": "christmas",
@@ -2840,8 +2597,7 @@
         "summary": "Feast dishes such as Christmas pudding in Britain and tamales in Central America and Mexico.",
         "wikipedia": "https://en.wikipedia.org/wiki/Christmas",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "stir-up-sunday": {
         "occasion_id": "stir-up-sunday",
@@ -2854,8 +2610,7 @@
         "summary": "The day English households traditionally make the Christmas pudding, each person taking a turn to stir.",
         "wikipedia": "https://en.wikipedia.org/wiki/Stir-up_Sunday",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "dia-de-la-candelaria": {
         "occasion_id": "dia-de-la-candelaria",
@@ -2868,8 +2623,7 @@
         "summary": "In Mexico, whoever found the baby Jesus figure in the Rosca de Reyes on 6 January hosts a tamal party.",
         "wikipedia": "https://en.wikipedia.org/wiki/Candlemas",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "thanksgiving": {
         "occasion_id": "thanksgiving",
@@ -2883,8 +2637,7 @@
         "summary": "A harvest feast ending, by tradition, with pumpkin pie.",
         "wikipedia": "https://en.wikipedia.org/wiki/Thanksgiving",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "mexican-independence-day": {
         "occasion_id": "mexican-independence-day",
@@ -2897,8 +2650,7 @@
         "summary": "National celebrations with green, white and red foods; 16 September is also National Guacamole Day.",
         "wikipedia": "https://en.wikipedia.org/wiki/Independence_Day_(Mexico)",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "dia-del-ceviche": {
         "occasion_id": "dia-del-ceviche",
@@ -2910,8 +2662,7 @@
         ],
         "summary": "Peru's national ceviche day; Peru declared ceviche national cultural heritage in 2004.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "world-jollof-day": {
         "occasion_id": "world-jollof-day",
@@ -2923,8 +2674,7 @@
         ],
         "summary": "An annual celebration of jollof rice, observed since 2015.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "day-of-pho": {
         "occasion_id": "day-of-pho",
@@ -2936,8 +2686,7 @@
         ],
         "summary": "Vietnam's day for phở, first held in 2017.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "roman-offering": {
         "occasion_id": "roman-offering",
@@ -2946,8 +2695,7 @@
         "timing": "At sacrifices and festivals",
         "summary": "Cakes such as libum were offered to the gods and household spirits; the name is tied to libare, to offer.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "medieval-feast": {
         "occasion_id": "medieval-feast",
@@ -2956,8 +2704,7 @@
         "timing": "Through the church year",
         "summary": "Great households served elaborate dishes on feast days and almond-milk and fish versions on fast days.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "wedding": {
         "occasion_id": "wedding",
@@ -2965,8 +2712,7 @@
         "kind": "family",
         "summary": "A celebration meal; mole is a classic Mexican wedding dish, and legend sets the birth of saffron risotto at a Milan wedding.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "family-celebration": {
         "occasion_id": "family-celebration",
@@ -2974,8 +2720,7 @@
         "kind": "family",
         "summary": "Birthdays, holidays and large gatherings that call for a dish that takes hours, made in quantity.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "dinner-party": {
         "occasion_id": "dinner-party",
@@ -2983,8 +2728,7 @@
         "kind": "everyday",
         "summary": "A dish that can be made ahead or shown off at the table.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "sunday-lunch": {
         "occasion_id": "sunday-lunch",
@@ -2992,8 +2736,7 @@
         "kind": "everyday",
         "summary": "The long weekend family meal.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "weeknight-dinner": {
         "occasion_id": "weeknight-dinner",
@@ -3001,8 +2744,7 @@
         "kind": "everyday",
         "summary": "Ready in under an hour or so of mostly hands-off time.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "breakfast": {
         "occasion_id": "breakfast",
@@ -3010,8 +2752,7 @@
         "kind": "everyday",
         "summary": "Morning meals, such as Japanese rice and miso soup or a bowl of phở.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "picnic": {
         "occasion_id": "picnic",
@@ -3019,8 +2760,7 @@
         "kind": "everyday",
         "summary": "Dishes served cold or at room temperature on hot days.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "meze": {
         "occasion_id": "meze",
@@ -3029,8 +2769,7 @@
         "summary": "Small shared plates served together across the eastern Mediterranean.",
         "wikipedia": "https://en.wikipedia.org/wiki/Meze",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       }
     },
     "season": {
@@ -3044,8 +2783,7 @@
         ],
         "summary": "Young greens, spring onions, herbs and the first peas and asparagus.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "summer": {
         "season_id": "summer",
@@ -3057,8 +2795,7 @@
         ],
         "summary": "Tomatoes, peppers, courgettes, aubergines and corn; cold soups and raw dishes.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "autumn": {
         "season_id": "autumn",
@@ -3070,8 +2807,7 @@
         ],
         "summary": "Pumpkins, beets, mushrooms and the last of the summer vegetables; braises return.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "winter": {
         "season_id": "winter",
@@ -3083,8 +2819,7 @@
         ],
         "summary": "Roots, leeks, cabbages and citrus; long-cooked stews, soups and festive baking.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       },
       "year_round": {
         "season_id": "year_round",
@@ -3105,8 +2840,7 @@
         ],
         "summary": "Dishes made from pantry ingredients or not tied to a season.",
         "c": 1,
-        "v": 1,
-        "f": 4
+        "v": 1
       }
     },
     "recipe": {
@@ -3363,8 +3097,7 @@
           "gadventures-tagine"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "harira": {
         "recipe_id": "harira",
@@ -3671,8 +3404,7 @@
           "natgeo-harira-ramadan"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "doro-wat": {
         "recipe_id": "doro-wat",
@@ -3912,8 +3644,7 @@
           "tastingtable-doro-wat"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "chana-masala": {
         "recipe_id": "chana-masala",
@@ -4172,8 +3903,7 @@
           "betterindia-chole-bhature"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "butter-chicken": {
         "recipe_id": "butter-chicken",
@@ -4432,8 +4162,7 @@
           "wikipedia-butter-chicken"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "hummus": {
         "recipe_id": "hummus",
@@ -4655,8 +4384,7 @@
           "kitab-al-wuslah"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "jollof-rice": {
         "recipe_id": "jollof-rice",
@@ -4917,8 +4645,7 @@
           "wikipedia-jollof-rice"
         ],
         "c": 1,
-        "v": 1,
-        "f": 5
+        "v": 1
       },
       "mole-poblano": {
         "recipe_id": "mole-poblano",
@@ -5282,8 +5009,7 @@
           "sahagun-general-history"
         ],
         "c": 1,
-        "v": 1,
-        "f": 6
+        "v": 1
       },
       "guacamole": {
         "recipe_id": "guacamole",
@@ -5455,8 +5181,7 @@
           "dampier-new-voyage"
         ],
         "c": 1,
-        "v": 1,
-        "f": 6
+        "v": 1
       },
       "tamales-rojos": {
         "recipe_id": "tamales-rojos",
@@ -5712,8 +5437,7 @@
           "sahagun-general-history"
         ],
         "c": 1,
-        "v": 1,
-        "f": 6
+        "v": 1
       },
       "ceviche": {
         "recipe_id": "ceviche",
@@ -5929,8 +5653,7 @@
           "wikipedia-ceviche"
         ],
         "c": 1,
-        "v": 1,
-        "f": 6
+        "v": 1
       },
       "pumpkin-pie": {
         "recipe_id": "pumpkin-pie",
@@ -6183,8 +5906,7 @@
           "simmons-american-cookery"
         ],
         "c": 1,
-        "v": 1,
-        "f": 6
+        "v": 1
       },
       "mapo-tofu": {
         "recipe_id": "mapo-tofu",
@@ -6428,8 +6150,7 @@
           "wikipedia-mapo-tofu"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "jiaozi": {
         "recipe_id": "jiaozi",
@@ -6686,8 +6407,7 @@
           "guangya"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "miso-soup": {
         "recipe_id": "miso-soup",
@@ -6877,8 +6597,7 @@
           "jetro-miso"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "ozoni": {
         "recipe_id": "ozoni",
@@ -7094,8 +6813,7 @@
           "wikipedia-zoni"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "bibimbap": {
         "recipe_id": "bibimbap",
@@ -7366,8 +7084,7 @@
           "siuijeonseo"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "tteokguk": {
         "recipe_id": "tteokguk",
@@ -7587,8 +7304,7 @@
           "dongguksesigi"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "pad-thai": {
         "recipe_id": "pad-thai",
@@ -7866,8 +7582,7 @@
           "wikipedia-pad-thai"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "pho-bo": {
         "recipe_id": "pho-bo",
@@ -8194,8 +7909,7 @@
           "morphy-recipes-of-all-nations"
         ],
         "c": 1,
-        "v": 1,
-        "f": 7
+        "v": 1
       },
       "risotto-alla-milanese": {
         "recipe_id": "risotto-alla-milanese",
@@ -8432,8 +8146,7 @@
           "google-arts-risotto-milanese"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "spaghetti-alla-carbonara": {
         "recipe_id": "spaghetti-alla-carbonara",
@@ -8628,8 +8341,7 @@
           "bronte-vittles-and-vice"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "boeuf-bourguignon": {
         "recipe_id": "boeuf-bourguignon",
@@ -8935,8 +8647,7 @@
           "larousse-grand-dictionnaire"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "ratatouille": {
         "recipe_id": "ratatouille",
@@ -9171,8 +8882,7 @@
           "wikipedia-ratatouille"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "paella-valenciana": {
         "recipe_id": "paella-valenciana",
@@ -9423,8 +9133,7 @@
           "wikipedia-paella"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "gazpacho": {
         "recipe_id": "gazpacho",
@@ -9625,8 +9334,7 @@
           "wikipedia-gazpacho"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "moussaka": {
         "recipe_id": "moussaka",
@@ -9914,8 +9622,7 @@
           "tselementes-cookery-guide"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "christmas-pudding": {
         "recipe_id": "christmas-pudding",
@@ -10184,8 +9891,7 @@
           "acton-modern-cookery"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "latkes": {
         "recipe_id": "latkes",
@@ -10399,8 +10105,7 @@
           "myjewishlearning-latkes"
         ],
         "c": 1,
-        "v": 1,
-        "f": 8
+        "v": 1
       },
       "tuhu": {
         "recipe_id": "tuhu",
@@ -10662,8 +10367,7 @@
           "ybc-4644"
         ],
         "c": 1,
-        "v": 1,
-        "f": 9
+        "v": 1
       },
       "libum": {
         "recipe_id": "libum",
@@ -10842,8 +10546,7 @@
           "cato-de-agri-cultura"
         ],
         "c": 1,
-        "v": 1,
-        "f": 9
+        "v": 1
       },
       "blank-maunger": {
         "recipe_id": "blank-maunger",
@@ -11060,8 +10763,7 @@
           "harpestraeng-cookbook"
         ],
         "c": 1,
-        "v": 1,
-        "f": 9
+        "v": 1
       }
     },
     "source": {
@@ -11079,8 +10781,7 @@
         "verified": true,
         "note": "Date (c. 1730 BCE), tablet number and the translated ingredient list for the tuh'u stew.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "bas-babylonian-unwinding-stew": {
         "source_id": "bas-babylonian-unwinding-stew",
@@ -11096,8 +10797,7 @@
         "verified": true,
         "note": "Confirms tablet YBC 4644 and Jean Bottéro's identification of the tablets as culinary.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "ybc-4644": {
         "source_id": "ybc-4644",
@@ -11111,8 +10811,7 @@
         "verified": false,
         "note": "Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-libum": {
         "source_id": "wikipedia-libum",
@@ -11127,8 +10826,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "cato-de-agri-cultura": {
         "source_id": "cato-de-agri-cultura",
@@ -11142,8 +10840,7 @@
         "verified": false,
         "note": "Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-blancmange": {
         "source_id": "wikipedia-blancmange",
@@ -11158,8 +10855,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "forme-of-cury": {
         "source_id": "forme-of-cury",
@@ -11177,8 +10873,7 @@
         "verified": true,
         "note": "Project Gutenberg edition, read for the Blank Maunger recipe.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "cooksinfo-blancmange": {
         "source_id": "cooksinfo-blancmange",
@@ -11194,8 +10889,7 @@
         "verified": true,
         "note": "Medieval manuscript versions and the debate over the route from Arabic dishes.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "harpestraeng-cookbook": {
         "source_id": "harpestraeng-cookbook",
@@ -11209,8 +10903,7 @@
         "verified": false,
         "note": "Holds the oldest known blancmange recipe; the author died in 1244. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-risotto": {
         "source_id": "wikipedia-risotto",
@@ -11225,8 +10918,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "italy-magazine-risotto-milanese": {
         "source_id": "italy-magazine-risotto-milanese",
@@ -11242,8 +10934,7 @@
         "verified": true,
         "note": "The 1574 legend, the 1809 first recipe and the 1929 naming by Felice Luraschi.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "google-arts-risotto-milanese": {
         "source_id": "google-arts-risotto-milanese",
@@ -11259,8 +10950,7 @@
         "verified": true,
         "note": "The 1574 wedding legend.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-carbonara": {
         "source_id": "wikipedia-carbonara",
@@ -11275,8 +10965,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "bronte-vittles-and-vice": {
         "source_id": "bronte-vittles-and-vice",
@@ -11290,8 +10979,7 @@
         "verified": false,
         "note": "First published carbonara recipe (Chicago). Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-beef-bourguignon": {
         "source_id": "wikipedia-beef-bourguignon",
@@ -11306,8 +10994,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "larousse-grand-dictionnaire": {
         "source_id": "larousse-grand-dictionnaire",
@@ -11321,8 +11008,7 @@
         "verified": false,
         "note": "First documentation of bœuf bourguignon. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-ratatouille": {
         "source_id": "wikipedia-ratatouille",
@@ -11337,8 +11023,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-paella": {
         "source_id": "wikipedia-paella",
@@ -11353,8 +11038,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-gazpacho": {
         "source_id": "wikipedia-gazpacho",
@@ -11369,8 +11053,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-moussaka": {
         "source_id": "wikipedia-moussaka",
@@ -11385,8 +11068,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "natgeo-moussaka": {
         "source_id": "natgeo-moussaka",
@@ -11402,8 +11084,7 @@
         "verified": true,
         "note": "Kitab al-Tabikh precursor and views on Turkish origins.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "tselementes-cookery-guide": {
         "source_id": "tselementes-cookery-guide",
@@ -11417,8 +11098,7 @@
         "verified": false,
         "note": "Gives the modern layered moussaka with béchamel; year as given in a Wikipedia reference. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-christmas-pudding": {
         "source_id": "wikipedia-christmas-pudding",
@@ -11433,8 +11113,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "kettilby-receipts": {
         "source_id": "kettilby-receipts",
@@ -11448,8 +11127,7 @@
         "verified": false,
         "note": "One of the earliest plum pudding recipes. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "acton-modern-cookery": {
         "source_id": "acton-modern-cookery",
@@ -11463,8 +11141,7 @@
         "verified": false,
         "note": "First to use the name Christmas Pudding. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-latke": {
         "source_id": "wikipedia-latke",
@@ -11479,8 +11156,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "myjewishlearning-latkes": {
         "source_id": "myjewishlearning-latkes",
@@ -11496,8 +11172,7 @@
         "verified": true,
         "note": "The 1322 poem as the earliest mention of fried levivot at Hanukkah; cheese latkes before potato.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "kalonymus-hanukkah-poem": {
         "source_id": "kalonymus-hanukkah-poem",
@@ -11511,8 +11186,7 @@
         "verified": false,
         "note": "Title not given in the source read. Cited through My Jewish Learning; not read.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-tagine": {
         "source_id": "wikipedia-tagine",
@@ -11527,8 +11201,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "gadventures-tagine": {
         "source_id": "gadventures-tagine",
@@ -11544,8 +11217,7 @@
         "verified": true,
         "note": "Late-8th-century dating via Snodgrass's Encyclopedia of Kitchen History; Ghillie Basan on the chicken, lemon and olive tagine.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-harira": {
         "source_id": "wikipedia-harira",
@@ -11560,8 +11232,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "natgeo-harira-ramadan": {
         "source_id": "natgeo-harira-ramadan",
@@ -11579,8 +11250,7 @@
         "verified": true,
         "note": "Harira at iftar, weddings and gatherings.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-wat": {
         "source_id": "wikipedia-wat",
@@ -11596,8 +11266,7 @@
         "verified": true,
         "note": "The address redirects to the article 'Wat (food)'.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "tastingtable-doro-wat": {
         "source_id": "tastingtable-doro-wat",
@@ -11613,8 +11282,7 @@
         "verified": true,
         "note": "Amhara origin; holidays and large family events.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-chana-masala": {
         "source_id": "wikipedia-chana-masala",
@@ -11629,8 +11297,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "betterindia-chole-bhature": {
         "source_id": "betterindia-chole-bhature",
@@ -11648,8 +11315,7 @@
         "verified": true,
         "note": "Chole bhature in Delhi after the 1947 Partition, with competing accounts.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-butter-chicken": {
         "source_id": "wikipedia-butter-chicken",
@@ -11664,8 +11330,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-hummus": {
         "source_id": "wikipedia-hummus",
@@ -11680,8 +11345,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "kitab-al-wuslah": {
         "source_id": "kitab-al-wuslah",
@@ -11695,8 +11359,7 @@
         "verified": false,
         "note": "13th-century cookbook with the earliest chickpea, sesame and lemon dish. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-jollof-rice": {
         "source_id": "wikipedia-jollof-rice",
@@ -11711,8 +11374,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-mapo-tofu": {
         "source_id": "wikipedia-mapo-tofu",
@@ -11727,8 +11389,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-jiaozi": {
         "source_id": "wikipedia-jiaozi",
@@ -11743,8 +11404,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "guangya": {
         "source_id": "guangya",
@@ -11758,8 +11418,7 @@
         "verified": false,
         "note": "Three Kingdoms dictionary (AD 220–280) that mentions jiaozi. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-miso-soup": {
         "source_id": "wikipedia-miso-soup",
@@ -11774,8 +11433,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "jetro-miso": {
         "source_id": "jetro-miso",
@@ -11791,8 +11449,7 @@
         "verified": true,
         "note": "Miso's arrival in Japan in the Kamakura era; seasonal versions of the soup.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-zoni": {
         "source_id": "wikipedia-zoni",
@@ -11807,8 +11464,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-bibimbap": {
         "source_id": "wikipedia-bibimbap",
@@ -11823,8 +11479,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "gijae-historical-notes": {
         "source_id": "gijae-historical-notes",
@@ -11838,8 +11493,7 @@
         "verified": false,
         "note": "First known use of the name hondon-ban. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "siuijeonseo": {
         "source_id": "siuijeonseo",
@@ -11853,8 +11507,7 @@
         "verified": false,
         "note": "Late-19th-century cookbook with the first known bibimbap recipe. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-tteokguk": {
         "source_id": "wikipedia-tteokguk",
@@ -11869,8 +11522,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "dongguksesigi": {
         "source_id": "dongguksesigi",
@@ -11884,8 +11536,7 @@
         "verified": false,
         "note": "19th-century book of customs that mentions tteokguk. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-pad-thai": {
         "source_id": "wikipedia-pad-thai",
@@ -11900,8 +11551,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-pho": {
         "source_id": "wikipedia-pho",
@@ -11916,8 +11566,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "morphy-recipes-of-all-nations": {
         "source_id": "morphy-recipes-of-all-nations",
@@ -11931,8 +11580,7 @@
         "verified": false,
         "note": "Possibly the earliest English-language mention of phở. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-mole": {
         "source_id": "wikipedia-mole",
@@ -11947,8 +11595,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "npr-mole": {
         "source_id": "npr-mole",
@@ -11966,8 +11613,7 @@
         "verified": true,
         "note": "The convent legend in the late 17th century, and pre-Columbian and Spanish roots.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "sahagun-general-history": {
         "source_id": "sahagun-general-history",
@@ -11979,8 +11625,7 @@
         "verified": false,
         "note": "Describes mollis and tamales sold in Aztec markets; the articles read give no date for it. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-guacamole": {
         "source_id": "wikipedia-guacamole",
@@ -11995,8 +11640,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "dampier-new-voyage": {
         "source_id": "dampier-new-voyage",
@@ -12010,8 +11654,7 @@
         "verified": false,
         "note": "Describes an avocado, sugar and lime mixture, the first known guacamole-like recipe. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-tamale": {
         "source_id": "wikipedia-tamale",
@@ -12026,8 +11669,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "mexiconewsdaily-candelaria": {
         "source_id": "mexiconewsdaily-candelaria",
@@ -12045,8 +11687,7 @@
         "verified": true,
         "note": "Tamales on Día de la Candelaria, 2 February.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-ceviche": {
         "source_id": "wikipedia-ceviche",
@@ -12061,8 +11702,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "la-chicha-song": {
         "source_id": "la-chicha-song",
@@ -12075,8 +11715,7 @@
         "verified": false,
         "note": "First written use of the word ceviche. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-pumpkin-pie": {
         "source_id": "wikipedia-pumpkin-pie",
@@ -12091,8 +11730,7 @@
         },
         "verified": true,
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "wikipedia-hannah-woolley": {
         "source_id": "wikipedia-hannah-woolley",
@@ -12108,8 +11746,7 @@
         "verified": true,
         "note": "Dates of The Queen-like Closet (1670) and The Gentlewoman's Companion (1673).",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "woolley-queen-like-closet": {
         "source_id": "woolley-queen-like-closet",
@@ -12123,8 +11760,7 @@
         "verified": false,
         "note": "Among the earliest cookbooks with a pumpkin pie ('pumpion pye'). Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       },
       "simmons-american-cookery": {
         "source_id": "simmons-american-cookery",
@@ -12138,8 +11774,7 @@
         "verified": false,
         "note": "First published custard-style pumpkin pie. Cited through the Wikipedia article; the text itself was not read for this data.",
         "c": 1,
-        "v": 1,
-        "f": 10
+        "v": 1
       }
     },
     "wine_style": {
@@ -12157,8 +11792,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Burgundy_wine",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "beaujolais": {
         "wine_style_id": "beaujolais",
@@ -12174,8 +11808,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Beaujolais",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "cotes-du-rhone": {
         "wine_style_id": "cotes-du-rhone",
@@ -12193,8 +11826,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/C%C3%B4tes_du_Rh%C3%B4ne_AOC",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "rioja-crianza": {
         "wine_style_id": "rioja-crianza",
@@ -12211,8 +11843,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Rioja_(wine)",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "agiorgitiko": {
         "wine_style_id": "agiorgitiko",
@@ -12228,8 +11859,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Agiorgitiko",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "zinfandel": {
         "wine_style_id": "zinfandel",
@@ -12245,8 +11875,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Zinfandel",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "dry-rose": {
         "wine_style_id": "dry-rose",
@@ -12266,8 +11895,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Ros%C3%A9",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "chablis": {
         "wine_style_id": "chablis",
@@ -12283,8 +11911,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Chablis_wine",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "sauvignon-blanc": {
         "wine_style_id": "sauvignon-blanc",
@@ -12301,8 +11928,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Sauvignon_blanc",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "albarino": {
         "wine_style_id": "albarino",
@@ -12319,8 +11945,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Albari%C3%B1o",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "frascati": {
         "wine_style_id": "frascati",
@@ -12337,8 +11962,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Frascati_DOC",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "vermentino": {
         "wine_style_id": "vermentino",
@@ -12356,8 +11980,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Vermentino",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "assyrtiko": {
         "wine_style_id": "assyrtiko",
@@ -12373,8 +11996,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Assyrtiko",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "gruner-veltliner": {
         "wine_style_id": "gruner-veltliner",
@@ -12390,8 +12012,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Gr%C3%BCner_Veltliner",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "off-dry-riesling": {
         "wine_style_id": "off-dry-riesling",
@@ -12408,8 +12029,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Riesling",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "gewurztraminer": {
         "wine_style_id": "gewurztraminer",
@@ -12425,8 +12045,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Gew%C3%BCrztraminer",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "champagne": {
         "wine_style_id": "champagne",
@@ -12444,8 +12063,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Champagne",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "franciacorta": {
         "wine_style_id": "franciacorta",
@@ -12462,8 +12080,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Franciacorta_DOCG",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "fino-sherry": {
         "wine_style_id": "fino-sherry",
@@ -12479,8 +12096,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Sherry",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "tawny-port": {
         "wine_style_id": "tawny-port",
@@ -12497,8 +12113,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Port_wine",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "sauternes": {
         "wine_style_id": "sauternes",
@@ -12515,8 +12130,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Sauternes_wine",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       },
       "moscato-dasti": {
         "wine_style_id": "moscato-dasti",
@@ -12532,8 +12146,7 @@
         ],
         "wikipedia": "https://en.wikipedia.org/wiki/Moscato_d%27Asti",
         "c": 1,
-        "v": 1,
-        "f": 11
+        "v": 1
       }
     }
   }
