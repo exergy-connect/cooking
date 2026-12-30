@@ -8,6 +8,7 @@
 - `docs/` – the public web site, and nothing else: `continuous.html` (the Continuous UI, adapted from the Physics repository's `continuous.html`) and `index.html`. The workflow writes the recipes into `docs/data/` when it publishes; `docs/data/` is not committed, and in a checkout `continuous.html` reads `xframe/output/` instead.
 - Read out in `docs/continuous.html` uses piper-wasm from its GitHub Pages site (`PIPER` near the read-out code). The speech worker is the `piper-worker` script block, started from a Blob URL. Voice names come from piper-wasm's `voices/index.json`; `VOICE_NAMES` maps each file's voice part to a display name, and `NICCI` is the default. The chosen voice is kept in `localStorage` under `voice`. Read out speaks the recipe in the voice's language: an Italian voice (`piper-it_…`) reads the Italian translation, with Italian words for units, steps and headings.
 - Languages in `docs/continuous.html`: the Language menu (`LANGS`) shows the recipes in English or Italian and is kept in `localStorage` under `lang`, default English. A change reloads the page at the same address. Choosing Italian also picks an Italian voice (Paola, `PAOLA`) unless one is chosen already. Recipe text comes from `recipe.translations`, ingredient and cuisine names from their `names`; the page's own words are in `IT`. Diet, occasion, origin, adaptation, pairing and source text has no translation yet and stays English.
+- Shared links: the open recipe's Share button (the system share sheet on phones and tablets, Copy link elsewhere) gives `?open=<recipe_id>&lang=<language>&voice=<voice file>&serves=<n>`. A page opened with `lang` or `voice` takes them as its own, keeps them in `localStorage` and drops them from the address; only voice file names shaped like piper-wasm's are taken. `serves` stays in the address while the recipe is open.
 - `tools/check_diets.py` – checks each recipe's declared diets against the diet rules and its ingredients, and that every recipe has a photo and sources.
 - `tools/check_output.py` – checks that the committed `xframe/output/` matches a fresh consolidation, apart from timestamps and the log of runs.
 
@@ -99,6 +100,7 @@ The workflow commits nothing: `main` takes changes through pull requests only. P
 | `read_out` | Open a recipe and read it aloud, as Read out does, optionally in a chosen `voice` | Yes, and plays sound |
 | `stop_reading` | Stop reading aloud | Yes |
 | `set_voice` | Choose the voice in the Voice menu, remembered in this browser | Yes, in local storage |
+| `get_share_link` | The link Share or Copy link gives for a recipe, with the page's language, voice and servings | No |
 | `set_language` | Show the recipes in English or Italian, as the Language menu does; Italian also picks an Italian voice. The page reloads | Yes, in local storage |
 
 The read-only tools carry `readOnlyHint`; `find_recipes` and `get_recipe` also carry `untrustedContentHint`, because contributors write recipe text, including origin stories. No tool sends anything off the page: likes stay in the browser.
