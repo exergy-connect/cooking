@@ -876,6 +876,230 @@
       "note": "First published custard-style pumpkin pie. Cited through the Wikipedia article; the text itself was not read for this data."
     },
     {
+      "source_id": "wikipedia-negroni",
+      "title": "Negroni (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Negroni",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The Florence 1919 story (Caffè Casoni, Fosco Scarselli, Count Camillo Negroni), the doubts about it, the 1929 first attestation of the 1:1:1 recipe and the 1947 first printed use of the name."
+    },
+    {
+      "source_id": "wikipedia-old-fashioned",
+      "title": "Old fashioned (cocktail) (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The 1806 definition of a cocktail, the 1880 first use of the name, the 1888 earliest recipe, and the rejected Pendennis Club story."
+    },
+    {
+      "source_id": "wikipedia-moscow-mule",
+      "title": "Moscow mule (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Moscow_mule",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The 1941 Chatham Hotel story (Morgan, Martin, Kunett), the 2007 account crediting Wes Price, and the 1942 claim for Los Angeles."
+    },
+    {
+      "source_id": "wikipedia-al-ajillo",
+      "title": "Al ajillo (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Al_ajillo",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "Gambas al ajillo as a dish from Madrid in the 16th century, the Spanish origin of the al ajillo style with Moorish influence, and its common additions."
+    },
+    {
+      "source_id": "wikipedia-cacio-e-pepe",
+      "title": "Cacio e pepe (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Cacio_e_pepe",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "Lazio as its home, and the common story of shepherds creating it in the 18th or 19th century."
+    },
+    {
+      "source_id": "wikipedia-sticky-toffee-pudding",
+      "title": "Sticky toffee pudding (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Sticky_toffee_pudding",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The disputed origin: Sharrow Bay in the 1970s, and earlier claims from the Gait Inn (1907) and the Udny Arms Hotel (1960s)."
+    },
+    {
+      "source_id": "wikipedia-ragu",
+      "title": "Ragù (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Rag%C3%B9",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The French origin of the word, its arrival in Emilia-Romagna in the late 18th century, Alberto Alvisi’s ragù per i maccheroni, and ragù in the region’s cookbooks after the early 1830s."
+    },
+    {
+      "source_id": "wikipedia-steak-au-poivre",
+      "title": "Steak au poivre (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Steak_au_poivre",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "France as the home of steak au poivre; the article gives no date."
+    },
+    {
+      "source_id": "wikipedia-penne-alla-vodka",
+      "title": "Penne alla vodka (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Penne_alla_vodka",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The disputed origin: Tognazzi’s 1974 pasta all’infuriata, the Dante restaurant in Bologna, a Roman chef in the 1980s, and Luigi Franzese in New York in the 1970s."
+    },
+    {
+      "source_id": "alimbau-milhorat-heure-du-cocktail",
+      "title": "L'Heure du Cocktail",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Alimbau and Milhorat",
+        "year": 1929,
+        "year_precision": "exact"
+      },
+      "note": "Cited through the Wikipedia article as the earliest known attestation of the equal-parts recipe, as 'Campari Mixte'; the book itself was not read for this data."
+    },
+    {
+      "source_id": "alvisi-ragu-per-i-maccheroni",
+      "title": "Ragù per i maccheroni",
+      "kind": "historic_text",
+      "verified": false,
+      "published": {
+        "author": "Alberto Alvisi, cook to the Cardinal of Imola"
+      },
+      "note": "Cited through the Wikipedia article as the first recorded ragù served as a pasta sauce; the article gives no date and the text itself was not read for this data."
+    },
+    {
+      "source_id": "tognazzi-labbuffone",
+      "title": "L'Abbuffone",
+      "kind": "cookbook",
+      "verified": false,
+      "published": {
+        "author": "Ugo Tognazzi",
+        "year": 1974,
+        "year_precision": "exact"
+      },
+      "note": "Cited through the Wikipedia article as the first attested recipe, under the name pasta all'infuriata; the book itself was not read for this data."
+    },
+    {
+      "source_id": "cwwb-spiced-cranberry-old-fashioned",
+      "title": "Spiced Cranberry Old Fashioned Cocktail Recipe",
+      "kind": "website",
+      "published": {
+        "author": "Angela and Mark, Cooking With Wine Blog",
+        "year": 2025,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://cookingwithwineblog.com/spiced-cranberry-old-fashioned-cocktail-recipe/",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The recipe and its publication date, 17 January 2025."
+    },
+    {
+      "source_id": "cwwb-spiced-apple-cider-moscow-mule",
+      "title": "Spiced Apple Cider Moscow Mule Cocktail Recipe",
+      "kind": "website",
+      "published": {
+        "author": "Angela and Mark, Cooking With Wine Blog",
+        "year": 2024,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://cookingwithwineblog.com/spiced-apple-cider-moscow-mule-cocktail-recipe/",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The recipe and its publication date, 7 November 2024."
+    },
+    {
+      "source_id": "cwwb-fig-cardamom-gin-old-fashioned",
+      "title": "Fig Cardamom Gin Old Fashioned Cocktail",
+      "kind": "website",
+      "published": {
+        "author": "Angela and Mark, Cooking With Wine Blog",
+        "year": 2024,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://cookingwithwineblog.com/fig-cardamom-gin-old-fashioned-cocktail/",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The recipe and its publication date, 27 October 2024, and the blog’s note that early old fashioneds were made with gin as well as whiskey."
+    },
+    {
+      "source_id": "cwwb-chicken-au-poivre",
+      "title": "Weeknight Chicken au Poivre in Brandy Peppercorn Cream Sauce",
+      "kind": "website",
+      "published": {
+        "author": "Angela and Mark, Cooking With Wine Blog",
+        "year": 2026,
+        "year_precision": "exact"
+      },
+      "link": {
+        "url": "https://cookingwithwineblog.com/weeknight-chicken-au-poivre-in-brandy-peppercorn-cream-sauce/",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The blog’s account that steak au poivre appeared in French bistros in the early 1900s and that chicken versions came later; not checked against another source."
+    },
+    {
       "source_id": "wikipedia-tiramisu",
       "title": "Tiramisu (Wikipedia)",
       "kind": "wikipedia",

@@ -325,6 +325,20 @@
         "Piedmont"
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Moscato_d%27Asti"
+    },
+    {
+      "wine_style_id": "chianti-classico",
+      "name": "Chianti Classico (Sangiovese)",
+      "color": "red",
+      "body": "medium",
+      "sweetness": "dry",
+      "grapes": [
+        "Sangiovese"
+      ],
+      "regions": [
+        "Tuscany"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Chianti"
     }
   ]
 }

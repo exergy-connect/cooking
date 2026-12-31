@@ -46,6 +46,8 @@ button { cursor: pointer; }
 header, footer { display: flex; align-items: center; gap: 8px 18px; padding: 8px 16px; }
 header { border-bottom: 1px solid var(--line); flex-wrap: wrap; background: var(--paper); }
 h1 { font: 600 21px/1.2 var(--serif); margin: 0; white-space: nowrap; letter-spacing: .01em; }
+#fromNote { font-size: 13px; color: var(--soft); white-space: nowrap; }
+#fromNote a { color: inherit; }
 nav { display: flex; }
 nav button {
   background: none; border: 0; padding: 0 12px; height: 36px; color: var(--soft); border-radius: 4px;
@@ -279,6 +281,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
 <body>
 <header>
   <h1>Exergy ∞ Cooking</h1>
+  <span id="fromNote" hidden></span>
   <nav aria-label="View">
     <button data-view="timeline">Timeline</button>
     <button data-view="orbit">Orbit</button>
@@ -418,6 +421,12 @@ const VOICE_FILE = /^piper-[a-z]{2,3}_[A-Z]{2}-[a-z0-9_]+(?:-[a-z0-9_]+)*-(?:x_l
   }
 }
 document.documentElement.lang = lang;
+/* Provenance: a link can show only the recipes of one provenance, ?from=<provenance_id>. The limit comes from the link
+   alone: it is not kept in this browser, every address and shared link the page makes carries it, and the page has no
+   control to change or lift it. Recipes without a provenance record are this collection's own (OWN). */
+const OWN = 'exergy-cooking';
+const FROM = new URLSearchParams(location.search).has('from') ? new URLSearchParams(location.search).get('from') : null;
+const provenanceOf = r => (Array.isArray(r?.provenance) && r.provenance[0]?.provenance_id) || OWN;
 // The page's own words in each language; anything missing stays English
 const IT = {
   Timeline: 'Linea del tempo', Orbit: 'Orbita', Grid: 'Griglia', Spectrum: 'Spettro', Map: 'Mappa', 'Sort by': 'Ordina per',
@@ -434,6 +443,7 @@ const IT = {
   easy: 'facile', medium: 'media', hard: 'difficile', serves: 'per', 'to taste': 'q.b.', 'Fewer servings': 'Meno porzioni', 'More servings': 'Più porzioni',
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
   'not read directly': 'non letta direttamente', 'high quality': 'alta qualità', 'low quality': 'bassa qualità', 'x low quality': 'qualità molto bassa', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
+  'Recipe from': 'Ricetta da', adapted: 'adattata', 'Recipes from ': 'Ricette da ', 'No recipes from this source.': 'Nessuna ricetta da questa fonte.',
 };
 const ES = {
   Timeline: 'Cronología', Orbit: 'Órbita', Grid: 'Cuadrícula', Spectrum: 'Espectro', Map: 'Mapa', 'Sort by': 'Ordenar por',
@@ -450,6 +460,7 @@ const ES = {
   easy: 'fácil', medium: 'media', hard: 'difícil', serves: 'para', 'to taste': 'al gusto', 'Fewer servings': 'Menos raciones', 'More servings': 'Más raciones',
   Like: 'Me gusta', Unlike: 'Ya no me gusta', 'Photo: ': 'Foto: ', via: 'vía', 'About ': 'Unos ', ' g per portion': ' g por ración', 'First record: ': 'Primera mención: ',
   'not read directly': 'no consultada directamente', 'high quality': 'alta calidad', 'low quality': 'baja calidad', 'x low quality': 'calidad muy baja', 'Copy link': 'Copiar enlace', Pause: 'Pausa', Continue: 'Continuar', Share: 'Compartir', 'Link copied': 'Enlace copiado', 'Could not copy the link': 'No se pudo copiar el enlace', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Sin alérgenos que declarar.',
+  'Recipe from': 'Receta de', adapted: 'adaptada', 'Recipes from ': 'Recetas de ', 'No recipes from this source.': 'No hay recetas de esta fuente.',
 };
 const STRINGS = { it: IT, es: ES };
 const t = s => STRINGS[lang]?.[s] ?? s;
@@ -510,7 +521,7 @@ const pic = (img, w, cls = 'pic') => img ? `<img class="${cls}" alt="" loading="
 let nodes = [], byId = new Map(), schemes = [], axes = [], W = 0, H = 0, world = { w: 0, h: 0 }, decor = {}, D = {};
 let view = 'timeline', sort = 'year', centre = null, query = '', diet = '', likedOnly = false;
 /* Likes stay in this browser only */
-let liked = new Set();
+let liked = new Set(), hiddenLikes = [];
 try { liked = new Set(JSON.parse(localStorage.getItem('liked') || '[]').filter(x => typeof x === 'string')); } catch { /* storage blocked or unreadable */ }
 let focus = null, pinned = false, immersed = null, last = null;
 const cam = { z: 1, x: 0, y: 0, tz: 1, tx: 0, ty: 0 };
@@ -518,7 +529,7 @@ const cam = { z: 1, x: 0, y: 0, tz: 1, tx: 0, ty: 0 };
 /* ================= Model: recipes to nodes and typed links ================= */
 function build(d) {
   D = { cuisine: d.cuisine || {}, ingredient: d.ingredient || {}, occasion: d.occasion || {}, season: d.season || {}, diet: d.diet || {},
-    allergen: d.allergen || {}, wine: d.wine_style || {}, source: d.source || {} };
+    allergen: d.allergen || {}, wine: d.wine_style || {}, source: d.source || {}, provenance: d.provenance || {} };
   const cuisineOf = id => D.cuisine[id] || { cuisine_id: id, name: id };
   const rootOf = c => { while (c?.parent_cuisine_id && D.cuisine[c.parent_cuisine_id]) c = D.cuisine[c.parent_cuisine_id]; return c; };
   for (const r of Object.values(d.recipe)) {
@@ -564,7 +575,7 @@ function build(d) {
   const season = n => { const s = list(n.raw.seasons); return s.includes('year_round') || s.length > 2 ? 'year_round' : s[0]; };
   schemes = [
     facet('region', 'Region', [['ancient', 'Ancient and medieval'], ...Object.entries(REGION)], n => n.cuisine.period ? 'ancient' : n.cuisine.world_region),
-    facet('course', 'Course', ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce'].map(c => [c, words(c)]), n => list(n.raw.courses)[0]),
+    facet('course', 'Course', ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce', 'drink'].map(c => [c, words(c)]), n => list(n.raw.courses)[0]),
     facet('era', 'First recorded', [['a', 'Before 500'], ['d', '500 to 1499'], ['e', '1500 to 1799'], ['n', '1800s'], ['t', '1900s'], ['u', 'Undated']], era),
     facet('time', 'Total time', [['q', '30 min or less'], ['m', 'Up to 1½ hours'], ['l', 'Up to 3 hours'], ['x', 'Longer']], n => band(total(n.raw.serving || {}))),
     facet('difficulty', 'Difficulty', [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']], n => n.raw.serving?.difficulty),
@@ -642,7 +653,7 @@ function showLike(n) {
 function countLiked() { $('likedCount').textContent = liked.size ? `(${liked.size})` : ''; }
 function like(n) {
   if (liked.has(n.id)) liked.delete(n.id); else liked.add(n.id);
-  if (!pair) try { localStorage.setItem('liked', JSON.stringify([...liked])); } catch { /* storage blocked: the like lasts until the page closes */ }
+  if (!pair) try { localStorage.setItem('liked', JSON.stringify([...new Set([...hiddenLikes, ...liked])])); } catch { /* storage blocked: the like lasts until the page closes */ }
   showLike(n); countLiked(); tell();
   if (liked.has(n.id)) for (const b of n.el.querySelectorAll('[data-act=like]')) { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); }
   if (likedOnly) search($('q').value);
@@ -704,6 +715,8 @@ function fillBody(n, force) {
       ...list(r.occasions).map(x => { const oc = D.occasion[x] || { name: x }; return `${ext(oc.wikipedia, oc.name)}${oc.timing ? `<small>${esc(oc.timing)}</small>` : ''}`; })]) +
     section(t('Linked'), n.links.map(l => goBtn(l.to, `${l.rel} ${l.to.group}`.replace(': ', ', ')))) +
     section(t('Shares ingredients'), n.kin.slice().sort((a, b) => b.via.length - a.via.length).slice(0, 6).map(k => goBtn(k.to, k.via.slice(0, 3).join(', ')))) +
+    section(t('Recipe from'), list(r.provenance).map(pv => { const p = D.provenance[pv.provenance_id] || { name: pv.provenance_id }, pg = pv.page || {};
+      return ext(pg.url, pg.title || p.name) + `<small>${esc([p.name, pv.relation === 'adapted' ? t('adapted') : pv.relation, pv.note].filter(Boolean).join(', '))}</small>`; })) +
     section(t('Sources'), list(r.sources).map(id => D.source[id]).filter(Boolean).map(s => (s.link?.url ? ext(s.link.url, s.title) : esc(s.title)) +
       `<small>${esc([s.published?.author, s.published?.year != null && fmtYear(s.published.year), s.verified ? '' : t('not read directly')].filter(Boolean).join(', '))}</small>`)) +
     (n.cuisine.wikipedia ? section(t('Cuisine'), [ext(n.cuisine.wikipedia, n.cuisine.name) + `<small>${esc(n.cuisine.summary)}</small>`]) : '');
@@ -1265,6 +1278,7 @@ $('q').addEventListener('keydown', e => {
 let ready = false;
 const address = () => {
   const p = new URLSearchParams();
+  if (FROM != null) p.set('from', FROM);
   if (view !== 'timeline') p.set('view', view);
   if (sort !== 'year') p.set('sort', sort);
   if (query) p.set('q', query);
@@ -1280,6 +1294,7 @@ const address = () => {
 // A link to one recipe with this page's language, voice and servings, to send to someone
 function shareLink(n) {
   const p = new URLSearchParams({ open: n.id, lang });
+  if (FROM != null) p.set('from', FROM);
   const v = $('voice').value; if (VOICE_FILE.test(v)) p.set('voice', v);
   if (n.serves && n.serves !== n.raw.serving?.servings) p.set('serves', n.serves);
   return location.href.split(/[?#]/)[0] + '?' + p;
@@ -1709,7 +1724,7 @@ $('voice').addEventListener('change', e => {
 // Recipe text is the collection's own, but contributors write parts of it: read-only results say so with untrustedContentHint.
 const SORTS = { year: 'First recorded', time: 'Total time', ingredients: 'Ingredients', portion: 'Portion size', diets: 'Diets it suits' };
 const recipeArg = { type: 'string', description: 'A recipe_id, as find_recipes or get_page_state give it (e.g. "paella-valenciana").' };
-const pageUrl = n => { const p = new URLSearchParams({ open: n.id }); return location.href.split(/[?#]/)[0] + '?' + p; };
+const pageUrl = n => { const p = new URLSearchParams({ open: n.id }); if (FROM != null) p.set('from', FROM); return location.href.split(/[?#]/)[0] + '?' + p; };
 const brief = n => {
   const sv = n.raw.serving || {};
   return { recipe_id: n.id, name: n.name, cuisine: n.group, first_recorded: when(n.raw.origin || {}), summary: n.summary,
@@ -1733,6 +1748,7 @@ function pageState() {
     open_recipe: isOpen() ? immersed.id : null, open_servings: isOpen() ? (immersed.serves || immersed.raw.serving?.servings) : null,
     focused_recipe: focus?.id || null, zoom: Math.round(cam.tz * 100) / 100,
     language: lang, languages: LANGS, reading: reading ? reading.n.id : null, reading_paused: !!reading?.paused, reading_language: reading ? voiceLang(reading.voice) : null, voice: $('voice').value || null, voices: Object.fromEntries([...$('voice').options].map(o => [o.value, o.text])),
+    only_from: FROM, // set by the page's link; no tool changes it
     shown_count: shown.length, total_count: nodes.length, shown: shown.slice(0, 40).map(n => n.id),
     url: location.href,
   };
@@ -1772,8 +1788,10 @@ function recipeText(n, servings, L = lang) {
     shares_ingredients: n.kin.map(x => ({ recipe_id: x.to.id, name: x.to.name, via: x.via })),
     photo: n.img ? { caption: n.img.caption, author: n.img.author, license: n.img.license, page: n.img.page } : null,
     sources: list(r.sources).map(src).filter(Boolean),
+    provenance: list(r.provenance).map(pv => ({ provenance_id: pv.provenance_id, name: D.provenance[pv.provenance_id]?.name || pv.provenance_id,
+      title: pv.page?.title || null, url: pv.page?.url || null, published: pv.page?.published || null, relation: pv.relation, note: pv.note || null })),
     contributions: list(r.contributions).map(c => ({ contributor: c.contributor || 'anonymous', date: c.date, change: c.change, note: c.note || null })),
-    note: 'Quantities, method, portions and pairings are this collection\'s own suggestions; origin claims come from the sources. Diet advice is general kitchen guidance, not medical advice.',
+    note: (list(r.provenance).length ? 'Ingredients and quantities follow the original named in provenance, converted to metric; the method is written in this collection\'s own words, and portions and pairings are its own suggestions.' : 'Quantities, method, portions and pairings are this collection\'s own suggestions.') + ' Origin claims come from the sources. Diet advice is general kitchen guidance, not medical advice.',
   };
 }
 const after = then => { then(); sync(); return pageState(); };
@@ -1786,7 +1804,7 @@ const TOOLS = [
       diet: { type: 'string', description: 'A diet_id from get_page_state "diets", e.g. "vegan" or "gluten_free".' },
       cuisine: { type: 'string', description: 'A cuisine name or id, e.g. "Italian" or "japanese".' },
       ingredient: { type: 'string', description: 'An ingredient name or id the recipe must use, e.g. "saffron".' },
-      course: { type: 'string', enum: ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce'] },
+      course: { type: 'string', enum: ['starter', 'soup', 'main', 'side', 'dessert', 'bread', 'snack', 'sauce', 'drink'] },
       season: { type: 'string', enum: ['spring', 'summer', 'autumn', 'winter', 'year_round'] },
       occasion: { type: 'string', description: 'An occasion_id, from get_page_state "occasions", e.g. "lunar-new-year" or "weeknight-dinner".' },
       max_minutes: { type: 'integer', minimum: 0, description: 'Most preparation plus cooking time, in minutes.' },
@@ -1889,11 +1907,32 @@ async function offerTools() {
   await work;
 }
 
+/* ================= Provenance link ================= */
+// With ?from=<provenance_id> only that provenance's recipes are built, so every view, search, tool and pairing sees
+// only them. An unknown or empty provenance shows no recipes rather than all of them.
+function onlyFrom(d) {
+  if (FROM == null) return true;
+  const p = (d.provenance || {})[FROM];
+  if (p) for (const [id, r] of Object.entries(d.recipe || {})) if (provenanceOf(r) !== FROM) delete d.recipe[id];
+  if (!p || !Object.keys(d.recipe || {}).length) {
+    $('msg').hidden = false; $('msg').textContent = t('No recipes from this source.');
+    return false;
+  }
+  const note = $('fromNote');
+  note.innerHTML = esc(t('Recipes from ')) + ext(p.url, p.name);
+  note.hidden = false;
+  document.title = `${p.name} · Exergy ∞ Cooking`;
+  return true;
+}
+
 /* ================= Start ================= */
 (async () => {
   try {
     if (typeof getConsolidatedData !== 'function') throw new Error('data/consolidated_data.js did not load');
-    build((await getConsolidatedData()).data);
+    const data = (await getConsolidatedData()).data;
+    if (!onlyFrom(data)) return;
+    build(data);
+    hiddenLikes = [...liked].filter(id => !byId.has(id)); // liked in this browser but not shown under this link: kept
     liked = new Set([...liked].filter(id => byId.has(id)));
     nodes.forEach(makeCard);
     countLiked();

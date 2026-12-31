@@ -1,6 +1,6 @@
 {
   "name": "Recipe Model",
-  "version": "26.12.30.4",
+  "version": "26.12.31.1",
   "author": "Exergy ∞ LLC",
   "description": "Recipes with their origin and dates, ingredients with quantities, steps, portion sizes, seasons, occasions, diets, dietary adaptations and wine pairings. Each recipe belongs to a cuisine and carries an origin year (negative for BCE) so a browser can place it on a timeline and colour it by age, the way the Physics browser does for theories. Quantities are for the recipe's stated servings.",
   "entities": [
@@ -224,7 +224,7 @@
         },
         {
           "name": "courses",
-          "description": "Where the dish sits in a meal; some dishes serve as more than one course.",
+          "description": "Where the dish sits in a meal; some dishes serve as more than one course. 'drink' is for cocktails and other drinks.",
           "type": {
             "array": {
               "primitive": "string",
@@ -236,7 +236,8 @@
                 "dessert",
                 "bread",
                 "snack",
-                "sauce"
+                "sauce",
+                "drink"
               ]
             }
           },
@@ -358,6 +359,16 @@
             }
           },
           "required": true
+        },
+        {
+          "name": "provenance",
+          "description": "Whose recipe this is: the collection, blog, cookbook or site whose ingredients and method this record follows, with a link to the original. Empty for this collection's own recipes. At most one record for now; the page shows a recipe under a provenance's link only when this names it.",
+          "type": {
+            "array": {
+              "entity": "recipe_provenance"
+            }
+          },
+          "required": false
         },
         {
           "name": "contributions",
@@ -772,6 +783,124 @@
             "primitive": "string"
           },
           "required": true
+        }
+      ]
+    },
+    {
+      "name": "recipe_provenance",
+      "brief": "Where a recipe was published before",
+      "description": "The original of a recipe taken from another collection, blog, cookbook or site: which provenance, the page it was read on and how this record differs from it. Quantities are converted to metric and the method is written in this collection's own words; the link goes to the original. Nests under recipe.provenance.",
+      "primary_key": "provenance_key",
+      "parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "provenance"
+        }
+      ],
+      "fields": [
+        {
+          "name": "provenance_key",
+          "description": "Composite key: owning recipe plus the record's position, from 1.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "recipe_id",
+                "description": "Owning recipe; foreign key to recipe.recipe_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "recipe"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "position",
+                "description": "Position of the record, from 1.",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "provenance_id",
+          "description": "The collection, blog, cookbook or site; foreign key to provenance.provenance_id.",
+          "required": true,
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "provenance"
+              }
+            ]
+          }
+        },
+        {
+          "name": "page",
+          "description": "The original recipe's page.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "title",
+                "description": "Title of the recipe as published there.",
+                "required": true,
+                "type": {
+                  "primitive": "string"
+                }
+              },
+              {
+                "name": "url",
+                "description": "Web address of the original recipe.",
+                "required": true,
+                "type": {
+                  "primitive": "string"
+                }
+              },
+              {
+                "name": "published",
+                "description": "Date the original was published, as YYYY-MM-DD, when the page gives one.",
+                "required": false,
+                "type": {
+                  "primitive": "date"
+                }
+              },
+              {
+                "name": "accessed",
+                "description": "Date the page was read for this data, as YYYY-MM-DD.",
+                "required": true,
+                "type": {
+                  "primitive": "date"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "relation",
+          "description": "How this record relates to the original: 'adapted' when the ingredients and quantities follow it, converted to metric, and the method is written anew in this collection's words.",
+          "required": true,
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "adapted"
+            ]
+          }
+        },
+        {
+          "name": "note",
+          "description": "What differs from the original, such as conversions or choices made where the original gives a range.",
+          "required": false,
+          "type": {
+            "primitive": "string"
+          }
         }
       ]
     },
