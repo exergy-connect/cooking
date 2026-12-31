@@ -443,6 +443,7 @@ const IT = {
   easy: 'facile', medium: 'media', hard: 'difficile', serves: 'per', 'to taste': 'q.b.', 'Fewer servings': 'Meno porzioni', 'More servings': 'Più porzioni',
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
   'not read directly': 'non letta direttamente', 'high quality': 'alta qualità', 'low quality': 'bassa qualità', 'x low quality': 'qualità molto bassa', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
+  'Shopping list': 'Lista della spesa', 'Shopping list copied': 'Lista della spesa copiata', 'Could not copy the shopping list': 'Impossibile copiare la lista della spesa', 'Shopping list for ': 'Lista della spesa per ', 'Recipe: ': 'Ricetta: ', optional: 'facoltativo',
   'Recipe from': 'Ricetta da', adapted: 'adattata', 'Recipes from ': 'Ricette da ', 'No recipes from this source.': 'Nessuna ricetta da questa fonte.',
 };
 const ES = {
@@ -460,6 +461,7 @@ const ES = {
   easy: 'fácil', medium: 'media', hard: 'difícil', serves: 'para', 'to taste': 'al gusto', 'Fewer servings': 'Menos raciones', 'More servings': 'Más raciones',
   Like: 'Me gusta', Unlike: 'Ya no me gusta', 'Photo: ': 'Foto: ', via: 'vía', 'About ': 'Unos ', ' g per portion': ' g por ración', 'First record: ': 'Primera mención: ',
   'not read directly': 'no consultada directamente', 'high quality': 'alta calidad', 'low quality': 'baja calidad', 'x low quality': 'calidad muy baja', 'Copy link': 'Copiar enlace', Pause: 'Pausa', Continue: 'Continuar', Share: 'Compartir', 'Link copied': 'Enlace copiado', 'Could not copy the link': 'No se pudo copiar el enlace', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Sin alérgenos que declarar.',
+  'Shopping list': 'Lista de la compra', 'Shopping list copied': 'Lista de la compra copiada', 'Could not copy the shopping list': 'No se pudo copiar la lista de la compra', 'Shopping list for ': 'Lista de la compra para ', 'Recipe: ': 'Receta: ', optional: 'opcional',
   'Recipe from': 'Receta de', adapted: 'adaptada', 'Recipes from ': 'Recetas de ', 'No recipes from this source.': 'No hay recetas de esta fuente.',
 };
 const STRINGS = { it: IT, es: ES };
@@ -630,7 +632,7 @@ function makeCard(n) {
   el.style.setProperty('--c', n.colour);
   const badges = list(n.raw.diets).filter(x => DIET_BADGES.includes(x)).map(x => `<span>${esc(D.diet[x]?.name || x)}</span>`).join('');
   el.innerHTML = `${pic(n.img, 500)}<div class="shade"></div><div class="tint"></div><div class="bar"></div><div class="in"><div class="head">
-      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><button data-act="pause" aria-pressed="false" hidden>${t('Pause')}</button><button data-act="share">${t(canShare ? 'Share' : 'Copy link')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
+      <div class="acts"><button data-act="close">${t('Zoom out')}</button><button data-act="orbit">${t('Show in orbit')}</button><button class="heart" data-act="like" aria-pressed="false">${HEART}</button><button data-act="read" aria-pressed="false">${t('Read out')}</button><button data-act="pause" aria-pressed="false" hidden>${t('Pause')}</button><button data-act="share">${t(canShare ? 'Share' : 'Copy link')}</button><button data-act="shop">${t('Shopping list')}</button><span class="say" role="status"></span><button data-act="mini"></button></div>
       <div class="kind">${esc(n.group)} · ${esc(when(n.raw.origin || {}))}</div>
       <button class="title" tabindex="-1">${esc(n.name)}</button><span class="val"></span></div>
     <p class="sum">${esc(n.summary)}</p>
@@ -1180,6 +1182,7 @@ stage.addEventListener('click', e => {
   if (act === 'read') return reading?.n === n ? stopReading() : (wakeAudio(), readOut(n));
   if (act === 'pause' && reading?.n === n) return reading.paused ? continueReading() : pauseReading();
   if (act === 'share' && n) return copyLink(n);
+  if (act === 'shop' && n) return shareShopping(n);
   if (act === 'like' && n) return like(n);
   if (act === 'orbit') { centre = n; setView('orbit'); close(); return; }
   if (e.target.closest('a')) return;
@@ -1317,6 +1320,59 @@ async function copyLink(n) {
   say.textContent = t(ok ? 'Link copied' : 'Could not copy the link');
   clearTimeout(say.timer); say.timer = setTimeout(() => { if (say.textContent === t(ok ? 'Link copied' : 'Could not copy the link')) say.textContent = ''; }, 2500);
   return { url, copied: ok };
+}
+// A shopping list: the open recipe's ingredients for the servings shown, in the page's language, by aisle
+const AISLES = ['vegetable', 'fruit', 'herb_spice', 'meat', 'poultry', 'seafood', 'egg', 'dairy', 'grain', 'legume', 'nut_seed', 'fat_oil', 'condiment', 'sweetener', 'liquid', 'other'];
+const AISLE = {
+  en: { vegetable: 'Vegetables', fruit: 'Fruit', herb_spice: 'Herbs and spices', meat: 'Meat', poultry: 'Poultry', seafood: 'Fish and seafood', egg: 'Eggs', dairy: 'Dairy', grain: 'Grains, bread and pasta', legume: 'Beans and pulses', nut_seed: 'Nuts and seeds', fat_oil: 'Oils and fats', condiment: 'Sauces and condiments', sweetener: 'Sugar and sweeteners', liquid: 'Stocks, wine and drinks', other: 'Other' },
+  it: { vegetable: 'Verdura', fruit: 'Frutta', herb_spice: 'Erbe e spezie', meat: 'Carne', poultry: 'Pollame', seafood: 'Pesce e frutti di mare', egg: 'Uova', dairy: 'Latticini', grain: 'Cereali, pane e pasta', legume: 'Legumi', nut_seed: 'Frutta secca e semi', fat_oil: 'Oli e grassi', condiment: 'Salse e condimenti', sweetener: 'Zucchero e dolcificanti', liquid: 'Brodi, vino e bevande', other: 'Altro' },
+  es: { vegetable: 'Verduras', fruit: 'Fruta', herb_spice: 'Hierbas y especias', meat: 'Carne', poultry: 'Aves', seafood: 'Pescado y marisco', egg: 'Huevos', dairy: 'Lácteos', grain: 'Cereales, pan y pasta', legume: 'Legumbres', nut_seed: 'Frutos secos y semillas', fat_oil: 'Aceites y grasas', condiment: 'Salsas y condimentos', sweetener: 'Azúcar y edulcorantes', liquid: 'Caldos, vino y bebidas', other: 'Otros' },
+};
+// Water comes from the tap. The same ingredient in two parts of a recipe counts once, its amounts added when their units agree.
+const SKIP_SHOPPING = new Set(['water']);
+const BASE = { g: ['g', 1], kg: ['g', 1000], ml: ['ml', 1], l: ['ml', 1000] };
+function shoppingList(n, serves) {
+  const sv = n.raw.serving || {}, many = serves || n.serves || sv.servings, k = many / sv.servings;
+  const items = [];
+  for (const l of n.ings) {
+    if (SKIP_SHOPPING.has(l.ingredient_id)) continue;
+    const [unit, by] = BASE[l.unit] || [l.unit, 1], q = l.quantity == null ? null : l.quantity * by;
+    const same = items.find(x => x.id === l.ingredient_id && x.unit === unit && (x.q == null) === (q == null));
+    if (same) { if (q != null) same.q += q; same.optional = same.optional && !!l.optional; continue; }
+    items.push({ id: l.ingredient_id, name: l.ing.name, aisle: AISLES.includes(l.ing.category) ? l.ing.category : 'other', unit, q, optional: !!l.optional });
+  }
+  // Nobody buys a quarter of a tomato: counted things are rounded up
+  for (const x of items) x.amount = amount({ quantity: x.q != null && x.unit === 'piece' ? Math.ceil(x.q * k - 1e-9) / k : x.q, unit: x.q == null ? 'to_taste' : x.unit }, k);
+  items.sort((a, b) => AISLES.indexOf(a.aisle) - AISLES.indexOf(b.aisle));
+  const names = AISLE[lang] || AISLE.en, lines = [t('Shopping list for ') + n.name, `${t('Serves')}: ${many}`];
+  for (const aisle of AISLES) {
+    const these = items.filter(x => x.aisle === aisle);
+    if (!these.length) continue;
+    lines.push('', names[aisle] + ':');
+    for (const x of these) lines.push(`- ${x.name}: ${x.amount}${x.optional ? ` (${t('optional')})` : ''}`);
+  }
+  lines.push('', t('Recipe: ') + shareLink(n));
+  return { recipe_id: n.id, servings: many, language: lang, text: lines.join('\n'),
+    items: items.map(x => ({ ingredient_id: x.id, name: x.name, amount: x.amount, aisle: x.aisle, optional: x.optional })) };
+}
+async function shareShopping(n) {
+  const list_ = shoppingList(n), say = n.el.querySelector('.say');
+  if (canShare) {
+    try { await navigator.share({ title: t('Shopping list') + ': ' + n.name, text: list_.text }); return { ...list_, shared: true }; }
+    catch (err) { if (err?.name === 'AbortError') return { ...list_, shared: false }; /* not allowed here: copy instead */ }
+  }
+  let ok = false;
+  try { await navigator.clipboard.writeText(list_.text); ok = true; } catch {
+    const box = Object.assign(document.createElement('textarea'), { value: list_.text, readOnly: true });
+    box.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.append(box); box.select(); box.setSelectionRange(0, list_.text.length);
+    try { ok = document.execCommand('copy'); } catch { /* not allowed */ }
+    box.remove();
+  }
+  const note = t(ok ? 'Shopping list copied' : 'Could not copy the shopping list');
+  say.textContent = note;
+  clearTimeout(say.timer); say.timer = setTimeout(() => { if (say.textContent === note) say.textContent = ''; }, 2500);
+  return { ...list_, copied: ok };
 }
 function sync(push) {
   if (!ready) return;
@@ -1889,6 +1945,9 @@ const TOOLS = [
   { name: 'get_share_link', description: 'The link to a recipe with the page\'s language, voice and servings, as Share or Copy link gives it, for the person to send to someone; whoever opens it gets the same settings. Does not copy or change anything.',
     inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' } } },
     annotations: { readOnlyHint: true }, run: a => { const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.'); return { recipe_id: n.id, url: shareLink(n) }; } },
+  { name: 'get_shopping_list', description: 'A recipe\'s shopping list, as the Shopping list button shares it: its ingredients for the servings shown (or those asked for), in the page\'s language, grouped by aisle, the same ingredient counted once, counted things rounded up and water left out, with the link to the recipe. Does not copy or change anything.',
+    inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' }, servings: { type: 'integer', minimum: 1, maximum: 50, description: 'Default: the servings the recipe shows.' } } },
+    annotations: { readOnlyHint: true }, run: a => { const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.'); return shoppingList(n, a.servings ? Math.round(Number(a.servings)) : 0); } },
   { name: 'set_zoom', description: 'Zoom the view, as the slider does: 1 shows everything, 4 is closest.',
     inputSchema: { type: 'object', properties: { zoom: { type: 'number', minimum: 1, maximum: ZMAX } }, required: ['zoom'] },
     run: a => after(() => zoomTo(Number(a.zoom))) },
