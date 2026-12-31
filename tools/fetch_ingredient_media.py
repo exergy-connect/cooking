@@ -44,8 +44,9 @@ for i in range(0, len(unique), 20):
     time.sleep(1)
 found = {}
 for ing, words in sorted(searches.items()):
-    q = get('commons.wikimedia.org', {'action': 'query', 'list': 'search', 'srnamespace': 6, 'srlimit': 8, 'srsearch': words + ' filetype:bitmap'})['query']
-    found[ing] = [x['title'][5:].replace(' ', '_') for x in q['search']]
+    r = get('commons.wikimedia.org', {'action': 'query', 'list': 'search', 'srnamespace': 6, 'srlimit': 8, 'srsearch': words})
+    if 'query' not in r: print('search', words, r.get('error'), file=sys.stderr)
+    found[ing] = [x['title'][5:].replace(' ', '_') for x in r.get('query', {}).get('search', []) if re.search(r'\.(jpe?g|png)$', x['title'], re.I)]
     time.sleep(0.5)
 files = sorted({p['image'] for p in pages.values() if p['image']} | {f for fs in found.values() for f in fs})
 info = {}
