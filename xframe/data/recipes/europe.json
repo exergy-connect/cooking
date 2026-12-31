@@ -3043,6 +3043,331 @@
           ]
         }
       ]
+    },
+    {
+      "recipe_id": "tiramisu",
+      "name": "Tiramisu",
+      "native_names": [
+        "Tiramisù"
+      ],
+      "cuisine_id": "italian",
+      "summary": "Layers of coffee-soaked Savoiardi and a cream of egg yolks, sugar and mascarpone, chilled until it sets and dusted with bitter cocoa.",
+      "origin": {
+        "place": "Treviso, Veneto, Italy",
+        "year": 1969,
+        "year_precision": "approximate",
+        "note": "Wikipedia places the invention in the late 1960s or early 1970s and finds no tiramisu recipe in cookbooks before the 1960s. Obituaries credit Ado and Alba Campeol and their pastry chef Roberto Linguanotto at the Le Beccherie restaurant in Treviso with a first tiramisu on 24 December 1969; the restaurant says the dish grew from a pick-me-up Alba's mother-in-law made for her in 1955 and joined its dessert menu in 1972. The earliest dated mention is a 1978 newspaper column, and the first cookbook recipe is Giovanni Capnist's I Dolci del Veneto (1983). Friuli-Venezia Giulia claims a semi-frozen tiremesù served in Pieris from 1938, a claim Wikipedia marks as needing a citation, and Italy listed tiramisu as a traditional Friulian and Giulian product in 2017.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 6,
+        "portion_g": 190,
+        "portion_note": "one square, 1/6 of a 20 × 25 cm dish",
+        "prep_minutes": 30,
+        "cook_minutes": 0,
+        "rest_minutes": 360,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "dessert"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "dinner-party",
+        "family-celebration"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "whisk",
+        "layer",
+        "chill"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "espresso",
+          "unit": "ml",
+          "quantity": 300,
+          "preparation": "strong"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "marsala",
+          "unit": "ml",
+          "quantity": 50,
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "egg-yolk",
+          "unit": "piece",
+          "quantity": 4,
+          "preparation": "from very fresh eggs"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "sugar",
+          "unit": "g",
+          "quantity": 100,
+          "preparation": "caster"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "mascarpone",
+          "unit": "g",
+          "quantity": 500
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "savoiardi",
+          "unit": "g",
+          "quantity": 300,
+          "preparation": "about 30 biscuits"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "cocoa-powder",
+          "unit": "g",
+          "quantity": 15,
+          "preparation": "for dusting"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Make the espresso, stir in the Marsala if you use it, and leave it in a shallow bowl to cool to room temperature.",
+          "minutes": 15
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Whisk the egg yolks with the sugar for about 5 minutes, until pale, thick and falling from the whisk in a ribbon. The yolks stay raw, so use very fresh eggs; for anyone pregnant, elderly or very young, whisk them with the sugar in a bowl over simmering water until the mixture reaches 70 °C, then let it cool.",
+          "minutes": 6
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Fold in the mascarpone a spoonful at a time until the cream is smooth. Stop as soon as it is even: beaten too long, it turns grainy.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Dip the savoiardi one at a time in the coffee, about a second on each side so they soften without falling apart, and lay them close together in one layer in a 20 × 25 cm dish.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Spread half of the cream over them, then make a second layer of dipped savoiardi and cover it with the rest of the cream. Smooth the top.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Cover and chill for at least 6 hours, or overnight, so the biscuits soften and the cream sets.",
+          "minutes": 360
+        },
+        {
+          "step_key": {
+            "step": 7
+          },
+          "instruction": "Just before serving, sift the cocoa thickly over the top and cut into squares.",
+          "minutes": 2
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "vegan"
+          },
+          "note": "Combine the egg-free and dairy-free changes: egg-free sponge fingers dipped in the coffee, layered with a plant-based cream cheese whipped with plant cream and sugar."
+        },
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Marsala is a later addition, not part of the traditional recipe: leave it out and the dessert is alcohol-free."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use gluten-free savoiardi, which some shops sell, and check the label of the cocoa."
+        },
+        {
+          "note_key": {
+            "diet_id": "egg_free"
+          },
+          "note": "Leave out the yolks and whip the mascarpone with the sugar and 150 ml of cold double cream to soft peaks; savoiardi contain egg, so use egg-free sponge fingers or slices of an egg-free sponge."
+        },
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Mascarpone is the heart of the dish; a plant-based cream cheese whipped with plant cream gives a similar layer, though lighter in flavour."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "moscato-dasti"
+          },
+          "basis": "contrast",
+          "rationale": "Light, gently sparkling and low in alcohol, Moscato d'Asti lifts the rich mascarpone cream without weighing it down."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "tawny-port"
+          },
+          "basis": "complement",
+          "rationale": "Tawny port's nutty, caramel notes sit well with the coffee and bitter cocoa."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "A short espresso",
+        "Cold milk"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tiramisu_-_Raffaele_Diomede.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg",
+          "author": "Raffaele Diomede",
+          "license": "CC BY 2.0",
+          "caption": "A square of tiramisu dusted with cocoa, showing its layers of soaked savoiardi and mascarpone cream.",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en"
+        }
+      ],
+      "sources": [
+        "wikipedia-tiramisu",
+        "le-beccherie-tiramisu",
+        "capnist-dolci-del-veneto"
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Tiramisù",
+          "summary": "Strati di savoiardi inzuppati nel caffè e di una crema di tuorli, zucchero e mascarpone, lasciati rassodare in frigorifero e spolverati di cacao amaro.",
+          "portion_note": "un quadrato, 1/6 di una pirofila da 20 × 25 cm",
+          "steps": [
+            "Preparate il caffè espresso, aggiungete il Marsala se lo usate e lasciatelo raffreddare a temperatura ambiente in una ciotola bassa.",
+            "Montate i tuorli con lo zucchero per circa 5 minuti, finché sono chiari, densi e scendono dalla frusta a nastro. I tuorli restano crudi, quindi usate uova freschissime; per chi è in gravidanza, per gli anziani e per i bambini piccoli, montateli con lo zucchero in una ciotola sopra una pentola d'acqua che sobbolle finché il composto arriva a 70 °C, poi lasciatelo raffreddare.",
+            "Incorporate il mascarpone un cucchiaio alla volta, finché la crema è liscia. Fermatevi appena è omogenea: lavorata troppo, diventa granulosa.",
+            "Inzuppate i savoiardi uno alla volta nel caffè, circa un secondo per lato, così che si ammorbidiscano senza sfaldarsi, e disponeteli ben accostati in un solo strato in una pirofila da 20 × 25 cm.",
+            "Stendete sopra metà della crema, poi fate un secondo strato di savoiardi inzuppati e copritelo con il resto della crema. Livellate la superficie.",
+            "Coprite e lasciate in frigorifero per almeno 6 ore, o per tutta la notte, perché i biscotti si ammorbidiscano e la crema si rassodi.",
+            "Poco prima di servire, setacciate sopra uno strato generoso di cacao e tagliate a quadrati."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "forte"
+            },
+            {
+              "position": 3,
+              "preparation": "di uova freschissime"
+            },
+            {
+              "position": 4,
+              "preparation": "semolato fine"
+            },
+            {
+              "position": 6,
+              "preparation": "circa 30 biscotti"
+            },
+            {
+              "position": 7,
+              "preparation": "per spolverare"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Tiramisú",
+          "summary": "Capas de bizcochos de soletilla empapados en café y de una crema de yemas, azúcar y mascarpone, que se deja cuajar en la nevera y se espolvorea con cacao amargo.",
+          "portion_note": "un cuadrado, 1/6 de una fuente de 20 × 25 cm",
+          "steps": [
+            "Prepara el café espresso, añade el Marsala si lo usas y déjalo enfriar a temperatura ambiente en un cuenco bajo.",
+            "Bate las yemas con el azúcar unos 5 minutos, hasta que estén claras y espesas y caigan de las varillas formando una cinta. Las yemas quedan crudas, así que usa huevos muy frescos; para embarazadas, personas mayores o niños pequeños, bátelas con el azúcar en un cuenco sobre un cazo de agua a fuego suave hasta que la mezcla llegue a 70 °C y deja que se enfríe.",
+            "Incorpora el mascarpone a cucharadas, con movimientos envolventes, hasta que la crema quede lisa. Para en cuanto esté homogénea: si se bate de más, se vuelve granulosa.",
+            "Moja los bizcochos de uno en uno en el café, más o menos un segundo por cada lado para que se ablanden sin deshacerse, y colócalos bien juntos en una sola capa en una fuente de 20 × 25 cm.",
+            "Extiende encima la mitad de la crema, haz una segunda capa de bizcochos mojados y cúbrela con el resto de la crema. Alisa la superficie.",
+            "Tapa y deja en la nevera al menos 6 horas, o toda la noche, para que los bizcochos se ablanden y la crema cuaje.",
+            "Justo antes de servir, tamiza por encima una capa generosa de cacao y corta en cuadrados."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "bien cargado"
+            },
+            {
+              "position": 3,
+              "preparation": "de huevos muy frescos"
+            },
+            {
+              "position": 4,
+              "preparation": "extrafino"
+            },
+            {
+              "position": 6,
+              "preparation": "unos 30 bizcochos"
+            },
+            {
+              "position": 7,
+              "preparation": "para espolvorear"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

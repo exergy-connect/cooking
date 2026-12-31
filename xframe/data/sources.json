@@ -874,6 +874,46 @@
         "year_precision": "exact"
       },
       "note": "First published custard-style pumpkin pie. Cited through the Wikipedia article; the text itself was not read for this data."
+    },
+    {
+      "source_id": "wikipedia-tiramisu",
+      "title": "Tiramisu (Wikipedia)",
+      "kind": "wikipedia",
+      "published": {
+        "author": "Wikipedia contributors"
+      },
+      "link": {
+        "url": "https://en.wikipedia.org/wiki/Tiramisu",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "Invention in the late 1960s or early 1970s; Le Beccherie in Treviso and the 24 December 1969 date given in obituaries; the 1972 menu debut; the Pieris tiremesù claim from 1938 (marked as needing a citation); the 1978 newspaper mention and 1983 cookbook; the 2017 listing as a traditional Friulian and Giulian product; the traditional ingredients, with Marsala as a later addition."
+    },
+    {
+      "source_id": "le-beccherie-tiramisu",
+      "title": "Il Tiramisù de Le Beccherie",
+      "kind": "website",
+      "published": {
+        "author": "Le Beccherie, Treviso"
+      },
+      "link": {
+        "url": "https://www.lebeccherie.it/allegati/il-tiramisu-de-le-beccherie-en.pdf",
+        "accessed": "2026-12-31"
+      },
+      "verified": true,
+      "note": "The restaurant's own account: Alba Campeol's mother-in-law made her a pick-me-up after her son's birth in 1955, and pastry chef Roberto Linguanotto worked out the final recipe, which went on the dessert menu in 1972. It gives no quantities."
+    },
+    {
+      "source_id": "capnist-dolci-del-veneto",
+      "title": "I Dolci del Veneto",
+      "kind": "cookbook",
+      "published": {
+        "author": "Giovanni Capnist",
+        "year": 1983,
+        "year_precision": "exact"
+      },
+      "verified": false,
+      "note": "Named by Wikipedia as the first cookbook with a tiramisu recipe. Cited through the Wikipedia article; the book itself was not read for this data."
     }
   ]
 }

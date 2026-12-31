@@ -3407,6 +3407,97 @@
           "name": "Yuzu"
         }
       ]
+    },
+    {
+      "ingredient_id": "mascarpone",
+      "name": "Mascarpone",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Mascarpone"
+        },
+        {
+          "language": "es",
+          "name": "Mascarpone"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "savoiardi",
+      "name": "Savoiardi (ladyfingers)",
+      "category": "grain",
+      "allergens": [
+        "gluten",
+        "eggs"
+      ],
+      "animal_product": "egg",
+      "names": [
+        {
+          "language": "it",
+          "name": "Savoiardi"
+        },
+        {
+          "language": "es",
+          "name": "Bizcochos de soletilla"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "espresso",
+      "name": "Espresso coffee",
+      "category": "liquid",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Caffè espresso"
+        },
+        {
+          "language": "es",
+          "name": "Café espresso"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "cocoa-powder",
+      "name": "Unsweetened cocoa powder",
+      "category": "other",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cacao amaro in polvere"
+        },
+        {
+          "language": "es",
+          "name": "Cacao puro en polvo"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "marsala",
+      "name": "Marsala wine",
+      "category": "liquid",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "names": [
+        {
+          "language": "it",
+          "name": "Marsala"
+        },
+        {
+          "language": "es",
+          "name": "Vino de Marsala"
+        }
+      ]
     }
   ]
 }
