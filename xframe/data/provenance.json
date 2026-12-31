@@ -1,0 +1,20 @@
+{
+  "provenance": [
+    {
+      "provenance_id": "exergy-cooking",
+      "name": "Exergy ∞ Cooking",
+      "kind": "collection",
+      "publisher": "Exergy ∞ LLC and contributors",
+      "url": "https://exergy-connect.github.io/cooking/",
+      "note": "This collection's own recipes: every recipe without a provenance record. Quantities, methods, portions and pairings are the collection's own suggestions."
+    },
+    {
+      "provenance_id": "cooking-with-wine-blog",
+      "name": "Cooking With Wine Blog",
+      "kind": "blog",
+      "publisher": "Angela and Mark",
+      "url": "https://cookingwithwineblog.com/",
+      "note": "Ingredients and quantities follow each recipe's card on the blog, converted to metric (1 US fl oz taken as 30 ml, 1 cup as 240 ml, 1 lb as 450 g); the method is written in this collection's own words, and wine pairings, portions, diets and translations are this collection's. Each recipe links to its original page."
+    }
+  ]
+}

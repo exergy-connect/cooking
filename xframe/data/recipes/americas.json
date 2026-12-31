@@ -1846,6 +1846,987 @@
           ]
         }
       ]
+    },
+    {
+      "recipe_id": "spiced-cranberry-old-fashioned",
+      "name": "Spiced cranberry old fashioned",
+      "cuisine_id": "american",
+      "summary": "A winter old fashioned: bourbon stirred with a cranberry, clove and allspice syrup and cranberry bitters, served over one big ice cube with rosemary.",
+      "origin": {
+        "place": "United States",
+        "year": 2025,
+        "year_precision": "exact",
+        "note": "A seasonal variation published by Cooking With Wine Blog in January 2025. The old fashioned it builds on grew from the early cocktail of spirit, sugar, water and bitters, first defined in print in 1806, and took its name around 1880; the story that the Pendennis Club in Louisville invented it is contradicted by earlier recipes.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 1,
+        "portion_g": 75,
+        "portion_note": "one low tumbler over a large ice cube; the syrup makes enough for many drinks",
+        "prep_minutes": 5,
+        "cook_minutes": 15,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "drink"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "christmas",
+        "dinner-party"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "simmer",
+        "infuse",
+        "stir"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "bourbon",
+          "unit": "ml",
+          "quantity": 60
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "cocktail-bitters",
+          "unit": "ml",
+          "quantity": 2.5,
+          "preparation": "cranberry bitters, about 3 dashes"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "rosemary",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a sprig, to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "maraschino-cherry",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "orange",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a twist of peel, to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 240,
+          "group": "cranberry spice syrup"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "sugar",
+          "unit": "g",
+          "quantity": 200,
+          "group": "cranberry spice syrup"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "cranberry",
+          "unit": "piece",
+          "quantity": 20,
+          "preparation": "fresh, whole",
+          "group": "cranberry spice syrup"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "clove",
+          "unit": "piece",
+          "quantity": 5,
+          "preparation": "whole",
+          "group": "cranberry spice syrup"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "allspice",
+          "unit": "piece",
+          "quantity": 5,
+          "preparation": "whole berries",
+          "group": "cranberry spice syrup"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "For the syrup, bring the water, sugar, cranberries, cloves and allspice to the boil, then lower the heat, cover and simmer until the cranberries burst.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Take the pan off the heat, uncover and leave to infuse for 10 minutes. Strain, cool completely and keep in the fridge.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "In a mixing glass, stir 2 teaspoons of the syrup, or more for a sweeter drink, with the bourbon and bitters.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Pour over one large ice cube in a low tumbler and garnish with rosemary, a cherry and, if you like, a twist of orange peel squeezed over the top."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Stir the syrup with cold black tea and a dash of alcohol-free bitters instead of bourbon and bitters."
+        }
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Rye_Old_Fashioned_%2857-366%29_-_Flickr_-_timsackton.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rye_Old_Fashioned_(57-366)_-_Flickr_-_timsackton.jpg",
+          "author": "Tim Sackton",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "caption": "A classic old fashioned over ice with orange peel; this version adds cranberry syrup and rosemary."
+        }
+      ],
+      "sources": [
+        "wikipedia-old-fashioned",
+        "cwwb-spiced-cranberry-old-fashioned"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Spiced Cranberry Old Fashioned Cocktail Recipe",
+            "url": "https://cookingwithwineblog.com/spiced-cranberry-old-fashioned-cocktail-recipe/",
+            "published": "2025-01-17",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "1 oz taken as 30 ml and 1 cup as 240 ml (200 g of sugar); 3 dashes of bitters taken as 2.5 ml."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Old fashioned speziato al mirtillo rosso",
+          "summary": "Un old fashioned invernale: bourbon mescolato con uno sciroppo di mirtilli rossi, chiodi di garofano e pimento e bitter al mirtillo, servito su un grosso cubetto di ghiaccio con rosmarino.",
+          "portion_note": "un tumbler basso con un grosso cubetto di ghiaccio; lo sciroppo basta per molti drink",
+          "steps": [
+            "Per lo sciroppo, portate a bollore acqua, zucchero, mirtilli rossi, chiodi di garofano e pimento, poi abbassate il fuoco, coprite e cuocete piano finché i mirtilli scoppiano.",
+            "Togliete dal fuoco, scoprite e lasciate in infusione 10 minuti. Filtrate, fate raffreddare del tutto e conservate in frigorifero.",
+            "In un mixing glass mescolate 2 cucchiaini di sciroppo, o di più per un drink più dolce, con il bourbon e il bitter.",
+            "Versate su un grosso cubetto di ghiaccio in un tumbler basso e guarnite con rosmarino, una ciliegia e, se volete, una scorza d'arancia spremuta sopra."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "bitter al mirtillo rosso, circa 3 spruzzi"
+            },
+            {
+              "position": 3,
+              "preparation": "un rametto, per guarnire"
+            },
+            {
+              "position": 4,
+              "preparation": "per guarnire"
+            },
+            {
+              "position": 5,
+              "preparation": "una scorza ritorta, per guarnire"
+            },
+            {
+              "position": 6,
+              "group": "sciroppo speziato al mirtillo rosso"
+            },
+            {
+              "position": 7,
+              "group": "sciroppo speziato al mirtillo rosso"
+            },
+            {
+              "position": 8,
+              "preparation": "freschi, interi",
+              "group": "sciroppo speziato al mirtillo rosso"
+            },
+            {
+              "position": 9,
+              "preparation": "interi",
+              "group": "sciroppo speziato al mirtillo rosso"
+            },
+            {
+              "position": 10,
+              "preparation": "bacche intere",
+              "group": "sciroppo speziato al mirtillo rosso"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Old fashioned especiado de arándano rojo",
+          "summary": "Un old fashioned de invierno: bourbon removido con un almíbar de arándanos rojos, clavo y pimienta de Jamaica y amargo de arándano, servido sobre un cubo de hielo grande con romero.",
+          "portion_note": "un vaso bajo con un cubo de hielo grande; el almíbar da para muchas bebidas",
+          "steps": [
+            "Para el almíbar, lleva a ebullición el agua, el azúcar, los arándanos, el clavo y la pimienta de Jamaica; baja el fuego, tapa y cuece suave hasta que los arándanos revienten.",
+            "Retira del fuego, destapa y deja infusionar 10 minutos. Cuela, deja enfriar por completo y guarda en la nevera.",
+            "En un vaso mezclador, remueve 2 cucharaditas del almíbar, o más si la quieres más dulce, con el bourbon y el amargo.",
+            "Vierte sobre un cubo de hielo grande en un vaso bajo y decora con romero, una cereza y, si quieres, una piel de naranja retorcida por encima."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "amargo de arándano rojo, unas 3 gotas"
+            },
+            {
+              "position": 3,
+              "preparation": "una ramita, para decorar"
+            },
+            {
+              "position": 4,
+              "preparation": "para decorar"
+            },
+            {
+              "position": 5,
+              "preparation": "una piel retorcida, para decorar"
+            },
+            {
+              "position": 6,
+              "group": "almíbar especiado de arándano rojo"
+            },
+            {
+              "position": 7,
+              "group": "almíbar especiado de arándano rojo"
+            },
+            {
+              "position": 8,
+              "preparation": "frescos, enteros",
+              "group": "almíbar especiado de arándano rojo"
+            },
+            {
+              "position": 9,
+              "preparation": "enteros",
+              "group": "almíbar especiado de arándano rojo"
+            },
+            {
+              "position": 10,
+              "preparation": "bayas enteras",
+              "group": "almíbar especiado de arándano rojo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "spiced-apple-cider-moscow-mule",
+      "name": "Spiced apple cider Moscow mule",
+      "cuisine_id": "american",
+      "summary": "An autumn Moscow mule: vodka, lime and apple cider steeped with star anise, cinnamon, allspice and cloves, topped with ginger beer in a copper mug.",
+      "origin": {
+        "place": "United States",
+        "year": 2024,
+        "year_precision": "exact",
+        "note": "An autumn variation published by Cooking With Wine Blog in November 2024. The Moscow mule itself is traditionally said to have been created in 1941 at New York's Chatham Hotel by Jack Morgan, John G. Martin and Rudolph Kunett; a 2007 account credits Wes Price instead, and a 1942 article says it originated in Los Angeles.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 1,
+        "portion_g": 230,
+        "portion_note": "one copper mug filled with ice; the spiced cider makes enough for 12 drinks",
+        "prep_minutes": 5,
+        "cook_minutes": 15,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "drink"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "occasions": [
+        "thanksgiving",
+        "dinner-party"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "infuse",
+        "build"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "vodka",
+          "unit": "ml",
+          "quantity": 60
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "lime",
+          "unit": "piece",
+          "quantity": 0.5,
+          "preparation": "juiced"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "ginger-beer",
+          "unit": "ml",
+          "quantity": 90,
+          "preparation": "or enough to fill the mug"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "apple",
+          "unit": "piece",
+          "quantity": 0.25,
+          "preparation": "in thin slices, to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a stick, to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "apple-cider",
+          "unit": "ml",
+          "quantity": 960,
+          "group": "spiced cider"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "star-anise",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "whole",
+          "group": "spiced cider"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "cinnamon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a 10 cm stick",
+          "group": "spiced cider"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "allspice",
+          "unit": "piece",
+          "quantity": 8,
+          "preparation": "whole berries",
+          "group": "spiced cider"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "clove",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "whole",
+          "group": "spiced cider"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "For the spiced cider, bring the cider and spices just to the boil, then take off the heat and leave to infuse for 15 to 20 minutes.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Strain out the spices, cool completely and keep covered in the fridge."
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Fill a copper mug with ice, add the vodka, 75 ml of the spiced cider and the lime juice, and stir."
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Top up with ginger beer, stir gently and garnish with apple slices and a cinnamon stick if you like."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Leave out the vodka and use a little more spiced cider and ginger beer."
+        }
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Moscow_Mule.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Moscow_Mule.jpg",
+          "author": "edseloh",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "caption": "A Moscow mule in a copper mug."
+        }
+      ],
+      "sources": [
+        "wikipedia-moscow-mule",
+        "cwwb-spiced-apple-cider-moscow-mule"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Spiced Apple Cider Moscow Mule Cocktail Recipe",
+            "url": "https://cookingwithwineblog.com/spiced-apple-cider-moscow-mule-cocktail-recipe/",
+            "published": "2024-11-07",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "1 oz taken as 30 ml (32 oz of cider as 960 ml, 2½ oz of spiced cider as 75 ml); the 4 inch cinnamon stick as 10 cm. The cider is American apple cider, unfiltered and without alcohol."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Moscow mule speziato al sidro di mela",
+          "summary": "Un Moscow mule autunnale: vodka, lime e succo di mela torbido in infusione con anice stellato, cannella, pimento e chiodi di garofano, completato con ginger beer in una tazza di rame.",
+          "portion_note": "una tazza di rame piena di ghiaccio; il sidro speziato basta per 12 drink",
+          "steps": [
+            "Per il sidro speziato, portate appena a bollore il succo di mela con le spezie, poi togliete dal fuoco e lasciate in infusione 15-20 minuti.",
+            "Filtrate le spezie, fate raffreddare del tutto e conservate coperto in frigorifero.",
+            "Riempite di ghiaccio una tazza di rame, aggiungete la vodka, 75 ml di sidro speziato e il succo di lime, e mescolate.",
+            "Completate con la ginger beer, mescolate piano e guarnite, se volete, con fettine di mela e una stecca di cannella."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "spremuto"
+            },
+            {
+              "position": 3,
+              "preparation": "o quanta ne serve per riempire la tazza"
+            },
+            {
+              "position": 4,
+              "preparation": "a fettine sottili, per guarnire"
+            },
+            {
+              "position": 5,
+              "preparation": "una stecca, per guarnire"
+            },
+            {
+              "position": 6,
+              "group": "sidro speziato"
+            },
+            {
+              "position": 7,
+              "preparation": "intero",
+              "group": "sidro speziato"
+            },
+            {
+              "position": 8,
+              "preparation": "una stecca di 10 cm",
+              "group": "sidro speziato"
+            },
+            {
+              "position": 9,
+              "preparation": "bacche intere",
+              "group": "sidro speziato"
+            },
+            {
+              "position": 10,
+              "preparation": "interi",
+              "group": "sidro speziato"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Moscow mule especiado de sidra de manzana",
+          "summary": "Un Moscow mule de otoño: vodka, lima y zumo de manzana turbio infusionado con anís estrellado, canela, pimienta de Jamaica y clavo, completado con ginger beer en una taza de cobre.",
+          "portion_note": "una taza de cobre llena de hielo; la sidra especiada da para 12 bebidas",
+          "steps": [
+            "Para la sidra especiada, lleva el zumo de manzana con las especias justo a ebullición, retira del fuego y deja infusionar de 15 a 20 minutos.",
+            "Cuela las especias, deja enfriar por completo y guarda tapado en la nevera.",
+            "Llena de hielo una taza de cobre, añade el vodka, 75 ml de la sidra especiada y el zumo de lima, y remueve.",
+            "Completa con ginger beer, remueve suavemente y decora con rodajas de manzana y una rama de canela si quieres."
+          ],
+          "lines": [
+            {
+              "position": 2,
+              "preparation": "exprimida"
+            },
+            {
+              "position": 3,
+              "preparation": "o la necesaria para llenar la taza"
+            },
+            {
+              "position": 4,
+              "preparation": "en rodajas finas, para decorar"
+            },
+            {
+              "position": 5,
+              "preparation": "una rama, para decorar"
+            },
+            {
+              "position": 6,
+              "group": "sidra especiada"
+            },
+            {
+              "position": 7,
+              "preparation": "entero",
+              "group": "sidra especiada"
+            },
+            {
+              "position": 8,
+              "preparation": "una rama de 10 cm",
+              "group": "sidra especiada"
+            },
+            {
+              "position": 9,
+              "preparation": "bayas enteras",
+              "group": "sidra especiada"
+            },
+            {
+              "position": 10,
+              "preparation": "enteros",
+              "group": "sidra especiada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "fig-cardamom-gin-old-fashioned",
+      "name": "Fig and cardamom gin old fashioned",
+      "cuisine_id": "american",
+      "summary": "An old fashioned made with gin: a fig and green cardamom syrup and lemon bitters, stirred cold and finished with Meyer lemon peel.",
+      "origin": {
+        "place": "United States",
+        "year": 2024,
+        "year_precision": "exact",
+        "note": "Published by Cooking With Wine Blog in October 2024 as a gin take on the old fashioned; the blog notes that early old fashioneds were made with gin as well as whiskey. The drink the old fashioned grew from, spirit with sugar, water and bitters, was first defined in print in 1806, and the name dates to around 1880.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 1,
+        "portion_g": 80,
+        "portion_note": "one old fashioned glass over a large ice cube; the syrup makes enough for many drinks",
+        "prep_minutes": 10,
+        "cook_minutes": 10,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "drink"
+      ],
+      "seasons": [
+        "autumn"
+      ],
+      "occasions": [
+        "dinner-party"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "simmer",
+        "stir"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "gin",
+          "unit": "ml",
+          "quantity": 60,
+          "preparation": "a floral gin; the original uses Empress 1908 Indigo"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "cocktail-bitters",
+          "unit": "ml",
+          "quantity": 1.5,
+          "preparation": "lemon bitters, about 2 dashes"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a strip of Meyer lemon peel"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "fig",
+          "unit": "piece",
+          "quantity": 0.5,
+          "preparation": "fresh, to garnish",
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "sugar",
+          "unit": "g",
+          "quantity": 200,
+          "group": "fig and cardamom syrup"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 240,
+          "group": "fig and cardamom syrup"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "dried-fig",
+          "unit": "piece",
+          "quantity": 10,
+          "preparation": "halved",
+          "group": "fig and cardamom syrup"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "green-cardamom",
+          "unit": "piece",
+          "quantity": 6,
+          "preparation": "whole pods, lightly cracked",
+          "group": "fig and cardamom syrup"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "For the syrup, simmer the sugar, water, figs and cardamom until the sugar has dissolved.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Leave to cool, then strain. It keeps in the fridge for up to a month."
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Stir the gin, 3 teaspoons of the syrup and the bitters with ice for about 30 seconds.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Strain over one large ice cube in an old fashioned glass, squeeze the lemon peel over the drink and drop it in, with half a fresh fig if you like."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Stir the syrup with an alcohol-free gin alternative, or with cold green tea and a squeeze of lemon."
+        }
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Rye_Old_Fashioned_%2857-366%29_-_Flickr_-_timsackton.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rye_Old_Fashioned_(57-366)_-_Flickr_-_timsackton.jpg",
+          "author": "Tim Sackton",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "caption": "A classic old fashioned over ice; this version is made with gin and a fig and cardamom syrup."
+        }
+      ],
+      "sources": [
+        "wikipedia-old-fashioned",
+        "cwwb-fig-cardamom-gin-old-fashioned"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Fig Cardamom Gin Old Fashioned Cocktail",
+            "url": "https://cookingwithwineblog.com/fig-cardamom-gin-old-fashioned-cocktail/",
+            "published": "2024-10-27",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "1 oz taken as 30 ml and 1 cup as 240 ml (200 g of sugar); 2 dashes of bitters as 1.5 ml. The blog's recipe card stirs the drink with ice while its text says to mix it without ice; this record follows the card."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Old fashioned al gin con fichi e cardamomo",
+          "summary": "Un old fashioned a base di gin: sciroppo di fichi e cardamomo verde e bitter al limone, mescolato freddo e rifinito con scorza di limone Meyer.",
+          "portion_note": "un bicchiere old fashioned con un grosso cubetto di ghiaccio; lo sciroppo basta per molti drink",
+          "steps": [
+            "Per lo sciroppo, fate sobbollire zucchero, acqua, fichi e cardamomo finché lo zucchero si è sciolto.",
+            "Lasciate raffreddare, poi filtrate. Si conserva in frigorifero fino a un mese.",
+            "Mescolate il gin, 3 cucchiaini di sciroppo e il bitter con il ghiaccio per circa 30 secondi.",
+            "Filtrate su un grosso cubetto di ghiaccio in un bicchiere old fashioned, spremete la scorza di limone sopra il drink e lasciatela cadere dentro, con mezzo fico fresco se volete."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "un gin floreale; l'originale usa Empress 1908 Indigo"
+            },
+            {
+              "position": 2,
+              "preparation": "bitter al limone, circa 2 spruzzi"
+            },
+            {
+              "position": 3,
+              "preparation": "una striscia di scorza di limone Meyer"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco, per guarnire"
+            },
+            {
+              "position": 5,
+              "group": "sciroppo di fichi e cardamomo"
+            },
+            {
+              "position": 6,
+              "group": "sciroppo di fichi e cardamomo"
+            },
+            {
+              "position": 7,
+              "preparation": "tagliati a metà",
+              "group": "sciroppo di fichi e cardamomo"
+            },
+            {
+              "position": 8,
+              "preparation": "baccelli interi, leggermente schiacciati",
+              "group": "sciroppo di fichi e cardamomo"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Old fashioned de ginebra con higo y cardamomo",
+          "summary": "Un old fashioned con ginebra: almíbar de higo y cardamomo verde y amargo de limón, removido en frío y terminado con piel de limón Meyer.",
+          "portion_note": "un vaso old fashioned con un cubo de hielo grande; el almíbar da para muchas bebidas",
+          "steps": [
+            "Para el almíbar, cuece a fuego suave el azúcar, el agua, los higos y el cardamomo hasta que el azúcar se disuelva.",
+            "Deja enfriar y cuela. Se conserva en la nevera hasta un mes.",
+            "Remueve la ginebra, 3 cucharaditas del almíbar y el amargo con hielo durante unos 30 segundos.",
+            "Cuela sobre un cubo de hielo grande en un vaso old fashioned, exprime la piel de limón sobre la bebida y échala dentro, con medio higo fresco si quieres."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "una ginebra floral; el original usa Empress 1908 Indigo"
+            },
+            {
+              "position": 2,
+              "preparation": "amargo de limón, unas 2 gotas"
+            },
+            {
+              "position": 3,
+              "preparation": "una tira de piel de limón Meyer"
+            },
+            {
+              "position": 4,
+              "preparation": "fresco, para decorar"
+            },
+            {
+              "position": 5,
+              "group": "almíbar de higo y cardamomo"
+            },
+            {
+              "position": 6,
+              "group": "almíbar de higo y cardamomo"
+            },
+            {
+              "position": 7,
+              "preparation": "partidos por la mitad",
+              "group": "almíbar de higo y cardamomo"
+            },
+            {
+              "position": 8,
+              "preparation": "vainas enteras, ligeramente abiertas",
+              "group": "almíbar de higo y cardamomo"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

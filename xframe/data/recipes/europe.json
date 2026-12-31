@@ -3043,6 +3043,2685 @@
           ]
         }
       ]
+    },
+    {
+      "recipe_id": "negroni",
+      "name": "Negroni",
+      "cuisine_id": "italian",
+      "summary": "Italy's bitter aperitivo: gin, sweet red vermouth and Campari in equal parts, stirred and poured over ice with orange peel.",
+      "origin": {
+        "place": "Florence, Italy",
+        "year": 1919,
+        "year_precision": "legend",
+        "note": "The usual story has bartender Fosco Scarselli first mixing it at Caffè Casoni in Florence in 1919 for Count Camillo Negroni, but its origins are not known with certainty and the year may be a confusion with an unrelated amaro. The equal-parts recipe is first attested in 1929, as 'Campari Mixte', and the name Negroni first appears in print in 1947.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "alimbau-milhorat-heure-du-cocktail",
+      "serving": {
+        "servings": 1,
+        "portion_g": 100,
+        "portion_note": "one rocks glass over a large ice cube",
+        "prep_minutes": 2,
+        "cook_minutes": 0,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "drink"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "dinner-party"
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "stir"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "gin",
+          "unit": "ml",
+          "quantity": 30,
+          "preparation": "London dry"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "sweet-vermouth",
+          "unit": "ml",
+          "quantity": 30
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "campari",
+          "unit": "ml",
+          "quantity": 30
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "orange",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "a wide strip of peel, to garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Fill a mixing glass with ice and pour in the gin, vermouth and Campari."
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Stir steadily, about twenty turns of the spoon, until very cold. Stirring rather than shaking keeps it silky and not too watery.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Strain over one large ice cube in a rocks glass."
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Twist the orange peel over the glass to spray its oils on the drink, then drop it in."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "There is no alcohol-free Negroni; for something close, top an alcohol-free bitter aperitif with soda water and add the orange peel."
+        }
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Negroni_served_in_Vancouver_BC.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Negroni_served_in_Vancouver_BC.jpg",
+          "author": "Geoff Peters",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+          "caption": "A Negroni over ice with orange peel."
+        }
+      ],
+      "sources": [
+        "wikipedia-negroni",
+        "alimbau-milhorat-heure-du-cocktail"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "How to Make a Classic Negroni Cocktail",
+            "url": "https://cookingwithwineblog.com/how-to-make-a-classic-negroni-cocktail/",
+            "published": "2023-09-17",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "1 oz taken as 30 ml."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Negroni",
+          "summary": "L'aperitivo amaro italiano: gin, vermut rosso e Campari in parti uguali, mescolati e versati sul ghiaccio con scorza d'arancia.",
+          "portion_note": "un tumbler basso con un grosso cubetto di ghiaccio",
+          "steps": [
+            "Riempite di ghiaccio un mixing glass e versate gin, vermut e Campari.",
+            "Mescolate con regolarità, una ventina di giri di cucchiaio, finché è ben freddo. Mescolare invece di shakerare lo lascia setoso e non troppo annacquato.",
+            "Filtrate su un grosso cubetto di ghiaccio in un tumbler basso.",
+            "Torcete la scorza d'arancia sopra il bicchiere per spruzzarne gli oli sul drink, poi lasciatela cadere dentro."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "London dry"
+            },
+            {
+              "position": 4,
+              "preparation": "una larga striscia di scorza, per guarnire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Negroni",
+          "summary": "El aperitivo amargo italiano: ginebra, vermut rojo y Campari a partes iguales, removidos y servidos sobre hielo con piel de naranja.",
+          "portion_note": "un vaso bajo con un cubo de hielo grande",
+          "steps": [
+            "Llena de hielo un vaso mezclador y vierte la ginebra, el vermut y el Campari.",
+            "Remueve con constancia, unas veinte vueltas de cuchara, hasta que esté muy frío. Removerlo en lugar de agitarlo lo deja sedoso y no demasiado aguado.",
+            "Cuela sobre un cubo de hielo grande en un vaso bajo.",
+            "Retuerce la piel de naranja sobre el vaso para rociar sus aceites sobre la bebida y después échala dentro."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "London dry"
+            },
+            {
+              "position": 4,
+              "preparation": "una tira ancha de piel, para decorar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "gambas-al-ajillo",
+      "name": "Gambas al ajillo",
+      "native_names": [
+        "gambas al ajillo (Spanish)"
+      ],
+      "cuisine_id": "spanish",
+      "summary": "Spanish garlic prawns: briefly brined prawns cooked in olive oil with sliced garlic, dried chillies and paprika, splashed with sherry and finished with lemon and parsley.",
+      "origin": {
+        "place": "Madrid, Spain",
+        "year": 1500,
+        "year_precision": "century",
+        "note": "Wikipedia's article on the al ajillo style says gambas al ajillo originated in Madrid in the 16th century, that the garlic-and-oil style comes from Spain with Moorish influence, and that it is one of the most popular tapas in Spain.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 170,
+        "portion_note": "a small earthenware dish as a tapa, with crusty bread",
+        "prep_minutes": 25,
+        "cook_minutes": 10,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "starter",
+        "snack"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "dinner-party"
+      ],
+      "diets": [
+        "pescatarian",
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "brine",
+        "sauté"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "prawn",
+          "unit": "g",
+          "quantity": 450,
+          "preparation": "large, peeled and deveined"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "ml",
+          "quantity": 180,
+          "preparation": "extra virgin"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 8,
+          "preparation": "thinly sliced"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "chile-de-arbol",
+          "unit": "piece",
+          "quantity": 2,
+          "preparation": "broken in half; 3 for more heat"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "sweet-paprika",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "dry-sherry",
+          "unit": "ml",
+          "quantity": 30
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "white-wine",
+          "unit": "ml",
+          "quantity": 30,
+          "preparation": "dry"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "lemon",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "zest only"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "lemon",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "juice"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "parsley",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "chopped"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "salt",
+          "unit": "to_taste"
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "baking-soda",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "for the brine"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "salt",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "kosher",
+          "group": "for the brine"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Dissolve the baking soda and the tablespoon of salt in a bowl of cold water, add the prawns and leave for 20 minutes, then drain and pat dry.",
+          "minutes": 20
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Warm the olive oil with the garlic and chillies over low heat until the garlic turns pale gold, about 3 minutes, without letting it brown. Stir in the paprika.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Turn the heat up to medium, add the prawns and cook until opaque, 2 to 3 minutes on each side.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Pour in the sherry and wine and let them bubble for about a minute, until most of the alcohol has cooked off.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Off the heat, stir in the lemon zest, lemon juice and parsley, season with salt and serve at once with crusty bread."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Leave out the sherry and wine and add a little more lemon juice at the end."
+        },
+        {
+          "note_key": {
+            "diet_id": "shellfish_free"
+          },
+          "note": "Cook thick slices of mushroom or chunks of firm white fish the same way; fish suits a pescatarian table."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "albarino"
+          },
+          "basis": "complement",
+          "rationale": "Crisp, saline Galician white that matches garlic, lemon and seafood."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "fino-sherry"
+          },
+          "basis": "regional",
+          "rationale": "Bone-dry Andalusian sherry, as in the pan, with the tapa itself."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Gambas_al_ajillo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg",
+          "author": "Javier Lastras",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+          "caption": "Gambas al ajillo in an earthenware dish."
+        }
+      ],
+      "sources": [
+        "wikipedia-al-ajillo"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Spicy Spanish Garlic Shrimp (Easy Gambas al Ajillo)",
+            "url": "https://cookingwithwineblog.com/spicy-spanish-garlic-shrimp-easy-gambas-al-ajillo/",
+            "published": "2026-10-26",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "1 lb taken as 450 g and 1 oz as 30 ml (6 oz of olive oil as 180 ml); the card allows 2 to 3 chillies."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Gamberi all’aglio (gambas al ajillo)",
+          "summary": "Gamberi all'aglio alla spagnola: gamberi brevemente messi in salamoia e cotti nell'olio d'oliva con aglio a lamelle, peperoncini secchi e paprika, sfumati con sherry e rifiniti con limone e prezzemolo.",
+          "portion_note": "una piccola cocotte di terracotta come tapa, con pane croccante",
+          "steps": [
+            "Sciogliete il bicarbonato e il cucchiaio di sale in una ciotola d'acqua fredda, aggiungete i gamberi e lasciateli 20 minuti, poi scolateli e asciugateli.",
+            "Scaldate l'olio con l'aglio e i peperoncini a fuoco basso finché l'aglio diventa dorato chiaro, circa 3 minuti, senza farlo scurire. Unite la paprika.",
+            "Alzate a fuoco medio, aggiungete i gamberi e cuoceteli finché diventano opachi, 2-3 minuti per lato.",
+            "Versate lo sherry e il vino e lasciateli sobbollire circa un minuto, finché gran parte dell'alcol è evaporata.",
+            "Fuori dal fuoco unite la scorza e il succo di limone e il prezzemolo, salate e servite subito con pane croccante."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "grandi, sgusciati e puliti"
+            },
+            {
+              "position": 2,
+              "preparation": "extravergine"
+            },
+            {
+              "position": 3,
+              "preparation": "a lamelle sottili"
+            },
+            {
+              "position": 4,
+              "preparation": "spezzati a metà; 3 per più piccante"
+            },
+            {
+              "position": 7,
+              "preparation": "secco"
+            },
+            {
+              "position": 8,
+              "preparation": "solo la scorza"
+            },
+            {
+              "position": 9,
+              "preparation": "succo"
+            },
+            {
+              "position": 10,
+              "preparation": "tritato"
+            },
+            {
+              "position": 12,
+              "group": "per la salamoia"
+            },
+            {
+              "position": 13,
+              "preparation": "grosso",
+              "group": "per la salamoia"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Gambas al ajillo",
+          "summary": "Gambas al ajillo: gambas en salmuera unos minutos y hechas en aceite de oliva con ajo laminado, guindillas secas y pimentón, regadas con jerez y terminadas con limón y perejil.",
+          "portion_note": "una cazuelita de barro como tapa, con pan crujiente",
+          "steps": [
+            "Disuelve el bicarbonato y la cucharada de sal en un bol de agua fría, añade las gambas y déjalas 20 minutos; escúrrelas y sécalas.",
+            "Calienta el aceite con el ajo y las guindillas a fuego bajo hasta que el ajo esté dorado claro, unos 3 minutos, sin que se tueste. Añade el pimentón.",
+            "Sube a fuego medio, añade las gambas y cocínalas hasta que estén opacas, de 2 a 3 minutos por cada lado.",
+            "Vierte el jerez y el vino y deja que hiervan un minuto, hasta que se evapore casi todo el alcohol.",
+            "Fuera del fuego, añade la ralladura y el zumo de limón y el perejil, sala y sirve enseguida con pan crujiente."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "grandes, peladas y sin el hilo"
+            },
+            {
+              "position": 2,
+              "preparation": "virgen extra"
+            },
+            {
+              "position": 3,
+              "preparation": "en láminas finas"
+            },
+            {
+              "position": 4,
+              "preparation": "partidos por la mitad; 3 si las quieres más picantes"
+            },
+            {
+              "position": 7,
+              "preparation": "seco"
+            },
+            {
+              "position": 8,
+              "preparation": "solo la ralladura"
+            },
+            {
+              "position": 9,
+              "preparation": "zumo"
+            },
+            {
+              "position": 10,
+              "preparation": "picado"
+            },
+            {
+              "position": 12,
+              "group": "para la salmuera"
+            },
+            {
+              "position": 13,
+              "preparation": "gruesa",
+              "group": "para la salmuera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "cacio-e-pepe",
+      "name": "Cacio e pepe",
+      "native_names": [
+        "cacio e pepe (Italian)"
+      ],
+      "cuisine_id": "italian",
+      "summary": "Roman pasta with pecorino and black pepper: toasted pepper, starchy pasta water and a paste of grated cheese make a creamy sauce with no cream.",
+      "origin": {
+        "place": "Lazio, Italy",
+        "year": 1700,
+        "year_precision": "legend",
+        "note": "Wikipedia calls it typical of Lazio and gives the common story that shepherds of Lazio, Abruzzo, Tuscany and Umbria created it in the 18th or 19th century, adding that black pepper was probably added much later, as it was costly for shepherds. No dated written record is given.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 4,
+        "portion_g": 150,
+        "portion_note": "one shallow bowl, 85 g of dry pasta",
+        "prep_minutes": 5,
+        "cook_minutes": 15,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "boil",
+        "toss"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "spaghetti",
+          "unit": "g",
+          "quantity": 340,
+          "preparation": "or linguine or bucatini"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "pecorino-romano",
+          "unit": "g",
+          "quantity": 150,
+          "preparation": "freshly grated"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "parmigiano-reggiano",
+          "unit": "g",
+          "quantity": 30,
+          "preparation": "freshly grated"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "coarsely ground"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "salt",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "for the pasta water"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Put the grated cheeses and the olive oil in a bowl and set aside."
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Bring about 4 litres of water to the boil with the salt and cook the pasta until it is about three quarters done.",
+          "minutes": 7
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Toast the pepper in a large dry frying pan over medium heat for about 30 seconds. Lower the heat, add about 240 ml of the hot pasta water and move the pasta into the pan to finish cooking until al dente.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Whisk about 80 ml of pasta water into the cheese to make a thick paste, add it to the pan and toss, loosening with more pasta water if needed. Taste for salt.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Serve with more grated cheese and pepper if you like."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use gluten-free spaghetti; its water is less starchy, so add the cheese paste a little at a time."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "frascati"
+          },
+          "basis": "regional",
+          "rationale": "Lazio's own white, light enough for the sharp pecorino."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "vermentino"
+          },
+          "basis": "complement",
+          "rationale": "Crisp, herbal white that cuts through the cheese."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Spaghetti_cacio_e_pepe.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe.jpg",
+          "author": "DC",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+          "caption": "Spaghetti cacio e pepe at a restaurant in Rome."
+        }
+      ],
+      "sources": [
+        "wikipedia-cacio-e-pepe"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Creamy Cacio e Pepe Pasta",
+            "url": "https://cookingwithwineblog.com/creamy-cacio-e-pepe-pasta/",
+            "published": "2023-03-06",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "The card gives the cheeses in grams; 12 oz of pasta taken as 340 g, 4 quarts of water as about 4 litres, 1 cup as 240 ml and 1/3 cup as 80 ml."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Cacio e pepe",
+          "summary": "La pasta romana con pecorino e pepe nero: pepe tostato, acqua di cottura ricca di amido e una crema di formaggio grattugiato fanno un sugo cremoso senza panna.",
+          "portion_note": "un piatto fondo, 85 g di pasta secca",
+          "steps": [
+            "Mettete i formaggi grattugiati e l'olio in una ciotola e teneteli da parte.",
+            "Portate a bollore circa 4 litri d'acqua con il sale e cuocete la pasta per circa tre quarti del tempo.",
+            "Tostate il pepe in una padella grande asciutta a fuoco medio per circa 30 secondi. Abbassate il fuoco, aggiungete circa 240 ml di acqua di cottura calda e trasferite la pasta nella padella per finire la cottura al dente.",
+            "Sbattete circa 80 ml di acqua di cottura con il formaggio fino a ottenere una crema densa, unitela alla pasta e mantecate, allungando con altra acqua se serve. Assaggiate di sale.",
+            "Servite con altro formaggio grattugiato e pepe, se volete."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o linguine o bucatini"
+            },
+            {
+              "position": 2,
+              "preparation": "grattugiato al momento"
+            },
+            {
+              "position": 3,
+              "preparation": "grattugiato al momento"
+            },
+            {
+              "position": 4,
+              "preparation": "macinato grossolanamente"
+            },
+            {
+              "position": 6,
+              "preparation": "per l'acqua della pasta"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Cacio e pepe",
+          "summary": "La pasta romana de pecorino y pimienta negra: pimienta tostada, agua de cocción con almidón y una pasta de queso rallado forman una salsa cremosa sin nata.",
+          "portion_note": "un plato hondo, 85 g de pasta seca",
+          "steps": [
+            "Pon los quesos rallados y el aceite en un bol y resérvalos.",
+            "Lleva a ebullición unos 4 litros de agua con la sal y cuece la pasta hasta que esté a tres cuartos de su punto.",
+            "Tuesta la pimienta en una sartén grande sin grasa a fuego medio unos 30 segundos. Baja el fuego, añade unos 240 ml del agua caliente de la pasta y pasa la pasta a la sartén para terminarla al dente.",
+            "Bate unos 80 ml de agua de la pasta con el queso hasta formar una pasta espesa, añádela a la sartén y mezcla, aligerando con más agua si hace falta. Prueba de sal.",
+            "Sirve con más queso rallado y pimienta si quieres."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o linguine o bucatini"
+            },
+            {
+              "position": 2,
+              "preparation": "recién rallado"
+            },
+            {
+              "position": 3,
+              "preparation": "recién rallado"
+            },
+            {
+              "position": 4,
+              "preparation": "molida gruesa"
+            },
+            {
+              "position": 6,
+              "preparation": "para el agua de la pasta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "sticky-toffee-pudding",
+      "name": "Sticky toffee pudding",
+      "cuisine_id": "british",
+      "summary": "British date sponge baked in small moulds, soaked in a molasses toffee sauce and warmed through before serving.",
+      "origin": {
+        "place": "England (popularised at Sharrow Bay in the Lake District)",
+        "year": 1970,
+        "year_precision": "decade",
+        "note": "Wikipedia says where in Britain it originates is disputed. Francis Coulson and Robert Lee popularised it at the Sharrow Bay Country House Hotel in the 1970s, but the Gait Inn in Millington, Yorkshire claims it from 1907 and the Udny Arms Hotel in Aberdeenshire from the 1960s.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 12,
+        "portion_g": 130,
+        "portion_note": "one small pudding, muffin sized, with its sauce",
+        "prep_minutes": 30,
+        "cook_minutes": 20,
+        "rest_minutes": 120,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "dessert"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "occasions": [
+        "christmas",
+        "sunday-lunch"
+      ],
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free",
+        "alcohol_free"
+      ],
+      "techniques": [
+        "bake"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "date",
+          "unit": "g",
+          "quantity": 225,
+          "preparation": "Medjool, pitted"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "water",
+          "unit": "ml",
+          "quantity": 175,
+          "preparation": "boiling"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "vanilla-extract",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "flour",
+          "unit": "g",
+          "quantity": 175,
+          "preparation": "plain (all-purpose)"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "baking-powder",
+          "unit": "tsp",
+          "quantity": 1.5
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 0.25
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "baking-soda",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "egg",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 85,
+          "preparation": "salted, softened, plus extra for the moulds"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "demerara-sugar",
+          "unit": "g",
+          "quantity": 140,
+          "preparation": "or light brown sugar"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "molasses",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "milk",
+          "unit": "ml",
+          "quantity": 100
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "brown-sugar",
+          "unit": "g",
+          "quantity": 175,
+          "group": "for the toffee sauce"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "butter",
+          "unit": "g",
+          "quantity": 50,
+          "preparation": "salted, in pieces",
+          "group": "for the toffee sauce"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "cream",
+          "unit": "ml",
+          "quantity": 225,
+          "group": "for the toffee sauce"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "molasses",
+          "unit": "tbsp",
+          "quantity": 1,
+          "group": "for the toffee sauce"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Pour the boiling water over the dates and leave to soak for about 30 minutes, then add the vanilla and blend to a purée, or mash with a fork.",
+          "minutes": 30
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Heat the oven to 180 °C. Butter 6 small bundt moulds (10 cm across) or a 12-hole muffin tin and stand them on a baking sheet."
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Whisk the flour, baking powder, salt and baking soda together."
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Beat the butter and sugar until creamy, beat in the eggs one at a time, then the molasses.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Fold in the flour in three parts and the milk in two, mixing gently, then stir in the date purée."
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Fill the moulds about three quarters full and bake for 20 to 25 minutes, until firm and a skewer comes out clean. Leave in the moulds for 5 to 10 minutes.",
+          "minutes": 22
+        },
+        {
+          "step_key": {
+            "step": 7
+          },
+          "instruction": "For the sauce, bring the sugar, butter and half the cream to the boil, stirring until the sugar dissolves. Add the molasses and simmer for 2 to 3 minutes until toffee coloured, then take off the heat and stir in the rest of the cream.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 8
+          },
+          "instruction": "Turn the puddings out. Pour half the sauce into an ovenproof dish, set the puddings in it and pour over the rest. Cover loosely with foil and leave to soak for a few hours, or up to two days."
+        },
+        {
+          "step_key": {
+            "step": 9
+          },
+          "instruction": "To serve, warm them covered at 180 °C for 10 to 15 minutes, until the sauce bubbles.",
+          "minutes": 12
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use a gluten-free plain flour blend; the dates keep the sponge moist."
+        },
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Use a plant butter and plant milk in the sponge, and coconut cream with plant butter in the sauce."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "tawny-port"
+          },
+          "basis": "complement",
+          "rationale": "Nutty, caramel notes that echo the toffee and dates."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "sauternes"
+          },
+          "basis": "complement",
+          "rationale": "Sweet enough for the sauce, with acidity to lift it."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Strong black tea"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/StickyToffeePudding.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:StickyToffeePudding.jpg",
+          "author": "Chalk and Cheese",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+          "caption": "Sticky toffee pudding with toffee sauce and cream."
+        }
+      ],
+      "sources": [
+        "wikipedia-sticky-toffee-pudding"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Sticky Toffee Pudding",
+            "url": "https://cookingwithwineblog.com/sticky-toffee-pudding/",
+            "published": "2021-12-30",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "Where the card gives grams or millilitres beside cups and ounces, those are used; 350 °F taken as 180 °C. The card makes 6 small bundt cakes or 12 cupcake-sized cakes and counts 12 servings."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Sticky toffee pudding",
+          "summary": "Il dolce britannico di pan di spagna ai datteri cotto in stampini, imbevuto di una salsa toffee alla melassa e scaldato prima di servire.",
+          "portion_note": "un piccolo pudding, grande come un muffin, con la sua salsa",
+          "steps": [
+            "Versate l'acqua bollente sui datteri e lasciateli in ammollo circa 30 minuti, poi unite la vaniglia e frullate in purea, o schiacciate con una forchetta.",
+            "Scaldate il forno a 180 °C. Imburrate 6 stampini da bundt piccoli (10 cm di diametro) o uno stampo da 12 muffin e sistemateli su una teglia.",
+            "Mescolate con la frusta farina, lievito, sale e bicarbonato.",
+            "Montate il burro con lo zucchero finché è cremoso, incorporate le uova una alla volta, poi la melassa.",
+            "Incorporate la farina in tre volte e il latte in due, mescolando piano, poi unite la purea di datteri.",
+            "Riempite gli stampini per circa tre quarti e cuocete 20-25 minuti, finché sono sodi e uno stecchino esce pulito. Lasciateli negli stampini 5-10 minuti.",
+            "Per la salsa, portate a bollore lo zucchero, il burro e metà della panna mescolando finché lo zucchero si scioglie. Unite la melassa e cuocete 2-3 minuti finché prende il colore del toffee, poi togliete dal fuoco e aggiungete il resto della panna.",
+            "Sformate i pudding. Versate metà della salsa in una pirofila, adagiatevi i pudding e versate sopra il resto. Coprite senza stringere con alluminio e lasciate imbevere qualche ora, o fino a due giorni.",
+            "Per servire, scaldateli coperti a 180 °C per 10-15 minuti, finché la salsa sobbolle."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "Medjool, snocciolati"
+            },
+            {
+              "position": 2,
+              "preparation": "bollente"
+            },
+            {
+              "position": 4,
+              "preparation": "00"
+            },
+            {
+              "position": 9,
+              "preparation": "salato, morbido, più altro per gli stampini"
+            },
+            {
+              "position": 10,
+              "preparation": "o zucchero di canna chiaro"
+            },
+            {
+              "position": 13,
+              "group": "per la salsa toffee"
+            },
+            {
+              "position": 14,
+              "preparation": "salato, a pezzetti",
+              "group": "per la salsa toffee"
+            },
+            {
+              "position": 15,
+              "group": "per la salsa toffee"
+            },
+            {
+              "position": 16,
+              "group": "per la salsa toffee"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Sticky toffee pudding",
+          "summary": "El bizcocho británico de dátiles horneado en moldes pequeños, empapado en una salsa toffee de melaza y calentado antes de servir.",
+          "portion_note": "un pudin pequeño, del tamaño de una magdalena, con su salsa",
+          "steps": [
+            "Vierte el agua hirviendo sobre los dátiles y déjalos en remojo unos 30 minutos; añade la vainilla y tritúralos en puré, o aplástalos con un tenedor.",
+            "Calienta el horno a 180 °C. Unta con mantequilla 6 moldes pequeños de bundt (10 cm de diámetro) o un molde de 12 magdalenas y ponlos sobre una bandeja.",
+            "Mezcla con varillas la harina, la levadura, la sal y el bicarbonato.",
+            "Bate la mantequilla con el azúcar hasta que esté cremosa, añade los huevos de uno en uno y después la melaza.",
+            "Incorpora la harina en tres veces y la leche en dos, mezclando con suavidad, y añade el puré de dátiles.",
+            "Llena los moldes hasta tres cuartos y hornea de 20 a 25 minutos, hasta que estén firmes y un palillo salga limpio. Déjalos en los moldes de 5 a 10 minutos.",
+            "Para la salsa, lleva a ebullición el azúcar, la mantequilla y la mitad de la nata, removiendo hasta que el azúcar se disuelva. Añade la melaza y cuece de 2 a 3 minutos hasta que tome color de toffee; retira del fuego y añade el resto de la nata.",
+            "Desmolda los pudines. Vierte la mitad de la salsa en una fuente apta para horno, pon encima los pudines y cúbrelos con el resto. Tapa sin apretar con papel de aluminio y deja que se empapen unas horas, o hasta dos días.",
+            "Para servir, caliéntalos tapados a 180 °C de 10 a 15 minutos, hasta que la salsa burbujee."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "Medjool, sin hueso"
+            },
+            {
+              "position": 2,
+              "preparation": "hirviendo"
+            },
+            {
+              "position": 4,
+              "preparation": "común"
+            },
+            {
+              "position": 9,
+              "preparation": "con sal, blanda, y algo más para los moldes"
+            },
+            {
+              "position": 10,
+              "preparation": "o azúcar moreno claro"
+            },
+            {
+              "position": 13,
+              "group": "para la salsa toffee"
+            },
+            {
+              "position": 14,
+              "preparation": "con sal, en trozos",
+              "group": "para la salsa toffee"
+            },
+            {
+              "position": 15,
+              "group": "para la salsa toffee"
+            },
+            {
+              "position": 16,
+              "group": "para la salsa toffee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "beef-ragu-with-red-wine",
+      "name": "Beef ragù braised in red wine",
+      "cuisine_id": "italian",
+      "summary": "Cubes of beef chuck and pancetta browned with onion, carrot, celery and fennel, then braised for three hours with Chianti, stock, tomato and herbs.",
+      "origin": {
+        "place": "Emilia-Romagna, Italy",
+        "year": 1700,
+        "year_precision": "century",
+        "note": "Wikipedia says the word comes from the French ragoût and reached Emilia-Romagna in the late 18th century, perhaps after Napoleon's invasion of 1796. The first recorded ragù served as a pasta sauce, 'ragù per i maccheroni', was written by Alberto Alvisi, cook to the Cardinal of Imola, and ragù recipes appear often in the region's cookbooks after the early 1830s.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "first_record": "alvisi-ragu-per-i-maccheroni",
+      "serving": {
+        "servings": 6,
+        "portion_g": 400,
+        "portion_note": "a generous ladle over pasta or soft polenta",
+        "prep_minutes": 30,
+        "cook_minutes": 210,
+        "rest_minutes": 20,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main",
+        "sauce"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "occasions": [
+        "sunday-lunch"
+      ],
+      "diets": [
+        "gluten_free",
+        "dairy_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free"
+      ],
+      "techniques": [
+        "brown",
+        "braise"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "beef-chuck",
+          "unit": "g",
+          "quantity": 900,
+          "preparation": "or sirloin or shoulder, in 1 cm cubes"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "fennel-seed",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "pancetta",
+          "unit": "g",
+          "quantity": 60,
+          "preparation": "finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 1,
+          "preparation": "medium, finely diced"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "carrot",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "small, finely diced"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "celery",
+          "unit": "piece",
+          "quantity": 6,
+          "preparation": "medium stalks, finely diced"
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "fennel",
+          "unit": "piece",
+          "quantity": 0.5,
+          "preparation": "finely diced"
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "red-wine",
+          "unit": "ml",
+          "quantity": 375,
+          "preparation": "dry, such as Chianti Classico"
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "beef-stock",
+          "unit": "ml",
+          "quantity": 480,
+          "preparation": "unsalted"
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "bay-leaf",
+          "unit": "piece",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "passata",
+          "unit": "g",
+          "quantity": 680
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "salt",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "kosher"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tsp",
+          "quantity": 2,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "oregano",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "fresh leaves, chopped"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "basil",
+          "unit": "tbsp",
+          "quantity": 8,
+          "preparation": "fresh leaves, chopped"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "sugar",
+          "unit": "tsp",
+          "quantity": 1,
+          "optional": true
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "balsamic-vinegar",
+          "unit": "tsp",
+          "quantity": 2
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Heat the oven to 160 °C. Spread the beef on a rack over a tray and leave it uncovered in the fridge for at least 30 minutes to dry.",
+          "minutes": 30
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Toast the fennel seeds in a dry pan over medium heat for 30 to 60 seconds, until fragrant, and set aside.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Heat the oil in a large casserole over medium heat, add the pancetta and let it give up some fat, about a minute, then brown the beef in two batches and set aside.",
+          "minutes": 12
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "In the same pot, cook the onion, carrot, celery and fennel for 4 to 5 minutes until lightly coloured, adding a little oil if needed.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Pour in a splash of the wine and scrape up the browned bits, then add the rest of the wine, the beef and pancetta, the fennel seeds, stock, bay leaves, passata, salt, pepper, oregano and basil."
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Bring to a gentle boil, stir, cover and braise in the oven for 3 hours. Check after one and two hours and add a little stock or water if it is drying out.",
+          "minutes": 180
+        },
+        {
+          "step_key": {
+            "step": 7
+          },
+          "instruction": "Stir in the balsamic vinegar and taste: add the sugar only if the sauce is too sharp, and salt if needed. Rest covered for at least 20 minutes and serve over pasta or polenta."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Replace the wine with more stock and add a little extra balsamic vinegar at the end."
+        },
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Leave out the pancetta and brown the beef in a little more olive oil."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "chianti-classico"
+          },
+          "basis": "regional",
+          "rationale": "The Sangiovese red the ragù is cooked with, with the acidity for tomato."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "zinfandel"
+          },
+          "basis": "complement",
+          "rationale": "Ripe, full red that stands up to a long-braised beef sauce."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pappardelle_with_beef_cheek_ragu_at_Osteria_Epoca_Restaurant%2C_Yeronga%2C_Queensland%2C_2022.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Pappardelle_with_beef_cheek_ragu_at_Osteria_Epoca_Restaurant,_Yeronga,_Queensland,_2022.jpg",
+          "author": "Kgbo",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+          "caption": "Pappardelle with a slow-cooked beef ragù."
+        }
+      ],
+      "sources": [
+        "wikipedia-ragu",
+        "alvisi-ragu-per-i-maccheroni"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Slow Braised Beef Ragù with Red Wine (Italian Comfort Food)",
+            "url": "https://cookingwithwineblog.com/red-wine-slow-braised-italian-beef-ragu/",
+            "published": "2023-10-24",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "2 lb taken as 900 g, 2 oz of pancetta as 60 g, half a bottle of wine as 375 ml, 16 oz of stock as 480 ml, 24 oz of tomato purée as 680 g of passata, ½ cup of basil as 8 tablespoons, ½ inch as 1 cm and 315 °F as 160 °C."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Ragù di manzo brasato al vino rosso",
+          "summary": "Cubetti di spalla di manzo e pancetta rosolati con cipolla, carota, sedano e finocchio, poi brasati per tre ore con Chianti, brodo, pomodoro ed erbe.",
+          "portion_note": "un mestolo abbondante su pasta o polenta morbida",
+          "steps": [
+            "Scaldate il forno a 160 °C. Stendete la carne su una griglia sopra una teglia e lasciatela scoperta in frigorifero almeno 30 minuti ad asciugare.",
+            "Tostate i semi di finocchio in una padella asciutta a fuoco medio per 30-60 secondi, finché profumano, e teneteli da parte.",
+            "Scaldate l'olio in una casseruola grande a fuoco medio, aggiungete la pancetta e lasciatele sciogliere un po' di grasso, circa un minuto, poi rosolate la carne in due volte e mettetela da parte.",
+            "Nella stessa pentola cuocete cipolla, carota, sedano e finocchio per 4-5 minuti finché prendono un po' di colore, aggiungendo poco olio se serve.",
+            "Versate un goccio di vino e staccate il fondo, poi aggiungete il resto del vino, la carne e la pancetta, i semi di finocchio, il brodo, l'alloro, la passata, sale, pepe, origano e basilico.",
+            "Portate a un leggero bollore, mescolate, coprite e brasate in forno per 3 ore. Controllate dopo una e due ore e aggiungete poco brodo o acqua se si asciuga.",
+            "Unite l'aceto balsamico e assaggiate: aggiungete lo zucchero solo se il sugo è troppo acido, e sale se serve. Lasciate riposare coperto almeno 20 minuti e servite su pasta o polenta."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o lombata o spalla, a cubetti di 1 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "tritata finemente"
+            },
+            {
+              "position": 5,
+              "preparation": "media, a dadini fini"
+            },
+            {
+              "position": 6,
+              "preparation": "piccole, a dadini fini"
+            },
+            {
+              "position": 7,
+              "preparation": "coste medie, a dadini fini"
+            },
+            {
+              "position": 8,
+              "preparation": "a dadini fini"
+            },
+            {
+              "position": 9,
+              "preparation": "secco, per esempio Chianti Classico"
+            },
+            {
+              "position": 10,
+              "preparation": "non salato"
+            },
+            {
+              "position": 13,
+              "preparation": "grosso"
+            },
+            {
+              "position": 14,
+              "preparation": "macinato"
+            },
+            {
+              "position": 15,
+              "preparation": "foglie fresche, tritate"
+            },
+            {
+              "position": 16,
+              "preparation": "foglie fresche, tritate"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Ragú de ternera estofado al vino tinto",
+          "summary": "Dados de aguja de ternera y panceta dorados con cebolla, zanahoria, apio e hinojo y estofados tres horas con Chianti, caldo, tomate y hierbas.",
+          "portion_note": "un cucharón generoso sobre pasta o polenta blanda",
+          "steps": [
+            "Calienta el horno a 160 °C. Extiende la carne sobre una rejilla encima de una bandeja y déjala destapada en la nevera al menos 30 minutos para que se seque.",
+            "Tuesta las semillas de hinojo en una sartén sin grasa a fuego medio de 30 a 60 segundos, hasta que huelan, y resérvalas.",
+            "Calienta el aceite en una cazuela grande a fuego medio, añade la panceta y deja que suelte algo de grasa, un minuto, y después dora la carne en dos tandas y resérvala.",
+            "En la misma cazuela, cocina la cebolla, la zanahoria, el apio y el hinojo de 4 a 5 minutos hasta que tomen algo de color, con un poco más de aceite si hace falta.",
+            "Echa un chorrito de vino y despega el fondo; añade el resto del vino, la carne y la panceta, las semillas de hinojo, el caldo, el laurel, el tomate, la sal, la pimienta, el orégano y la albahaca.",
+            "Lleva a un hervor suave, remueve, tapa y estofa en el horno 3 horas. Revisa a la hora y a las dos horas y añade algo de caldo o agua si se seca.",
+            "Añade el vinagre balsámico y prueba: pon el azúcar solo si la salsa está demasiado ácida, y sal si hace falta. Deja reposar tapado al menos 20 minutos y sirve sobre pasta o polenta."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o lomo o paleta, en dados de 1 cm"
+            },
+            {
+              "position": 4,
+              "preparation": "picada fina"
+            },
+            {
+              "position": 5,
+              "preparation": "mediana, en dados finos"
+            },
+            {
+              "position": 6,
+              "preparation": "pequeñas, en dados finos"
+            },
+            {
+              "position": 7,
+              "preparation": "ramas medianas, en dados finos"
+            },
+            {
+              "position": 8,
+              "preparation": "en dados finos"
+            },
+            {
+              "position": 9,
+              "preparation": "seco, por ejemplo Chianti Classico"
+            },
+            {
+              "position": 10,
+              "preparation": "sin sal"
+            },
+            {
+              "position": 13,
+              "preparation": "gruesa"
+            },
+            {
+              "position": 14,
+              "preparation": "molida"
+            },
+            {
+              "position": 15,
+              "preparation": "hojas frescas, picadas"
+            },
+            {
+              "position": 16,
+              "preparation": "hojas frescas, picadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "chicken-au-poivre",
+      "name": "Chicken au poivre with brandy and peppercorn cream",
+      "cuisine_id": "french",
+      "summary": "Chicken thighs crusted with crushed white and black pepper, seared in ghee and served in a brandy, crème fraîche and green peppercorn sauce.",
+      "origin": {
+        "place": "France",
+        "year_precision": "unknown",
+        "note": "Wikipedia gives France as the home of steak au poivre, the beef dish this follows, without a date. Cooking With Wine Blog says steak au poivre appeared in French bistros in the early 1900s and that chicken versions came later as a cheaper weeknight adaptation; no other source was read for that.",
+        "disputed": false,
+        "historic_reconstruction": false
+      },
+      "serving": {
+        "servings": 2,
+        "portion_g": 350,
+        "portion_note": "two thighs with plenty of sauce",
+        "prep_minutes": 15,
+        "cook_minutes": 20,
+        "difficulty": "medium"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner"
+      ],
+      "diets": [
+        "gluten_free",
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free",
+        "pork_free"
+      ],
+      "techniques": [
+        "sear",
+        "flambé",
+        "reduce"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "chicken-thigh",
+          "unit": "piece",
+          "quantity": 4,
+          "preparation": "boneless and skinless; 4 to 6"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "kosher"
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "white-pepper",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "peppercorns, coarsely crushed"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tbsp",
+          "quantity": 1,
+          "preparation": "peppercorns, coarsely crushed"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "ghee",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "or clarified butter"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "shallot",
+          "unit": "piece",
+          "quantity": 0.5,
+          "preparation": "small, finely chopped"
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "brandy",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "creme-fraiche",
+          "unit": "ml",
+          "quantity": 120
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "chicken-stock",
+          "unit": "ml",
+          "quantity": 120
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "cream",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "dijon-mustard",
+          "unit": "tsp",
+          "quantity": 0.5
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "thyme",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "fresh, chopped"
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "green-pepper",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "ground"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "parsley",
+          "unit": "to_taste",
+          "preparation": "finely chopped, to garnish"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Pat the thighs dry and, if they are uneven, flatten them to about 2 cm. Salt both sides and press the crushed white and black pepper into them."
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Heat the ghee in a large frying pan over medium heat and cook the chicken for 6 to 7 minutes on each side, until browned and 82 °C in the thickest part. Move to a plate and cover with foil.",
+          "minutes": 14
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "Spoon off the extra fat, leaving the browned bits, and soften the shallot for about 2 minutes without colouring it.",
+          "minutes": 2
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Turn off the heat and let the pan cool for a minute, then add the brandy. Either light it carefully with a long lighter and let the flames die down, 10 to 20 seconds, or simmer it for a few minutes to cook off the alcohol.",
+          "minutes": 3
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Over medium-low heat, stir in the crème fraîche, stock, cream, mustard, thyme and green pepper, scraping up the browned bits, and simmer gently for about 10 minutes until the sauce coats a spoon.",
+          "minutes": 10
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Season to taste, return the chicken to the pan to coat it in the sauce and scatter with parsley."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Leave out the brandy and loosen the pan with an extra splash of stock."
+        },
+        {
+          "note_key": {
+            "diet_id": "dairy_free"
+          },
+          "note": "Sear in olive oil and make the sauce with stock and an unsweetened plant cream."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "red-burgundy"
+          },
+          "basis": "complement",
+          "rationale": "Light, earthy Pinot Noir that meets the pepper without fighting the cream."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "chablis"
+          },
+          "basis": "complement",
+          "rationale": "Fresh Chardonnay with the acidity for a cream sauce."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Steak_au_poivre.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Steak_au_poivre.jpg",
+          "author": "Tim Pierce",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+          "caption": "Steak au poivre with peppercorn sauce, the beef dish this chicken version follows."
+        }
+      ],
+      "sources": [
+        "wikipedia-steak-au-poivre",
+        "cwwb-chicken-au-poivre"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Weeknight Chicken au Poivre in Brandy Peppercorn Cream Sauce",
+            "url": "https://cookingwithwineblog.com/weeknight-chicken-au-poivre-in-brandy-peppercorn-cream-sauce/",
+            "published": "2026-04-08",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "½ cup taken as 120 ml, ¾ inch as 2 cm and 180 °F as 82 °C; the card allows 4 to 6 thighs and 4 are listed."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Pollo al pepe con brandy e crema al pepe verde",
+          "summary": "Sovracosce di pollo in crosta di pepe bianco e nero schiacciato, rosolate nel ghee e servite in una salsa di brandy, crème fraîche e pepe verde.",
+          "portion_note": "due sovracosce con abbondante salsa",
+          "steps": [
+            "Asciugate le sovracosce e, se sono irregolari, appiattitele a circa 2 cm. Salatele da entrambi i lati e premeteci sopra il pepe bianco e nero schiacciato.",
+            "Scaldate il ghee in una padella grande a fuoco medio e cuocete il pollo 6-7 minuti per lato, finché è dorato e arriva a 82 °C nel punto più spesso. Mettetelo in un piatto e copritelo con alluminio.",
+            "Togliete il grasso in eccesso lasciando il fondo e fate appassire lo scalogno per circa 2 minuti senza colorirlo.",
+            "Spegnete il fuoco e lasciate raffreddare la padella un minuto, poi aggiungete il brandy. Accendetelo con cautela con un accendino lungo e lasciate spegnere le fiamme, 10-20 secondi, oppure fatelo sobbollire qualche minuto perché evapori l'alcol.",
+            "A fuoco medio-basso unite crème fraîche, brodo, panna, senape, timo e pepe verde, staccando il fondo, e cuocete piano circa 10 minuti finché la salsa vela il cucchiaio.",
+            "Regolate di sale, rimettete il pollo nella padella per avvolgerlo nella salsa e cospargete di prezzemolo."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "disossate e senza pelle; da 4 a 6"
+            },
+            {
+              "position": 2,
+              "preparation": "grosso"
+            },
+            {
+              "position": 3,
+              "preparation": "in grani, schiacciato grossolanamente"
+            },
+            {
+              "position": 4,
+              "preparation": "in grani, schiacciato grossolanamente"
+            },
+            {
+              "position": 5,
+              "preparation": "o burro chiarificato"
+            },
+            {
+              "position": 6,
+              "preparation": "piccolo, tritato finemente"
+            },
+            {
+              "position": 12,
+              "preparation": "fresco, tritato"
+            },
+            {
+              "position": 13,
+              "preparation": "macinato"
+            },
+            {
+              "position": 14,
+              "preparation": "tritato finemente, per guarnire"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Pollo a la pimienta con brandy y crema de pimienta verde",
+          "summary": "Contramuslos de pollo rebozados en pimienta blanca y negra machacada, dorados en ghee y servidos con una salsa de brandy, crème fraîche y pimienta verde.",
+          "portion_note": "dos contramuslos con abundante salsa",
+          "steps": [
+            "Seca los contramuslos y, si son irregulares, aplánalos a unos 2 cm. Sálalos por ambos lados y presiona encima la pimienta blanca y negra machacada.",
+            "Calienta el ghee en una sartén grande a fuego medio y cocina el pollo de 6 a 7 minutos por cada lado, hasta que esté dorado y a 82 °C en la parte más gruesa. Pásalo a un plato y tápalo con papel de aluminio.",
+            "Retira el exceso de grasa dejando el fondo y rehoga la chalota unos 2 minutos sin que tome color.",
+            "Apaga el fuego y deja que la sartén se enfríe un minuto; añade el brandy. Flambéalo con cuidado con un mechero largo y deja que se apaguen las llamas, de 10 a 20 segundos, o cuécelo unos minutos para que se evapore el alcohol.",
+            "A fuego medio-bajo, añade la crème fraîche, el caldo, la nata, la mostaza, el tomillo y la pimienta verde, despegando el fondo, y cuece suave unos 10 minutos hasta que la salsa napé la cuchara.",
+            "Rectifica de sal, vuelve a poner el pollo en la sartén para que se cubra de salsa y espolvorea el perejil."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "deshuesados y sin piel; de 4 a 6"
+            },
+            {
+              "position": 2,
+              "preparation": "gruesa"
+            },
+            {
+              "position": 3,
+              "preparation": "en grano, machacada gruesa"
+            },
+            {
+              "position": 4,
+              "preparation": "en grano, machacada gruesa"
+            },
+            {
+              "position": 5,
+              "preparation": "o mantequilla clarificada"
+            },
+            {
+              "position": 6,
+              "preparation": "pequeña, picada fina"
+            },
+            {
+              "position": 12,
+              "preparation": "fresco, picado"
+            },
+            {
+              "position": 13,
+              "preparation": "molida"
+            },
+            {
+              "position": 14,
+              "preparation": "picado fino, para decorar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "spicy-penne-alla-vodka-with-chicken",
+      "name": "Spicy penne alla vodka with chicken",
+      "cuisine_id": "italian",
+      "summary": "Penne in a creamy tomato and vodka sauce sharpened with Calabrian chilli and mascarpone, with spiced chicken tenders, in the style of a New York restaurant.",
+      "origin": {
+        "place": "Italy or New York City (disputed)",
+        "year": 1974,
+        "year_precision": "exact",
+        "note": "Wikipedia calls its origins unclear. The first attested recipe is 'pasta all'infuriata' in Ugo Tognazzi's 1974 book L'Abbuffone; other claims credit the Dante restaurant in Bologna, a Roman chef working for a vodka company in the 1980s, and Luigi Franzese of Orsini's in New York in the 1970s. The dish was popular in America by the early 1980s.",
+        "disputed": true,
+        "historic_reconstruction": false
+      },
+      "first_record": "tognazzi-labbuffone",
+      "serving": {
+        "servings": 4,
+        "portion_g": 330,
+        "portion_note": "one deep bowl, 85 g of dry pasta",
+        "prep_minutes": 15,
+        "cook_minutes": 20,
+        "difficulty": "easy"
+      },
+      "courses": [
+        "main"
+      ],
+      "seasons": [
+        "year_round"
+      ],
+      "occasions": [
+        "weeknight-dinner",
+        "dinner-party"
+      ],
+      "diets": [
+        "egg_free",
+        "nut_free",
+        "shellfish_free",
+        "sesame_free",
+        "soy_free"
+      ],
+      "techniques": [
+        "sauté",
+        "reduce",
+        "toss"
+      ],
+      "ingredients": [
+        {
+          "line_key": {
+            "position": 1
+          },
+          "ingredient_id": "penne",
+          "unit": "g",
+          "quantity": 340,
+          "preparation": "or rigatoni"
+        },
+        {
+          "line_key": {
+            "position": 2
+          },
+          "ingredient_id": "olive-oil",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 3
+          },
+          "ingredient_id": "onion",
+          "unit": "piece",
+          "quantity": 0.5,
+          "preparation": "small, finely diced"
+        },
+        {
+          "line_key": {
+            "position": 4
+          },
+          "ingredient_id": "prosciutto",
+          "unit": "piece",
+          "quantity": 3,
+          "preparation": "slices, chopped"
+        },
+        {
+          "line_key": {
+            "position": 5
+          },
+          "ingredient_id": "garlic",
+          "unit": "clove",
+          "quantity": 1,
+          "preparation": "minced"
+        },
+        {
+          "line_key": {
+            "position": 6
+          },
+          "ingredient_id": "tomato-paste",
+          "unit": "tbsp",
+          "quantity": 3
+        },
+        {
+          "line_key": {
+            "position": 7
+          },
+          "ingredient_id": "vodka",
+          "unit": "ml",
+          "quantity": 60
+        },
+        {
+          "line_key": {
+            "position": 8
+          },
+          "ingredient_id": "passata",
+          "unit": "ml",
+          "quantity": 120
+        },
+        {
+          "line_key": {
+            "position": 9
+          },
+          "ingredient_id": "cream",
+          "unit": "ml",
+          "quantity": 240
+        },
+        {
+          "line_key": {
+            "position": 10
+          },
+          "ingredient_id": "mascarpone",
+          "unit": "tbsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 11
+          },
+          "ingredient_id": "chili-flake",
+          "unit": "tsp",
+          "quantity": 1
+        },
+        {
+          "line_key": {
+            "position": 12
+          },
+          "ingredient_id": "calabrian-chili-paste",
+          "unit": "tbsp",
+          "quantity": 2
+        },
+        {
+          "line_key": {
+            "position": 13
+          },
+          "ingredient_id": "basil",
+          "unit": "to_taste",
+          "preparation": "to garnish"
+        },
+        {
+          "line_key": {
+            "position": 14
+          },
+          "ingredient_id": "parmigiano-reggiano",
+          "unit": "to_taste",
+          "preparation": "grated, to garnish"
+        },
+        {
+          "line_key": {
+            "position": 15
+          },
+          "ingredient_id": "chicken-breast",
+          "unit": "piece",
+          "quantity": 8,
+          "preparation": "tenders (the inner fillets)",
+          "group": "for the chicken"
+        },
+        {
+          "line_key": {
+            "position": 16
+          },
+          "ingredient_id": "salt",
+          "unit": "tsp",
+          "quantity": 1,
+          "preparation": "kosher",
+          "group": "for the chicken"
+        },
+        {
+          "line_key": {
+            "position": 17
+          },
+          "ingredient_id": "black-pepper",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "for the chicken"
+        },
+        {
+          "line_key": {
+            "position": 18
+          },
+          "ingredient_id": "smoked-paprika",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "for the chicken"
+        },
+        {
+          "line_key": {
+            "position": 19
+          },
+          "ingredient_id": "cayenne",
+          "unit": "tsp",
+          "quantity": 0.5,
+          "group": "for the chicken"
+        },
+        {
+          "line_key": {
+            "position": 20
+          },
+          "ingredient_id": "butter",
+          "unit": "tbsp",
+          "quantity": 2,
+          "preparation": "unsalted",
+          "group": "for the chicken"
+        }
+      ],
+      "steps": [
+        {
+          "step_key": {
+            "step": 1
+          },
+          "instruction": "Season the chicken with the salt, pepper, smoked paprika and cayenne and cook it in the melted butter over medium heat for 3 to 4 minutes on each side, until golden and 74 °C inside. Rest it, cut it into bite-sized pieces and wipe out the pan.",
+          "minutes": 8
+        },
+        {
+          "step_key": {
+            "step": 2
+          },
+          "instruction": "Cook the pasta in plenty of boiling water salted with about 2 tablespoons of salt to 6 to 8 litres, as the packet directs, and keep back a cupful of the water.",
+          "minutes": 11
+        },
+        {
+          "step_key": {
+            "step": 3
+          },
+          "instruction": "In the same pan over medium heat, soften the onion in the olive oil for 3 to 4 minutes, add the prosciutto and garlic for 30 seconds, then the tomato paste for another 30 seconds until it starts to darken.",
+          "minutes": 5
+        },
+        {
+          "step_key": {
+            "step": 4
+          },
+          "instruction": "Add the vodka carefully and let it bubble for about 45 seconds, until almost gone.",
+          "minutes": 1
+        },
+        {
+          "step_key": {
+            "step": 5
+          },
+          "instruction": "Stir in the passata and cook over medium-high heat for 4 minutes, then turn down to medium.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 6
+          },
+          "instruction": "Stir in the cream, mascarpone, chilli flakes and Calabrian chilli paste, cook for 4 minutes and add the chicken.",
+          "minutes": 4
+        },
+        {
+          "step_key": {
+            "step": 7
+          },
+          "instruction": "Toss the drained pasta in the sauce, loosening it with some of the pasta water, season and finish with basil and Parmesan."
+        }
+      ],
+      "dietary_notes": [
+        {
+          "note_key": {
+            "diet_id": "alcohol_free"
+          },
+          "note": "Leave out the vodka and add a squeeze of lemon with the passata."
+        },
+        {
+          "note_key": {
+            "diet_id": "pork_free"
+          },
+          "note": "Leave out the prosciutto."
+        },
+        {
+          "note_key": {
+            "diet_id": "gluten_free"
+          },
+          "note": "Use gluten-free penne."
+        }
+      ],
+      "wine_pairings": [
+        {
+          "pairing_key": {
+            "wine_style_id": "chianti-classico"
+          },
+          "basis": "regional",
+          "rationale": "Sangiovese acidity for the tomato and cream."
+        },
+        {
+          "pairing_key": {
+            "wine_style_id": "dry-rose"
+          },
+          "basis": "contrast",
+          "rationale": "Chilled, fruity and dry, a cool foil to the chilli."
+        }
+      ],
+      "alcohol_free_pairings": [
+        "Sparkling water with lemon"
+      ],
+      "images": [
+        {
+          "image_key": {
+            "position": 1
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Penne_alla_Vodka.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Penne_alla_Vodka.jpg",
+          "author": "Joy",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+          "caption": "A plate of penne alla vodka."
+        }
+      ],
+      "sources": [
+        "wikipedia-penne-alla-vodka",
+        "tognazzi-labbuffone"
+      ],
+      "provenance": [
+        {
+          "provenance_key": {
+            "position": 1
+          },
+          "provenance_id": "cooking-with-wine-blog",
+          "page": {
+            "title": "Carbone Style Spicy Vodka Pasta with Chicken",
+            "url": "https://cookingwithwineblog.com/spicy-and-creamy-penne-alla-vodka-with-chicken/",
+            "published": "2025-05-23",
+            "accessed": "2026-12-31"
+          },
+          "relation": "adapted",
+          "note": "12 oz of pasta taken as 340 g, ¼ cup as 60 ml, ½ cup as 120 ml, 1 cup as 240 ml, 6 to 8 quarts of water as 6 to 8 litres and 165 °F as 74 °C."
+        }
+      ],
+      "contributions": [
+        {
+          "contribution_key": {
+            "position": 1
+          },
+          "date": "2026-12-31",
+          "change": "added"
+        }
+      ],
+      "translations": [
+        {
+          "translation_key": {
+            "language": "it"
+          },
+          "name": "Penne alla vodka piccanti con pollo",
+          "summary": "Penne in una crema di pomodoro e vodka ravvivata da peperoncino calabrese e mascarpone, con filetti di pollo speziati, nello stile di un ristorante di New York.",
+          "portion_note": "un piatto fondo, 85 g di pasta secca",
+          "steps": [
+            "Condite il pollo con sale, pepe, paprika affumicata e pepe di Caienna e cuocetelo nel burro fuso a fuoco medio 3-4 minuti per lato, finché è dorato e a 74 °C al cuore. Lasciatelo riposare, tagliatelo a bocconcini e pulite la padella.",
+            "Cuocete la pasta in abbondante acqua bollente salata, circa 2 cucchiai di sale per 6-8 litri, come indicato sulla confezione, e tenete da parte una tazza d'acqua di cottura.",
+            "Nella stessa padella a fuoco medio fate appassire la cipolla nell'olio per 3-4 minuti, aggiungete prosciutto e aglio per 30 secondi, poi il concentrato per altri 30 secondi finché inizia a scurirsi.",
+            "Aggiungete con cautela la vodka e lasciatela sobbollire circa 45 secondi, finché è quasi evaporata.",
+            "Unite la passata e cuocete a fuoco medio-alto per 4 minuti, poi abbassate a medio.",
+            "Aggiungete panna, mascarpone, peperoncino in fiocchi e crema di peperoncino calabrese, cuocete 4 minuti e unite il pollo.",
+            "Saltate la pasta scolata nel sugo, allungando con un po' d'acqua di cottura, regolate di sale e finite con basilico e parmigiano."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o rigatoni"
+            },
+            {
+              "position": 3,
+              "preparation": "piccola, a dadini fini"
+            },
+            {
+              "position": 4,
+              "preparation": "fette, tritate"
+            },
+            {
+              "position": 5,
+              "preparation": "tritato"
+            },
+            {
+              "position": 13,
+              "preparation": "per guarnire"
+            },
+            {
+              "position": 14,
+              "preparation": "grattugiato, per guarnire"
+            },
+            {
+              "position": 15,
+              "preparation": "filetti (la parte interna del petto)",
+              "group": "per il pollo"
+            },
+            {
+              "position": 16,
+              "preparation": "grosso",
+              "group": "per il pollo"
+            },
+            {
+              "position": 17,
+              "group": "per il pollo"
+            },
+            {
+              "position": 18,
+              "group": "per il pollo"
+            },
+            {
+              "position": 19,
+              "group": "per il pollo"
+            },
+            {
+              "position": 20,
+              "preparation": "non salato",
+              "group": "per il pollo"
+            }
+          ]
+        },
+        {
+          "translation_key": {
+            "language": "es"
+          },
+          "name": "Penne alla vodka picantes con pollo",
+          "summary": "Penne en una salsa cremosa de tomate y vodka avivada con guindilla calabresa y mascarpone, con solomillos de pollo especiados, al estilo de un restaurante de Nueva York.",
+          "portion_note": "un plato hondo, 85 g de pasta seca",
+          "steps": [
+            "Sazona el pollo con la sal, la pimienta, el pimentón ahumado y la cayena y cocínalo en la mantequilla derretida a fuego medio de 3 a 4 minutos por cada lado, hasta que esté dorado y a 74 °C por dentro. Déjalo reposar, córtalo en bocados y limpia la sartén.",
+            "Cuece la pasta en abundante agua hirviendo con unas 2 cucharadas de sal por cada 6 a 8 litros, según el paquete, y guarda una taza del agua de cocción.",
+            "En la misma sartén a fuego medio, rehoga la cebolla en el aceite de 3 a 4 minutos, añade el prosciutto y el ajo 30 segundos y después el concentrado otros 30 segundos, hasta que empiece a oscurecerse.",
+            "Añade el vodka con cuidado y deja que hierva unos 45 segundos, hasta que casi desaparezca.",
+            "Incorpora el tomate y cuece a fuego medio-alto 4 minutos; después baja a fuego medio.",
+            "Añade la nata, el mascarpone, las escamas de guindilla y la pasta de guindilla calabresa, cuece 4 minutos y añade el pollo.",
+            "Mezcla la pasta escurrida con la salsa, aligerándola con un poco del agua de cocción, sazona y termina con albahaca y parmesano."
+          ],
+          "lines": [
+            {
+              "position": 1,
+              "preparation": "o rigatoni"
+            },
+            {
+              "position": 3,
+              "preparation": "pequeña, en dados finos"
+            },
+            {
+              "position": 4,
+              "preparation": "lonchas, picadas"
+            },
+            {
+              "position": 5,
+              "preparation": "picado"
+            },
+            {
+              "position": 13,
+              "preparation": "para decorar"
+            },
+            {
+              "position": 14,
+              "preparation": "rallado, para decorar"
+            },
+            {
+              "position": 15,
+              "preparation": "solomillos (la parte interior de la pechuga)",
+              "group": "para el pollo"
+            },
+            {
+              "position": 16,
+              "preparation": "gruesa",
+              "group": "para el pollo"
+            },
+            {
+              "position": 17,
+              "group": "para el pollo"
+            },
+            {
+              "position": 18,
+              "group": "para el pollo"
+            },
+            {
+              "position": 19,
+              "group": "para el pollo"
+            },
+            {
+              "position": 20,
+              "preparation": "sin sal",
+              "group": "para el pollo"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

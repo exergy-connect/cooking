@@ -1,0 +1,70 @@
+{
+  "name": "Cooking Provenance Model",
+  "version": "26.12.31.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Where a recipe itself comes from: the collection, blog, cookbook or site that published the dish's ingredients and method this collection follows. Provenance is not the same as a source: sources back the facts about a dish's origin and history, provenance says whose recipe this is. A recipe lists its provenance in recipe.provenance; a recipe with none is this collection's own (provenance 'exergy-cooking'). A page can be opened limited to the recipes of one provenance.",
+  "entities": [
+    {
+      "name": "provenance",
+      "brief": "A publisher of recipes",
+      "description": "A collection, blog, cookbook or website whose recipes are in this collection, credited and linked on every recipe taken from it. The page can show the recipes of one provenance only, from a link (?from=<provenance_id>).",
+      "primary_key": "provenance_id",
+      "fields": [
+        {
+          "name": "provenance_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'cooking-with-wine-blog'. Used in links that show only this provenance's recipes.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "Name of the collection, blog, cookbook or site as it calls itself.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "kind",
+          "description": "What kind of publisher this is: 'collection' for this collection itself.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "collection",
+              "blog",
+              "cookbook",
+              "website"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "publisher",
+          "description": "Who writes or publishes it, as they credit themselves.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "url",
+          "description": "Home page of the collection, blog or site.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "note",
+          "description": "How recipes from this provenance were taken into the collection.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    }
+  ]
+}

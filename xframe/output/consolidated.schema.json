@@ -415,6 +415,48 @@
       ],
       "x-primaryKey": "season_id"
     },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "provenance_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'cooking-with-wine-blog'. Used in links that show only this provenance's recipes."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the collection, blog, cookbook or site as it calls itself."
+        },
+        "kind": {
+          "type": "string",
+          "description": "What kind of publisher this is: 'collection' for this collection itself.",
+          "enum": [
+            "collection",
+            "blog",
+            "cookbook",
+            "website"
+          ]
+        },
+        "publisher": {
+          "type": "string",
+          "description": "Who writes or publishes it, as they credit themselves."
+        },
+        "url": {
+          "type": "string",
+          "description": "Home page of the collection, blog or site."
+        },
+        "note": {
+          "type": "string",
+          "description": "How recipes from this provenance were taken into the collection."
+        }
+      },
+      "description": "A collection, blog, cookbook or website whose recipes are in this collection, credited and linked on every recipe taken from it. The page can show the recipes of one provenance only, from a link (?from=<provenance_id>).",
+      "required": [
+        "provenance_id",
+        "name",
+        "kind"
+      ],
+      "x-primaryKey": "provenance_id"
+    },
     "recipe": {
       "type": "object",
       "properties": {
@@ -563,7 +605,7 @@
         },
         "courses": {
           "type": "array",
-          "description": "Where the dish sits in a meal; some dishes serve as more than one course.",
+          "description": "Where the dish sits in a meal; some dishes serve as more than one course. 'drink' is for cocktails and other drinks.",
           "items": {
             "type": "string",
             "enum": [
@@ -574,7 +616,8 @@
               "dessert",
               "bread",
               "snack",
-              "sauce"
+              "sauce",
+              "drink"
             ]
           }
         },
@@ -660,6 +703,13 @@
           "description": "Sources for the origin, dates and traditions given for this recipe; the dish's Wikipedia article is one of them.",
           "items": {
             "type": "string"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "description": "Whose recipe this is: the collection, blog, cookbook or site whose ingredients and method this record follows, with a link to the original. Empty for this collection's own recipes. At most one record for now; the page shows a recipe under a provenance's link only when this names it.",
+          "items": {
+            "$ref": "#/$defs/recipe_provenance"
           }
         },
         "contributions": {
@@ -1036,6 +1086,105 @@
         {
           "entity": "recipe",
           "parent_array": "images"
+        }
+      ]
+    },
+    "recipe_provenance": {
+      "type": "object",
+      "properties": {
+        "provenance_key": {
+          "type": "object",
+          "properties": {
+            "recipe_id": {
+              "type": "string",
+              "description": "Owning recipe; foreign key to recipe.recipe_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "recipe"
+                }
+              ]
+            },
+            "position": {
+              "type": "integer",
+              "description": "Position of the record, from 1.",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "recipe_id",
+            "position"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning recipe plus the record's position, from 1.",
+          "x-foreignKeys": [
+            {
+              "entity": "recipe"
+            }
+          ]
+        },
+        "provenance_id": {
+          "type": "string",
+          "description": "The collection, blog, cookbook or site; foreign key to provenance.provenance_id.",
+          "x-foreignKeys": [
+            {
+              "entity": "provenance"
+            }
+          ]
+        },
+        "page": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Title of the recipe as published there."
+            },
+            "url": {
+              "type": "string",
+              "description": "Web address of the original recipe."
+            },
+            "published": {
+              "type": "string",
+              "format": "date",
+              "description": "Date the original was published, as YYYY-MM-DD, when the page gives one."
+            },
+            "accessed": {
+              "type": "string",
+              "format": "date",
+              "description": "Date the page was read for this data, as YYYY-MM-DD."
+            }
+          },
+          "required": [
+            "title",
+            "url",
+            "accessed"
+          ],
+          "additionalProperties": false,
+          "description": "The original recipe's page."
+        },
+        "relation": {
+          "type": "string",
+          "description": "How this record relates to the original: 'adapted' when the ingredients and quantities follow it, converted to metric, and the method is written anew in this collection's words.",
+          "enum": [
+            "adapted"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "description": "What differs from the original, such as conversions or choices made where the original gives a range."
+        }
+      },
+      "description": "The original of a recipe taken from another collection, blog, cookbook or site: which provenance, the page it was read on and how this record differs from it. Quantities are converted to metric and the method is written in this collection's own words; the link goes to the original. Nests under recipe.provenance.",
+      "required": [
+        "provenance_key",
+        "provenance_id",
+        "page",
+        "relation"
+      ],
+      "x-primaryKey": "provenance_key",
+      "x-parents": [
+        {
+          "entity": "recipe",
+          "parent_array": "provenance"
         }
       ]
     },
@@ -1435,6 +1584,12 @@
         "$ref": "#/$defs/season"
       }
     },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/provenance"
+      }
+    },
     "recipe": {
       "type": "array",
       "items": {
@@ -1469,6 +1624,12 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/recipe_image"
+      }
+    },
+    "recipe_provenance": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_provenance"
       }
     },
     "recipe_contribution": {
