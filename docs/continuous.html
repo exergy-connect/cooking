@@ -276,6 +276,60 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   .mini .card.open .acts .say { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+
+/* ---- Ingredients: a panel over the recipes, a grid by class, then one ingredient with its story, its recipes and where to buy it ---- */
+#ingBtn { all: unset; height: 36px; padding: 0 12px; border-radius: 4px; cursor: pointer; color: var(--soft); white-space: nowrap; }
+#ingBtn:hover, #ingBtn:focus-visible { color: var(--ink); background: var(--field); }
+#storeWrap { display: flex; align-items: center; gap: 6px; color: var(--soft); }
+#pantry { padding: 0; border: 0; border-radius: 10px; background: var(--paper); color: var(--ink); width: min(1100px, 100vw - 24px); height: min(900px, 100dvh - 24px); max-width: none; max-height: none; box-shadow: 0 20px 60px rgb(0 0 0 / .35); }
+#pantry::backdrop { background: rgb(20 12 8 / .55); }
+#pantry[open] { display: flex; flex-direction: column; }
+#pantry .ptop { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+#pantry .ptop h2 { font: 600 21px/1.2 var(--serif); margin: 0; margin-right: auto; }
+#pantry .ptop button, #pantry .ptop select, #pantry .ptop input { height: 36px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); padding: 0 10px; }
+#pantry .ptop input { width: min(260px, 60vw); }
+#pantryTools:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; flex: 1 1 100%; }
+@media (max-width: 640px) { #pantry .ptop input { flex: 1 1 100%; width: auto; } #pantry .ptop select { flex: 1; } }
+#pantryTools[hidden], #pantryBack[hidden] { display: none; }
+#iLiked { display: flex; align-items: center; gap: 6px; }
+#iLiked svg { width: 20px; height: 20px; }
+#iLiked path { fill: transparent; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+#iLiked[aria-pressed=true] path { fill: var(--heart); stroke: #12602a; }
+#iCount { color: var(--soft); font-size: 13px; }
+#pantryBody { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 4px 16px 32px; }
+#pantryBody > section > h2 { font: 600 17px/1.2 var(--serif); margin: 18px 0 8px; color: var(--soft); }
+.itiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.itiles li { position: relative; }
+.itile { all: unset; box-sizing: border-box; display: grid; width: 100%; cursor: pointer; border-radius: 8px; overflow: hidden; background: var(--field); }
+.itile:hover, .itile:focus-visible { outline: 2px solid var(--accent); }
+.itile span { font-weight: 600; padding: 6px 8px 0; line-height: 1.25; }
+.itile small { padding: 0 8px 8px; color: var(--soft); font-size: 12px; }
+.ipic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: var(--line); }
+.ipic.none { display: grid; place-items: center; font: 600 34px/1 var(--serif); color: var(--soft); }
+.iheart { position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; pointer-events: none; }
+.iheart svg { width: 100%; height: 100%; } .iheart path { fill: var(--heart); stroke: #12602a; stroke-width: 2; }
+.ing1 figure { margin: 12px 0 0; position: relative; border-radius: 8px; overflow: hidden; background: var(--field); }
+.ing1 figure img { width: 100%; max-height: 52vh; object-fit: cover; display: block; }
+.ing1 figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 12px 8px; background: var(--shade); color: #fff; font-size: 12px; }
+.ing1 figcaption a { color: inherit; }
+.ihead { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 16px; margin: 14px 0 4px; }
+.ihead h2 { font: 600 30px/1.15 var(--serif); margin: 0; }
+.ihead .kind { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+.ihead small { color: var(--soft); }
+.ihead .acts { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.ihead .heart { all: unset; box-sizing: border-box; width: 40px; height: 40px; padding: 4px; cursor: pointer; }
+.ing1 { font-size: 17px; line-height: 1.55; max-width: 980px; }
+.ing1 section h3 { font-size: .84em; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); margin: 18px 0 4px; font-weight: 600; }
+.ing1 section p { margin: 0 0 4px; max-width: 70ch; }
+.ing1 section ul { margin: 0; padding-left: 1.1em; }
+.ing1 section li small { display: block; color: var(--soft); font-size: .86em; }
+.irecipes { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.irecipes button { all: unset; box-sizing: border-box; display: grid; width: 100%; cursor: pointer; border-radius: 8px; overflow: hidden; background: var(--field); }
+.irecipes button:hover, .irecipes button:focus-visible { outline: 2px solid var(--accent); }
+.irecipes span { font-weight: 600; padding: 6px 8px 0; line-height: 1.25; } .irecipes small { padding: 0 8px 8px; color: var(--soft); font-size: 12px; }
+.iname { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.iname:hover, .iname:focus-visible { text-decoration-color: currentColor; }
+#pantryBody .none { color: var(--soft); margin: 24px 0; }
 </style>
 </head>
 <body>
@@ -303,9 +357,11 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
     <label>Across <select id="across"></select></label>
   </span>
   <label id="dietWrap">Diet <select id="diet"><option value="">Any</option></select></label>
+  <label id="storeWrap" title="Store whose aisles the shopping list follows, remembered in this browser">Store <select id="store"><option value="">Any</option></select></label>
   <label id="langWrap" title="Language of the recipes, remembered in this browser"><span>Language</span> <select id="lang"><option value="en">English</option><option value="it">Italiano</option><option value="es">Español</option></select></label>
   <label id="voiceWrap" title="Voice for Read out, remembered in this browser">Voice <select id="voice"></select></label>
   <button id="likedOnly" aria-pressed="false" title="Show only the recipes you liked in this browser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg>Liked <span id="likedCount"></span></button>
+  <button id="ingBtn" title="Browse the ingredients: where each comes from, where to buy it and the recipes that use it">Ingredients</button>
   <div id="find">
     <span id="count" role="status"></span>
     <input id="q" type="search" placeholder="Dish, ingredient, cuisine, occasion" aria-label="Search" autocomplete="off">
@@ -317,6 +373,21 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events
   <canvas id="axis" aria-hidden="true"></canvas>
   <div id="msg">Loading the recipes…</div>
 </main>
+
+<dialog id="pantry" aria-labelledby="pantryTitle">
+  <div class="ptop">
+    <button id="pantryBack" hidden>← All ingredients</button>
+    <h2 id="pantryTitle">Ingredients</h2>
+    <button id="pantryClose">Close</button>
+    <div id="pantryTools">
+      <input id="iq" type="search" placeholder="Search ingredients" aria-label="Search ingredients" autocomplete="off">
+      <select id="iClass" aria-label="Class"><option value="">All classes</option></select>
+      <button id="iLiked" aria-pressed="false" title="Show only the ingredients you liked in this browser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.2 7.5 2.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.7 11.7L12 20.6z"/></svg><span>Liked</span></button>
+      <span id="iCount" role="status"></span>
+    </div>
+  </div>
+  <div id="pantryBody"></div>
+</dialog>
 
 <footer>
   <div id="legend"><span id="y0"></span><canvas id="ramp" style="position:static" aria-hidden="true"></canvas><span id="y1"></span></div>
@@ -444,7 +515,7 @@ const IT = {
   Like: 'Mi piace', Unlike: 'Non mi piace più', 'Photo: ': 'Foto: ', via: 'tramite', 'About ': 'Circa ', ' g per portion': ' g a porzione', 'First record: ': 'Prima attestazione: ',
   'not read directly': 'non letta direttamente', 'high quality': 'alta qualità', 'low quality': 'bassa qualità', 'x low quality': 'qualità molto bassa', 'Copy link': 'Copia link', Pause: 'Pausa', Continue: 'Riprendi', Share: 'Condividi', 'Link copied': 'Link copiato', 'Could not copy the link': 'Impossibile copiare il link', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Nessun allergene da dichiarare.',
   'Shopping list': 'Lista della spesa', 'Shopping list copied': 'Lista della spesa copiata', 'Could not copy the shopping list': 'Impossibile copiare la lista della spesa', 'Shopping list for ': 'Lista della spesa per ', 'Recipe: ': 'Ricetta: ', optional: 'facoltativo',
-  'Recipe from': 'Ricetta da', adapted: 'adattata', 'Recipes from ': 'Ricette da ', 'No recipes from this source.': 'Nessuna ricetta da questa fonte.',
+  'Recipe from': 'Ricetta da', adapted: 'adattata', 'Recipes from ': 'Ricette da ', 'No recipes from this source.': 'Nessuna ricetta da questa fonte.', 'Ingredient': 'Ingrediente', 'All ingredients': 'Tutti gli ingredienti', 'Recipes with it': 'Ricette che lo usano', 'No recipe here uses it yet.': 'Nessuna ricetta qui lo usa ancora.', 'Where to buy it': 'Dove comprarlo', 'Pick a store to see its aisles.': 'Scegli un negozio per vederne le corsie.', aisle: 'corsia', Store: 'Negozio', 'Any store': 'Qualsiasi', ingredient: 'ingrediente', ingredients: 'ingredienti', recipe: 'ricetta', recipes: 'ricette', 'No liked ingredients yet': 'Ancora nessun ingrediente preferito', 'All classes': 'Tutte le classi', 'Search ingredients': 'Cerca ingredienti', Close: 'Chiudi', 'At ': 'Presso ', Allergens: 'Allergeni', 'author unknown': 'autore sconosciuto',
 };
 const ES = {
   Timeline: 'Cronología', Orbit: 'Órbita', Grid: 'Cuadrícula', Spectrum: 'Espectro', Map: 'Mapa', 'Sort by': 'Ordenar por',
@@ -462,7 +533,7 @@ const ES = {
   Like: 'Me gusta', Unlike: 'Ya no me gusta', 'Photo: ': 'Foto: ', via: 'vía', 'About ': 'Unos ', ' g per portion': ' g por ración', 'First record: ': 'Primera mención: ',
   'not read directly': 'no consultada directamente', 'high quality': 'alta calidad', 'low quality': 'baja calidad', 'x low quality': 'calidad muy baja', 'Copy link': 'Copiar enlace', Pause: 'Pausa', Continue: 'Continuar', Share: 'Compartir', 'Link copied': 'Enlace copiado', 'Could not copy the link': 'No se pudo copiar el enlace', 'Contains ': 'Contiene ', 'No declarable allergens.': 'Sin alérgenos que declarar.',
   'Shopping list': 'Lista de la compra', 'Shopping list copied': 'Lista de la compra copiada', 'Could not copy the shopping list': 'No se pudo copiar la lista de la compra', 'Shopping list for ': 'Lista de la compra para ', 'Recipe: ': 'Receta: ', optional: 'opcional',
-  'Recipe from': 'Receta de', adapted: 'adaptada', 'Recipes from ': 'Recetas de ', 'No recipes from this source.': 'No hay recetas de esta fuente.',
+  'Recipe from': 'Receta de', adapted: 'adaptada', 'Recipes from ': 'Recetas de ', 'No recipes from this source.': 'No hay recetas de esta fuente.', 'Ingredient': 'Ingrediente', 'All ingredients': 'Todos los ingredientes', 'Recipes with it': 'Recetas que lo usan', 'No recipe here uses it yet.': 'Ninguna receta de aquí lo usa todavía.', 'Where to buy it': 'Dónde comprarlo', 'Pick a store to see its aisles.': 'Elige una tienda para ver sus pasillos.', aisle: 'pasillo', Store: 'Tienda', 'Any store': 'Cualquiera', ingredient: 'ingrediente', ingredients: 'ingredientes', recipe: 'receta', recipes: 'recetas', 'No liked ingredients yet': 'Todavía no hay ingredientes favoritos', 'All classes': 'Todas las clases', 'Search ingredients': 'Buscar ingredientes', Close: 'Cerrar', 'At ': 'En ', Allergens: 'Alérgenos', 'author unknown': 'autor desconocido',
 };
 const STRINGS = { it: IT, es: ES };
 const t = s => STRINGS[lang]?.[s] ?? s;
@@ -531,7 +602,8 @@ const cam = { z: 1, x: 0, y: 0, tz: 1, tx: 0, ty: 0 };
 /* ================= Model: recipes to nodes and typed links ================= */
 function build(d) {
   D = { cuisine: d.cuisine || {}, ingredient: d.ingredient || {}, occasion: d.occasion || {}, season: d.season || {}, diet: d.diet || {},
-    allergen: d.allergen || {}, wine: d.wine_style || {}, source: d.source || {}, provenance: d.provenance || {} };
+    allergen: d.allergen || {}, wine: d.wine_style || {}, source: d.source || {}, provenance: d.provenance || {},
+    section: d.section || {}, store: d.store || {}, chain: d.chain || {} };
   const cuisineOf = id => D.cuisine[id] || { cuisine_id: id, name: id };
   const rootOf = c => { while (c?.parent_cuisine_id && D.cuisine[c.parent_cuisine_id]) c = D.cuisine[c.parent_cuisine_id]; return c; };
   for (const r of Object.values(d.recipe)) {
@@ -689,7 +761,7 @@ function groupsOf(n) {
 }
 function ingredients(n) {
   const sv = n.raw.serving || {}, k = (n.serves || sv.servings) / sv.servings, groups = groupsOf(n);
-  const line = l => `<li><span class="qty">${esc(amount(l, k))}</span><span>${esc(l.ing.name)}${l.preparation ? `<small>${esc(l.preparation)}</small>` : ''}${l.optional ? `<small>${t('Optional')}</small>` : ''}</span></li>`;
+  const line = l => `<li><span class="qty">${esc(amount(l, k))}</span><span>${D.ingredient[l.ingredient_id] ? `<button class="iname" data-ing="${esc(l.ingredient_id)}">${esc(l.ing.name)}</button>` : esc(l.ing.name)}${l.preparation ? `<small>${esc(l.preparation)}</small>` : ''}${l.optional ? `<small>${t('Optional')}</small>` : ''}</span></li>`;
   return `<div class="serves"><button data-act="less" aria-label="${t('Fewer servings')}">−</button><span>${t('Serves')} <b>${n.serves || sv.servings}</b></span><button data-act="more" aria-label="${t('More servings')}">+</button></div>` +
     groups.map(G => (G.g ? `<h3>${esc(words(G.g))}</h3>` : '') + `<ul class="ing">${G.ls.map(line).join('')}</ul>`).join('');
 }
@@ -1175,6 +1247,8 @@ stage.addEventListener('click', e => {
   if (p?.moved || !nodes.length) return;
   calm();
   const go = e.target.closest('[data-go]'), act = e.target.closest('[data-act]')?.dataset.act, n = cardAt(e);
+  const ing = e.target.closest('[data-ing]');
+  if (ing) return openPantry(ing.dataset.ing);
   if (go) { const to = byId.get(go.dataset.go); isOpen() ? open(to) : setFocus(to, true); to.title.focus({ preventScroll: true }); return; }
   if (act === 'close') return close();
   if (act === 'more' || act === 'less') return reserve(n, act === 'more' ? 1 : -1);
@@ -1218,7 +1292,7 @@ $('zoom').addEventListener('input', e => { sliding = true; nudge(Math.pow(ZMAX, 
 $('zoom').addEventListener('change', () => sliding = false);
 
 addEventListener('keydown', e => {
-  if (!nodes.length || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (!nodes.length || e.ctrlKey || e.metaKey || e.altKey || $('pantry').open) return;
   const field = e.target.matches('input, select');
   if (e.key === 'Escape') {
     if (immersed) close(); else if (query) { $('q').value = ''; search(''); } else setFocus(null);
@@ -1277,6 +1351,159 @@ $('q').addEventListener('keydown', e => {
   if (n) isOpen() ? open(n) : setFocus(n, true);
 });
 
+/* ================= Ingredients: classes, photos, origins, the recipes that use them, likes and stores ================= */
+const CLASSES = ['vegetable', 'fruit', 'protein', 'legume', 'dairy', 'grain', 'nut_seed', 'herb_spice', 'fat_oil', 'condiment', 'sweetener', 'drink', 'pantry'];
+const CLASS = {
+  en: { vegetable: 'Vegetables', fruit: 'Fruit', protein: 'Protein', legume: 'Beans and pulses', dairy: 'Dairy', grain: 'Grains', nut_seed: 'Nuts and seeds', herb_spice: 'Herbs and spices', fat_oil: 'Oils and fats', condiment: 'Sauces and condiments', sweetener: 'Sweeteners', drink: 'Drinks', pantry: 'Pantry' },
+  it: { vegetable: 'Verdure', fruit: 'Frutta', protein: 'Proteine', legume: 'Legumi', dairy: 'Latticini', grain: 'Cereali', nut_seed: 'Frutta secca e semi', herb_spice: 'Erbe e spezie', fat_oil: 'Oli e grassi', condiment: 'Salse e condimenti', sweetener: 'Dolcificanti', drink: 'Bevande', pantry: 'Dispensa' },
+  es: { vegetable: 'Verduras', fruit: 'Fruta', protein: 'Proteínas', legume: 'Legumbres', dairy: 'Lácteos', grain: 'Cereales', nut_seed: 'Frutos secos y semillas', herb_spice: 'Hierbas y especias', fat_oil: 'Aceites y grasas', condiment: 'Salsas y condimentos', sweetener: 'Endulzantes', drink: 'Bebidas', pantry: 'Despensa' },
+};
+const className = c => (CLASS[lang] || CLASS.en)[c] || words(c);
+const ING_KEY = 'liked_ingredients', STORE_KEY = 'store';
+let likedIng = new Set(), store = '', pantry = null, iQuery = '', iClass = '', iLikedOnly = false; // pantry: null closed, {} the list, { id } one ingredient
+try { likedIng = new Set(JSON.parse(localStorage.getItem(ING_KEY) || '[]').filter(x => typeof x === 'string')); } catch { /* storage blocked or unreadable */ }
+try { store = localStorage.getItem(STORE_KEY) || ''; } catch { /* storage blocked */ }
+const fold = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const ingName = (i, L = lang) => nameIn(i, L) || i.name;
+const originOf = (i, L = lang) => list(i.origins).find(o => o.origin_key?.language === L) || list(i.origins).find(o => o.origin_key?.language === 'en') || null;
+const sectionName = id => { const s = D.section[id]; return s ? nameIn(s, lang) || s.name : words(id); };
+const aisleAt = (sec, st = D.store[store]) => list(st?.aisles).find(a => a.aisle_key?.section_id === sec)?.aisle || null;
+const usedBy = id => nodes.filter(n => list(n.raw.ingredients).some(l => l.ingredient_id === id));
+const ingOf = id => { const i = D.ingredient[String(id ?? '')]; if (!i) throw new Error(`Unknown ingredient_id '${id}'. Call find_ingredients for the ids.`); return i; };
+const fixImgs = el => { for (const im of el.querySelectorAll('img[data-orig]')) im.addEventListener('error', () => { if (im.src !== im.dataset.orig) im.src = im.dataset.orig; }, { once: true }); };
+function findIngredients(a = {}) {
+  const words_ = fold(a.query).split(/\s+/).filter(Boolean);
+  return Object.values(D.ingredient).filter(i => {
+    if (a.class && i.class !== a.class) return false;
+    if (a.section && !list(i.sections).includes(a.section)) return false;
+    if (a.liked_only && !likedIng.has(i.ingredient_id)) return false;
+    if (!words_.length) return true;
+    const o = originOf(i), hay = fold([i.ingredient_id, i.name, ingName(i), className(i.class), o?.place, ...list(i.sections).map(sectionName)].join(' '));
+    return words_.every(w => hay.includes(w));
+  }).sort((a, b) => ingName(a).localeCompare(ingName(b), lang));
+}
+function ingTile(i) {
+  const img = list(i.images)[0], n = usedBy(i.ingredient_id).length;
+  return `<li><button class="itile" data-ing="${esc(i.ingredient_id)}">${img ? pic(img, 320, 'ipic') : `<span class="ipic none" aria-hidden="true">${esc(ingName(i).slice(0, 1))}</span>`}<span>${esc(ingName(i))}</span><small>${esc(plural(n, t('recipe'), t('recipes')))}</small></button>${likedIng.has(i.ingredient_id) ? `<i class="iheart" aria-label="${t('Liked')}">${HEART}</i>` : ''}</li>`;
+}
+function drawPantry() {
+  const box = $('pantryBody');
+  if (pantry?.id && D.ingredient[pantry.id]) return drawIngredient(D.ingredient[pantry.id]);
+  $('pantryBack').hidden = true; $('pantryTools').hidden = false; $('pantryTitle').textContent = t('Ingredients');
+  const all = findIngredients({ query: iQuery, class: iClass, liked_only: iLikedOnly });
+  $('iCount').textContent = plural(all.length, t('ingredient'), t('ingredients'));
+  box.innerHTML = all.length ? CLASSES.map(c => { const these = all.filter(i => i.class === c); return these.length ? `<section><h2>${esc(className(c))}</h2><ul class="itiles">${these.map(ingTile).join('')}</ul></section>` : ''; }).join('')
+    : `<p class="none">${t(iLikedOnly && !likedIng.size ? 'No liked ingredients yet' : 'No matches')}</p>`;
+  fixImgs(box);
+}
+function drawIngredient(i) {
+  const box = $('pantryBody'), id = i.ingredient_id, img = list(i.images)[0], o = originOf(i), on = likedIng.has(id), st = D.store[store], recipes = usedBy(id);
+  $('pantryBack').hidden = false; $('pantryTools').hidden = true; $('pantryTitle').textContent = t('Ingredient');
+  const where = list(i.sections).map(s => { const a = st && aisleAt(s, st); return `<li>${esc(sectionName(s))}${a ? `<small>${esc(st.name)}: ${t('aisle')} ${esc(a)}</small>` : ''}</li>`; }).join('');
+  const contains = list(i.allergens).map(a => D.allergen[a]?.name || a);
+  box.innerHTML = `<article class="ing1">${img ? `<figure>${pic(img, 1280, '')}<figcaption>${t('Photo: ')}${esc(img.author === 'Unknown' ? t('author unknown') : img.author)}, ${ext(img.license_url, img.license)}, ${t('via')} ${ext(img.page, 'Wikimedia Commons')}.</figcaption></figure>` : ''}
+    <div class="ihead"><div><span class="kind">${esc(className(i.class))}</span><h2>${esc(ingName(i))}</h2>${lang !== 'en' && ingName(i) !== i.name ? `<small>${esc(i.name)}</small>` : ''}</div>
+      <div class="acts"><button class="heart" data-iact="like" aria-pressed="${on}" aria-label="${t(on ? 'Unlike' : 'Like')} ${esc(ingName(i))}">${HEART}</button><button data-iact="share">${t(canShare ? 'Share' : 'Copy link')}</button><span class="say" role="status"></span></div></div>
+    ${o ? `<section><h3>${t('Origin')}</h3><p><b>${esc(o.place)}</b></p><p>${esc(o.story)}</p></section>` : ''}
+    <section><h3>${t('Recipes with it')}</h3>${recipes.length ? `<ul class="irecipes">${recipes.map(n => `<li><button data-recipe="${esc(n.id)}">${n.img ? pic(n.img, 320, 'ipic') : ''}<span>${esc(n.name)}</span><small>${esc(n.group)}</small></button></li>`).join('')}</ul>` : `<p>${t('No recipe here uses it yet.')}</p>`}</section>
+    <section><h3>${t('Where to buy it')}</h3><ul>${where}</ul>${st ? '' : `<p><small>${t('Pick a store to see its aisles.')}</small></p>`}</section>
+    ${contains.length ? `<section><h3>${t('Allergens')}</h3><p>${esc(contains.join(', '))}</p></section>` : ''}
+    ${i.wikipedia ? `<section><h3>${t('Sources')}</h3><p>${ext(i.wikipedia, 'Wikipedia')}</p></section>` : ''}</article>`;
+  fixImgs(box);
+}
+function openPantry(id) {
+  pantry = id && D.ingredient[id] ? { id } : {};
+  if (!$('pantry').open) $('pantry').showModal();
+  drawPantry(); $('pantryBody').scrollTop = 0; sync(true);
+}
+function closePantry() { pantry = null; if ($('pantry').open) $('pantry').close(); sync(); }
+function pantryFromAddress(p) {
+  iQuery = p.get('iq') || ''; $('iq').value = iQuery;
+  iClass = CLASSES.includes(p.get('class')) ? p.get('class') : ''; $('iClass').value = iClass;
+  iLikedOnly = p.get('iliked') === '1'; $('iLiked').setAttribute('aria-pressed', iLikedOnly);
+  if (D.store[p.get('store')]) setStore(p.get('store'));
+  const id = p.get('ingredient');
+  if (id && D.ingredient[id]) { pantry = { id }; if (!$('pantry').open) $('pantry').showModal(); drawPantry(); }
+  else if (p.get('ingredients') === '1') { pantry = {}; if (!$('pantry').open) $('pantry').showModal(); drawPantry(); }
+  else if ($('pantry').open) { pantry = null; $('pantry').close(); }
+}
+function likeIngredient(id, want = !likedIng.has(id)) {
+  if (want) likedIng.add(id); else likedIng.delete(id);
+  try { localStorage.setItem(ING_KEY, JSON.stringify([...likedIng])); } catch { /* storage blocked: the like lasts until the page closes */ }
+  const b = pantry?.id === id && $('pantryBody').querySelector('[data-iact=like]');
+  if (b) { b.setAttribute('aria-pressed', want); b.setAttribute('aria-label', `${t(want ? 'Unlike' : 'Like')} ${ingName(D.ingredient[id])}`); if (want) { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); } }
+  return { ingredient_id: id, liked: likedIng.has(id), liked_count: likedIng.size };
+}
+// A link to one ingredient with this page's language, to send to someone
+function ingredientLink(id) {
+  const p = new URLSearchParams({ ingredient: id, lang });
+  if (FROM != null) p.set('from', FROM);
+  return location.href.split(/[?#]/)[0] + '?' + p;
+}
+async function shareIngredient(id) {
+  const i = D.ingredient[id], url = ingredientLink(id), say = $('pantryBody').querySelector('.say');
+  if (canShare) {
+    try { await navigator.share({ title: ingName(i), text: originOf(i)?.story || '', url }); return { url, shared: true }; }
+    catch (err) { if (err?.name === 'AbortError') return { url, shared: false }; /* not allowed here: copy instead */ }
+  }
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const box = Object.assign(document.createElement('textarea'), { value: url, readOnly: true });
+    box.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    $('pantry').append(box); box.select(); box.setSelectionRange(0, url.length);
+    try { ok = document.execCommand('copy'); } catch { /* not allowed */ }
+    box.remove();
+  }
+  if (say) { const note = t(ok ? 'Link copied' : 'Could not copy the link'); say.textContent = note; setTimeout(() => { if (say.textContent === note) say.textContent = ''; }, 2500); }
+  return { url, copied: ok };
+}
+function setStore(id) {
+  store = D.store[id] ? id : '';
+  try { if (store) localStorage.setItem(STORE_KEY, store); else localStorage.removeItem(STORE_KEY); } catch { /* storage blocked */ }
+  $('store').value = store;
+  if ($('pantry').open) drawPantry();
+  return store;
+}
+function pantryChrome() {
+  $('store').replaceChildren(new Option(t('Any store'), ''), ...Object.values(D.store).sort((a, b) => a.name.localeCompare(b.name)).map(s => new Option(`${s.name}, ${s.city}`, s.store_id)));
+  if (!D.store[store]) store = '';
+  $('store').value = store;
+  $('store').onchange = e => setStore(e.target.value);
+  $('iClass').replaceChildren(new Option(t('All classes'), ''), ...CLASSES.map(c => new Option(className(c), c)));
+  $('ingBtn').onclick = () => openPantry();
+  $('pantryClose').onclick = closePantry;
+  $('pantryBack').onclick = () => openPantry();
+  $('iq').oninput = e => { iQuery = e.target.value.trim(); drawPantry(); sync(); };
+  $('iClass').onchange = e => { iClass = e.target.value; drawPantry(); sync(); };
+  $('iLiked').onclick = () => { iLikedOnly = !iLikedOnly; $('iLiked').setAttribute('aria-pressed', iLikedOnly); drawPantry(); sync(); };
+  $('pantry').addEventListener('close', () => { if (pantry) { pantry = null; sync(); } });
+  $('pantry').addEventListener('click', e => {
+    if (e.target === $('pantry')) return closePantry(); // the backdrop
+    const ing = e.target.closest('[data-ing]'), rec = e.target.closest('[data-recipe]'), act = e.target.closest('[data-iact]')?.dataset.iact;
+    if (ing) return openPantry(ing.dataset.ing);
+    if (rec) { const n = byId.get(rec.dataset.recipe); closePantry(); if (n) { fillBody(n); open(n); } return; }
+    if (act === 'like' && pantry?.id) return likeIngredient(pantry.id);
+    if (act === 'share' && pantry?.id) return shareIngredient(pantry.id);
+  });
+  if (lang === 'en') return;
+  $('ingBtn').textContent = t('Ingredients'); $('pantryClose').textContent = t('Close'); $('pantryBack').textContent = '← ' + t('All ingredients');
+  $('iq').placeholder = t('Search ingredients'); $('iq').setAttribute('aria-label', t('Search ingredients')); $('iLiked').querySelector('span').textContent = t('Liked');
+  const n = [...$('storeWrap').childNodes].find(x => x.nodeType === 3 && x.textContent.trim()); if (n) n.textContent = t('Store') + ' ';
+}
+function ingredientState(i) {
+  const st = D.store[store], o = originOf(i);
+  return {
+    ingredient_id: i.ingredient_id, name: ingName(i), english_name: i.name, names: Object.fromEntries(list(i.names).map(x => [x.language, x.name])),
+    class: i.class, class_name: className(i.class), category: i.category,
+    origin: o ? { place: o.place, story: o.story, language: o.origin_key.language } : null,
+    sections: list(i.sections).map(s => ({ section_id: s, name: sectionName(s), aisle: st ? aisleAt(s, st) : null })), store: st ? { store_id: st.store_id, name: st.name, city: st.city } : null,
+    allergens: list(i.allergens), animal_product: i.animal_product, contains_alcohol: !!i.contains_alcohol, peak_months: list(i.peak_months),
+    photo: list(i.images)[0] ? (({ url, page, author, license }) => ({ url, page, author, license }))(list(i.images)[0]) : null,
+    recipes: usedBy(i.ingredient_id).map(n => ({ recipe_id: n.id, name: n.name })), liked: likedIng.has(i.ingredient_id),
+    share_link: ingredientLink(i.ingredient_id), wikipedia: i.wikipedia || null,
+  };
+}
+
 /* ================= Address: every state is a link, Back zooms out ================= */
 let ready = false;
 const address = () => {
@@ -1292,6 +1519,8 @@ const address = () => {
   if (view === 'map' && axes[1] !== schemes.at(-1)) p.set('across', axes[1].scheme_id);
   if (isOpen()) p.set('open', immersed.id);
   if (isOpen() && immersed.serves && immersed.serves !== immersed.raw.serving?.servings) p.set('serves', immersed.serves);
+  if (pantry?.id) p.set('ingredient', pantry.id);
+  else if (pantry) { p.set('ingredients', '1'); if (iQuery) p.set('iq', iQuery); if (iClass) p.set('class', iClass); if (iLikedOnly) p.set('iliked', '1'); }
   return p.size ? '?' + p : location.pathname;
 };
 // A link to one recipe with this page's language, voice and servings, to send to someone
@@ -1321,39 +1550,37 @@ async function copyLink(n) {
   clearTimeout(say.timer); say.timer = setTimeout(() => { if (say.textContent === t(ok ? 'Link copied' : 'Could not copy the link')) say.textContent = ''; }, 2500);
   return { url, copied: ok };
 }
-// A shopping list: the open recipe's ingredients for the servings shown, in the page's language, by aisle
-const AISLES = ['vegetable', 'fruit', 'herb_spice', 'meat', 'poultry', 'seafood', 'egg', 'dairy', 'grain', 'legume', 'nut_seed', 'fat_oil', 'condiment', 'sweetener', 'liquid', 'other'];
-const AISLE = {
-  en: { vegetable: 'Vegetables', fruit: 'Fruit', herb_spice: 'Herbs and spices', meat: 'Meat', poultry: 'Poultry', seafood: 'Fish and seafood', egg: 'Eggs', dairy: 'Dairy', grain: 'Grains, bread and pasta', legume: 'Beans and pulses', nut_seed: 'Nuts and seeds', fat_oil: 'Oils and fats', condiment: 'Sauces and condiments', sweetener: 'Sugar and sweeteners', liquid: 'Stocks, wine and drinks', other: 'Other' },
-  it: { vegetable: 'Verdura', fruit: 'Frutta', herb_spice: 'Erbe e spezie', meat: 'Carne', poultry: 'Pollame', seafood: 'Pesce e frutti di mare', egg: 'Uova', dairy: 'Latticini', grain: 'Cereali, pane e pasta', legume: 'Legumi', nut_seed: 'Frutta secca e semi', fat_oil: 'Oli e grassi', condiment: 'Salse e condimenti', sweetener: 'Zucchero e dolcificanti', liquid: 'Brodi, vino e bevande', other: 'Altro' },
-  es: { vegetable: 'Verduras', fruit: 'Fruta', herb_spice: 'Hierbas y especias', meat: 'Carne', poultry: 'Aves', seafood: 'Pescado y marisco', egg: 'Huevos', dairy: 'Lácteos', grain: 'Cereales, pan y pasta', legume: 'Legumbres', nut_seed: 'Frutos secos y semillas', fat_oil: 'Aceites y grasas', condiment: 'Salsas y condimentos', sweetener: 'Azúcar y edulcorantes', liquid: 'Caldos, vino y bebidas', other: 'Otros' },
-};
+// A shopping list: the open recipe's ingredients for the servings shown, in the page's language, by store section;
+// with a store picked, the sections it has aisles for come first, in the order of its aisles
 // Water comes from the tap. The same ingredient in two parts of a recipe counts once, its amounts added when their units agree.
 const SKIP_SHOPPING = new Set(['water']);
 const BASE = { g: ['g', 1], kg: ['g', 1000], ml: ['ml', 1], l: ['ml', 1000] };
-function shoppingList(n, serves) {
-  const sv = n.raw.serving || {}, many = serves || n.serves || sv.servings, k = many / sv.servings;
+function shoppingList(n, serves, storeId = store) {
+  const sv = n.raw.serving || {}, many = serves || n.serves || sv.servings, k = many / sv.servings, st = D.store[storeId] || null;
   const items = [];
   for (const l of n.ings) {
     if (SKIP_SHOPPING.has(l.ingredient_id)) continue;
     const [unit, by] = BASE[l.unit] || [l.unit, 1], q = l.quantity == null ? null : l.quantity * by;
     const same = items.find(x => x.id === l.ingredient_id && x.unit === unit && (x.q == null) === (q == null));
     if (same) { if (q != null) same.q += q; same.optional = same.optional && !!l.optional; continue; }
-    items.push({ id: l.ingredient_id, name: l.ing.name, aisle: AISLES.includes(l.ing.category) ? l.ing.category : 'other', unit, q, optional: !!l.optional });
+    items.push({ id: l.ingredient_id, name: l.ing.name, section: list(l.ing.sections)[0] || 'other', unit, q, optional: !!l.optional });
   }
   // Nobody buys a quarter of a tomato: counted things are rounded up
   for (const x of items) x.amount = amount({ quantity: x.q != null && x.unit === 'piece' ? Math.ceil(x.q * k - 1e-9) / k : x.q, unit: x.q == null ? 'to_taste' : x.unit }, k);
-  items.sort((a, b) => AISLES.indexOf(a.aisle) - AISLES.indexOf(b.aisle));
-  const names = AISLE[lang] || AISLE.en, lines = [t('Shopping list for ') + n.name, `${t('Serves')}: ${many}`];
-  for (const aisle of AISLES) {
-    const these = items.filter(x => x.aisle === aisle);
-    if (!these.length) continue;
-    lines.push('', names[aisle] + ':');
+  for (const x of items) x.aisle = st ? aisleAt(x.section, st) : null;
+  const rank = x => x.aisle ? [0, Number(/^\d+/.exec(x.aisle)?.[0] ?? 1e6), x.aisle] : [1, D.section[x.section]?.position ?? 1e6, ''];
+  const before = (a, b) => { const p = rank(a), q = rank(b); return p[0] - q[0] || p[1] - q[1] || p[2].localeCompare(q[2]); };
+  items.sort(before);
+  const lines = [t('Shopping list for ') + n.name, `${t('Serves')}: ${many}`];
+  if (st) lines.push(`${t('At ')}${st.name}, ${st.city}`);
+  for (const sec of [...new Set(items.map(x => x.section))]) {
+    const these = items.filter(x => x.section === sec), aisle = these[0].aisle;
+    lines.push('', sectionName(sec) + (aisle ? ` (${t('aisle')} ${aisle})` : '') + ':');
     for (const x of these) lines.push(`- ${x.name}: ${x.amount}${x.optional ? ` (${t('optional')})` : ''}`);
   }
   lines.push('', t('Recipe: ') + shareLink(n));
-  return { recipe_id: n.id, servings: many, language: lang, text: lines.join('\n'),
-    items: items.map(x => ({ ingredient_id: x.id, name: x.name, amount: x.amount, aisle: x.aisle, optional: x.optional })) };
+  return { recipe_id: n.id, servings: many, language: lang, store: st ? { store_id: st.store_id, name: st.name, city: st.city } : null, text: lines.join('\n'),
+    items: items.map(x => ({ ingredient_id: x.id, name: x.name, amount: x.amount, section: x.section, section_name: sectionName(x.section), aisle: x.aisle, optional: x.optional })) };
 }
 async function shareShopping(n) {
   const list_ = shoppingList(n), say = n.el.querySelector('.say');
@@ -1398,6 +1625,7 @@ function fromAddress() {
   const serves = Math.round(Number(p.get('serves')));
   if (n && serves >= 1 && serves <= 50 && serves !== n.serves) { n.serves = serves; if (n.filled) fillBody(n, true); }
   if (n) open(n); else if (immersed) { cam.tz = 1; bound(); wake(); }
+  pantryFromAddress(p);
   ready = true;
   tell();
 }
@@ -1804,6 +2032,8 @@ function pageState() {
     open_recipe: isOpen() ? immersed.id : null, open_servings: isOpen() ? (immersed.serves || immersed.raw.serving?.servings) : null,
     focused_recipe: focus?.id || null, zoom: Math.round(cam.tz * 100) / 100,
     language: lang, languages: LANGS, reading: reading ? reading.n.id : null, reading_paused: !!reading?.paused, reading_language: reading ? voiceLang(reading.voice) : null, voice: $('voice').value || null, voices: Object.fromEntries([...$('voice').options].map(o => [o.value, o.text])),
+    ingredients_panel: pantry ? { open: true, ingredient: pantry.id || null, search: iQuery, class: iClass || null, liked_only: iLikedOnly } : { open: false },
+    liked_ingredients: [...likedIng], store: store || null,
     only_from: FROM, // set by the page's link; no tool changes it
     shown_count: shown.length, total_count: nodes.length, shown: shown.slice(0, 40).map(n => n.id),
     url: location.href,
@@ -1945,9 +2175,44 @@ const TOOLS = [
   { name: 'get_share_link', description: 'The link to a recipe with the page\'s language, voice and servings, as Share or Copy link gives it, for the person to send to someone; whoever opens it gets the same settings. Does not copy or change anything.',
     inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' } } },
     annotations: { readOnlyHint: true }, run: a => { const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.'); return { recipe_id: n.id, url: shareLink(n) }; } },
-  { name: 'get_shopping_list', description: 'A recipe\'s shopping list, as the Shopping list button shares it: its ingredients for the servings shown (or those asked for), in the page\'s language, grouped by aisle, the same ingredient counted once, counted things rounded up and water left out, with the link to the recipe. Does not copy or change anything.',
-    inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' }, servings: { type: 'integer', minimum: 1, maximum: 50, description: 'Default: the servings the recipe shows.' } } },
-    annotations: { readOnlyHint: true }, run: a => { const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.'); return shoppingList(n, a.servings ? Math.round(Number(a.servings)) : 0); } },
+  { name: 'get_shopping_list', description: 'A recipe\'s shopping list, as the Shopping list button shares it: its ingredients for the servings shown (or those asked for), in the page\'s language, grouped by store section (produce, baking and so on), the same ingredient counted once, counted things rounded up and water left out, with the link to the recipe. With a store (the one picked in the Store menu, or store_id), each section carries that store\'s aisle where it is known, and those sections come first in aisle order. Does not copy or change anything.',
+    inputSchema: { type: 'object', properties: { recipe_id: { ...recipeArg, description: 'The recipe (default: the open one).' }, servings: { type: 'integer', minimum: 1, maximum: 50, description: 'Default: the servings the recipe shows.' },
+      store_id: { type: 'string', description: 'A store from list_stores (default: the one picked in the Store menu; an empty string for none).' } } },
+    annotations: { readOnlyHint: true }, run: a => {
+      const n = a.recipe_id ? recipeOf(a.recipe_id) : isOpen() ? immersed : null; if (!n) throw new Error('No recipe is open. Pass a recipe_id.');
+      if (a.store_id && !D.store[a.store_id]) throw new Error(`Unknown store_id '${a.store_id}'. Call list_stores for the ids.`);
+      return shoppingList(n, a.servings ? Math.round(Number(a.servings)) : 0, a.store_id ?? store);
+    } },
+  { name: 'find_ingredients', description: 'Look up ingredients without changing the page, by words in their name (in English or the page\'s language), class, origin or store section. All criteria are optional and combine. Each result says its class, how many recipes use it and whether it is liked.',
+    inputSchema: { type: 'object', properties: { query: { type: 'string' }, class: { type: 'string', enum: CLASSES }, section: { type: 'string', description: 'A store section id, e.g. baking; list_stores lists them.' }, liked_only: { type: 'boolean' } } },
+    annotations: { readOnlyHint: true }, run: a => { const hits = findIngredients(a); return { count: hits.length, classes: Object.fromEntries(CLASSES.map(c => [c, className(c)])),
+      ingredients: hits.map(i => ({ ingredient_id: i.ingredient_id, name: ingName(i), class: i.class, sections: list(i.sections), recipe_count: usedBy(i.ingredient_id).length, liked: likedIng.has(i.ingredient_id) })) }; } },
+  { name: 'get_ingredient', description: 'One ingredient: its names, class, where it comes from and its story (in the page\'s language), the store sections it is sold in with the picked store\'s aisles, allergens, season, photo credit, whether it is liked, its share link and the recipes that use it. Does not change the page.',
+    inputSchema: { type: 'object', properties: { ingredient_id: { type: 'string' } }, required: ['ingredient_id'] },
+    annotations: { readOnlyHint: true }, run: a => ingredientState(ingOf(a.ingredient_id)) },
+  { name: 'open_ingredients', description: 'Open the Ingredients panel, as the Ingredients button does: every ingredient by class with its photo, optionally searched, filtered to a class, or to the liked ones.',
+    inputSchema: { type: 'object', properties: { query: { type: 'string' }, class: { type: 'string', enum: CLASSES }, liked_only: { type: 'boolean' } } },
+    run: a => after(() => { iQuery = String(a.query || ''); $('iq').value = iQuery; iClass = CLASSES.includes(a.class) ? a.class : ''; $('iClass').value = iClass;
+      iLikedOnly = !!a.liked_only; $('iLiked').setAttribute('aria-pressed', iLikedOnly); openPantry(); }) },
+  { name: 'open_ingredient', description: 'Show one ingredient in the Ingredients panel for the person: photo, class, origin story, the recipes that use it (each opens the recipe) and where to buy it.',
+    inputSchema: { type: 'object', properties: { ingredient_id: { type: 'string' } }, required: ['ingredient_id'] },
+    run: a => after(() => openPantry(ingOf(a.ingredient_id).ingredient_id)) },
+  { name: 'close_ingredients', description: 'Close the Ingredients panel, as its Close button does.',
+    inputSchema: { type: 'object', properties: {} }, run: () => after(closePantry) },
+  { name: 'like_ingredient', description: 'Like or unlike an ingredient, as its green heart does. Likes are kept in this browser only.',
+    inputSchema: { type: 'object', properties: { ingredient_id: { type: 'string' }, liked: { type: 'boolean', description: 'true to like, false to unlike.' } }, required: ['ingredient_id', 'liked'] },
+    run: a => likeIngredient(ingOf(a.ingredient_id).ingredient_id, !!a.liked) },
+  { name: 'get_ingredient_share_link', description: 'The link to an ingredient with the page\'s language, as its Share or Copy link gives it, for the person to send to someone. Does not copy or change anything.',
+    inputSchema: { type: 'object', properties: { ingredient_id: { type: 'string' } }, required: ['ingredient_id'] },
+    annotations: { readOnlyHint: true }, run: a => ({ ingredient_id: ingOf(a.ingredient_id).ingredient_id, url: ingredientLink(a.ingredient_id) }) },
+  { name: 'list_stores', description: 'The stores whose aisles are known, with their chain and the aisle of each section checked there, the store picked in the Store menu, and every store section. Does not change the page.',
+    inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true },
+    run: () => ({ store: store || null, stores: Object.values(D.store).map(s => ({ store_id: s.store_id, name: s.name, city: s.city, street: s.street || null, chain: D.chain[s.chain_id]?.name || s.chain_id, checked: s.checked || null,
+      aisles: Object.fromEntries(list(s.aisles).map(x => [x.aisle_key.section_id, x.aisle])) })),
+      sections: Object.values(D.section).sort((a, b) => a.position - b.position).map(x => ({ section_id: x.section_id, name: sectionName(x.section_id) })) }) },
+  { name: 'set_store', description: 'Pick the store in the Store menu; the browser remembers it. Shopping lists then follow its aisles. An empty store_id picks none.',
+    inputSchema: { type: 'object', properties: { store_id: { type: 'string' } }, required: ['store_id'] },
+    run: a => { if (a.store_id && !D.store[a.store_id]) throw new Error(`Unknown store_id '${a.store_id}'. Call list_stores for the ids.`); setStore(a.store_id); return after(() => {}); } },
   { name: 'set_zoom', description: 'Zoom the view, as the slider does: 1 shows everything, 4 is closest.',
     inputSchema: { type: 'object', properties: { zoom: { type: 'number', minimum: 1, maximum: ZMAX } }, required: ['zoom'] },
     run: a => after(() => zoomTo(Number(a.zoom))) },
@@ -1999,6 +2264,7 @@ function onlyFrom(d) {
     minimize(mini);
     loadVoices();
     localizeChrome();
+    pantryChrome();
     $('msg').hidden = true;
     readTheme();
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); wake(); });
