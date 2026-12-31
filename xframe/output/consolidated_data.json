@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "timestamp": "2026-12-31T18:05:55Z",
+  "version": 13,
+  "timestamp": "2026-12-31T23:18:14Z",
   "model": {
     "name": "Cuisine Model",
     "version": "26.12.30.3",
@@ -162,6 +162,12 @@
         "timestamp": "2026-12-31T18:05:55Z",
         "author": "unknown",
         "note": "Add recipe: Tiramisu"
+      },
+      "000000000013": {
+        "id": 13,
+        "timestamp": "2026-12-31T23:18:14Z",
+        "author": "J vanBemmel",
+        "note": "Capracotta lentil soup"
       }
     },
     "cuisine": {
@@ -6395,6 +6401,33 @@
         ],
         "c": 12,
         "v": 12
+      },
+      "chicory": {
+        "ingredient_id": "chicory",
+        "name": "Leaf chicory",
+        "category": "vegetable",
+        "animal_product": "none",
+        "peak_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "wikipedia": "https://en.wikipedia.org/wiki/Chicory",
+        "names": [
+          {
+            "language": "it",
+            "name": "Cicoria"
+          },
+          {
+            "language": "es",
+            "name": "Achicoria"
+          }
+        ],
+        "c": 13,
+        "v": 13
       }
     },
     "occasion": {
@@ -21324,6 +21357,359 @@
         "c": 12,
         "v": 12
       },
+      "zuppa-di-lenticchie-capracotta": {
+        "recipe_id": "zuppa-di-lenticchie-capracotta",
+        "name": "Capracotta lentil soup with potatoes and chicory",
+        "native_names": [
+          "zuppa di lenticchie con patate e cicoria (Italian)"
+        ],
+        "cuisine_id": "italian",
+        "summary": "Small mountain lentils from Capracotta in Upper Molise, simmered with potatoes and bitter chicory and finished with raw olive oil.",
+        "origin": {
+          "place": "Capracotta, Upper Molise, Italy",
+          "year_precision": "unknown",
+          "note": "Italy's official tourism site names lentil soup with potatoes and chicory among the dishes of Capracotta. The University of Molise's garden at Capracotta describes the local lentil, grown by hand at 1,300 to 1,400 m and listed as a traditional product of Molise, as the main ingredient of Upper Molise's traditional soups, cooked simply with water, olive oil and garlic or bay leaf. No source gives a date for the soup.",
+          "disputed": false,
+          "historic_reconstruction": false
+        },
+        "serving": {
+          "servings": 4,
+          "portion_g": 400,
+          "portion_note": "one deep bowl",
+          "prep_minutes": 15,
+          "cook_minutes": 40,
+          "difficulty": "easy"
+        },
+        "courses": [
+          "soup",
+          "main"
+        ],
+        "seasons": [
+          "autumn",
+          "winter"
+        ],
+        "occasions": [
+          "weeknight-dinner"
+        ],
+        "diets": [
+          "vegan",
+          "vegetarian",
+          "pescatarian",
+          "gluten_free",
+          "dairy_free",
+          "egg_free",
+          "nut_free",
+          "shellfish_free",
+          "sesame_free",
+          "soy_free",
+          "pork_free",
+          "alcohol_free"
+        ],
+        "techniques": [
+          "simmer",
+          "boil"
+        ],
+        "ingredients": [
+          {
+            "line_key": {
+              "position": 1
+            },
+            "ingredient_id": "brown-lentil",
+            "quantity": 300,
+            "unit": "g",
+            "preparation": "small, ideally from Capracotta, rinsed"
+          },
+          {
+            "line_key": {
+              "position": 2
+            },
+            "ingredient_id": "water",
+            "quantity": 1.5,
+            "unit": "l"
+          },
+          {
+            "line_key": {
+              "position": 3
+            },
+            "ingredient_id": "bay-leaf",
+            "quantity": 2,
+            "unit": "piece"
+          },
+          {
+            "line_key": {
+              "position": 4
+            },
+            "ingredient_id": "garlic",
+            "quantity": 2,
+            "unit": "clove",
+            "preparation": "peeled and lightly crushed"
+          },
+          {
+            "line_key": {
+              "position": 5
+            },
+            "ingredient_id": "potato",
+            "quantity": 400,
+            "unit": "g",
+            "preparation": "peeled, in 2 cm cubes"
+          },
+          {
+            "line_key": {
+              "position": 6
+            },
+            "ingredient_id": "olive-oil",
+            "quantity": 30,
+            "unit": "ml",
+            "preparation": "extra virgin"
+          },
+          {
+            "line_key": {
+              "position": 7
+            },
+            "ingredient_id": "chicory",
+            "quantity": 400,
+            "unit": "g",
+            "preparation": "leaves, washed and roughly chopped"
+          },
+          {
+            "line_key": {
+              "position": 8
+            },
+            "ingredient_id": "salt",
+            "unit": "to_taste"
+          },
+          {
+            "line_key": {
+              "position": 9
+            },
+            "ingredient_id": "chili-flake",
+            "quantity": 1,
+            "unit": "pinch",
+            "preparation": "if you like some heat",
+            "optional": true
+          },
+          {
+            "line_key": {
+              "position": 10
+            },
+            "ingredient_id": "olive-oil",
+            "quantity": 30,
+            "unit": "ml",
+            "preparation": "extra virgin, raw",
+            "group": "to serve"
+          },
+          {
+            "line_key": {
+              "position": 11
+            },
+            "ingredient_id": "bread",
+            "quantity": 4,
+            "unit": "piece",
+            "preparation": "slices of stale country bread, toasted",
+            "group": "to serve",
+            "optional": true
+          }
+        ],
+        "steps": [
+          {
+            "step_key": {
+              "step": 1
+            },
+            "instruction": "Put the lentils in a large pot with the water, bay leaves and garlic, bring to the boil and lower the heat to a simmer.",
+            "minutes": 10
+          },
+          {
+            "step_key": {
+              "step": 2
+            },
+            "instruction": "Add the potatoes and the first olive oil and simmer, partly covered, until the lentils are tender and the potatoes soft.",
+            "minutes": 20
+          },
+          {
+            "step_key": {
+              "step": 3
+            },
+            "instruction": "Meanwhile boil the chicory in salted water for 5 minutes to soften its bitterness, then drain it.",
+            "minutes": 8
+          },
+          {
+            "step_key": {
+              "step": 4
+            },
+            "instruction": "Stir the chicory into the soup, season with salt and the chili if using, and simmer 5 minutes more. Take out the bay leaves and garlic, and add a little hot water if the soup is too thick.",
+            "minutes": 5
+          },
+          {
+            "step_key": {
+              "step": 5
+            },
+            "instruction": "Lay the toasted bread, if using, in deep bowls, ladle the soup over it and pour the raw olive oil on top.",
+            "minutes": 2
+          }
+        ],
+        "wine_pairings": [
+          {
+            "pairing_key": {
+              "wine_style_id": "chianti-classico"
+            },
+            "basis": "complement",
+            "rationale": "Sangiovese's acidity and cherry fruit lift the earthy lentils and the bitter chicory."
+          },
+          {
+            "pairing_key": {
+              "wine_style_id": "cotes-du-rhone"
+            },
+            "basis": "complement",
+            "rationale": "A soft Grenache blend matches the soup's earthiness without much tannin."
+          }
+        ],
+        "alcohol_free_pairings": [
+          "Sparkling water with a slice of lemon"
+        ],
+        "images": [
+          {
+            "image_key": {
+              "position": 1
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lentil_soup_from_Sicily.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Lentil_soup_from_Sicily.jpg",
+            "author": "Emna Mizouni",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "caption": "An Italian lentil soup of small brown lentils with croutons; this bowl is from Sicily."
+          },
+          {
+            "image_key": {
+              "position": 2
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Capracotta.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Capracotta.jpg",
+            "author": "Lucadideo",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "caption": "Capracotta, the mountain village in Upper Molise where the lentils are grown."
+          }
+        ],
+        "sources": [
+          "italia-it-molise-dishes",
+          "unimol-capracotta-lentil"
+        ],
+        "contributions": [
+          {
+            "contribution_key": {
+              "position": 1
+            },
+            "date": "2026-12-31",
+            "change": "added"
+          }
+        ],
+        "translations": [
+          {
+            "translation_key": {
+              "language": "it"
+            },
+            "name": "Zuppa di lenticchie di Capracotta con patate e cicoria",
+            "summary": "Le piccole lenticchie di montagna di Capracotta, nell'Alto Molise, cotte con patate e cicoria amara e condite con olio d'oliva a crudo.",
+            "portion_note": "un piatto fondo",
+            "steps": [
+              "Mettete le lenticchie in una pentola capiente con l'acqua, l'alloro e l'aglio, portate a bollore e abbassate la fiamma.",
+              "Aggiungete le patate e il primo olio e fate sobbollire, semicoperto, finché le lenticchie sono tenere e le patate morbide.",
+              "Nel frattempo lessate la cicoria in acqua salata per 5 minuti per smorzarne l'amaro, poi scolatela.",
+              "Unite la cicoria alla zuppa, salate, aggiungete il peperoncino se lo usate e fate cuocere ancora 5 minuti. Togliete alloro e aglio e, se la zuppa è troppo densa, allungatela con poca acqua calda.",
+              "Mettete il pane tostato, se lo usate, nei piatti fondi, versateci sopra la zuppa e completate con l'olio a crudo."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "piccole, meglio se di Capracotta, sciacquate"
+              },
+              {
+                "position": 4,
+                "preparation": "sbucciato e leggermente schiacciato"
+              },
+              {
+                "position": 5,
+                "preparation": "sbucciate, a cubetti di 2 cm"
+              },
+              {
+                "position": 6,
+                "preparation": "extravergine"
+              },
+              {
+                "position": 7,
+                "preparation": "le foglie, lavate e tagliate grossolanamente"
+              },
+              {
+                "position": 9,
+                "preparation": "se vi piace il piccante"
+              },
+              {
+                "position": 10,
+                "preparation": "extravergine, a crudo",
+                "group": "per servire"
+              },
+              {
+                "position": 11,
+                "preparation": "fette di pane casereccio raffermo, tostate",
+                "group": "per servire"
+              }
+            ]
+          },
+          {
+            "translation_key": {
+              "language": "es"
+            },
+            "name": "Sopa de lentejas de Capracotta con patatas y achicoria",
+            "summary": "Las pequeñas lentejas de montaña de Capracotta, en el Alto Molise, cocidas con patatas y achicoria amarga y terminadas con aceite de oliva en crudo.",
+            "portion_note": "un plato hondo",
+            "steps": [
+              "Pon las lentejas en una olla grande con el agua, el laurel y el ajo, lleva a ebullición y baja el fuego.",
+              "Añade las patatas y el primer aceite y deja cocer a fuego suave, medio tapado, hasta que las lentejas estén tiernas y las patatas blandas.",
+              "Mientras tanto, hierve la achicoria en agua con sal 5 minutos para suavizar su amargor y escúrrela.",
+              "Incorpora la achicoria a la sopa, sala, añade la guindilla si la usas y cuece 5 minutos más. Retira el laurel y el ajo y, si la sopa está demasiado espesa, añade un poco de agua caliente.",
+              "Pon el pan tostado, si lo usas, en platos hondos, sirve la sopa encima y termina con el aceite en crudo."
+            ],
+            "lines": [
+              {
+                "position": 1,
+                "preparation": "pequeñas, mejor de Capracotta, enjuagadas"
+              },
+              {
+                "position": 4,
+                "preparation": "pelado y ligeramente aplastado"
+              },
+              {
+                "position": 5,
+                "preparation": "peladas, en dados de 2 cm"
+              },
+              {
+                "position": 6,
+                "preparation": "virgen extra"
+              },
+              {
+                "position": 7,
+                "preparation": "las hojas, lavadas y troceadas"
+              },
+              {
+                "position": 9,
+                "preparation": "si te gusta el picante"
+              },
+              {
+                "position": 10,
+                "preparation": "virgen extra, en crudo",
+                "group": "para servir"
+              },
+              {
+                "position": 11,
+                "preparation": "rebanadas de pan de pueblo del día anterior, tostadas",
+                "group": "para servir"
+              }
+            ]
+          }
+        ],
+        "c": 13,
+        "v": 13
+      },
       "tuhu": {
         "recipe_id": "tuhu",
         "name": "Tuh'u (Babylonian lamb and beet stew)",
@@ -23614,6 +24000,38 @@
         "note": "Named by Wikipedia as the first cookbook with a tiramisu recipe. Cited through the Wikipedia article; the book itself was not read for this data.",
         "c": 12,
         "v": 12
+      },
+      "italia-it-molise-dishes": {
+        "source_id": "italia-it-molise-dishes",
+        "title": "Prodotti tipici del Molise: tra pasta e guanciale",
+        "kind": "website",
+        "published": {
+          "author": "Italia.it (Ministero del Turismo and ENIT)"
+        },
+        "link": {
+          "url": "https://www.italia.it/it/molise/cosa-fare/prodotti-piatti-tipici-molise",
+          "accessed": "2026-12-31"
+        },
+        "verified": true,
+        "note": "Italy's official tourism site names lentil soup with potatoes and chicory (zuppa di lenticchie con patate e cicoria) among the dishes of Capracotta, in Upper Molise.",
+        "c": 13,
+        "v": 13
+      },
+      "unimol-capracotta-lentil": {
+        "source_id": "unimol-capracotta-lentil",
+        "title": "The Ice Lentil",
+        "kind": "website",
+        "published": {
+          "author": "Giardino della Flora Appenninica di Capracotta, University of Molise"
+        },
+        "link": {
+          "url": "https://giardinocapracotta.unimol.it/en/flora-appenninica/vicia-lens-l-coss-germ-lenticchia-di-capracotta/",
+          "accessed": "2026-12-31"
+        },
+        "verified": true,
+        "note": "The Capracotta lentil, a traditional agri-food product (PAT) of Molise, grown by hand at 1,300 to 1,400 m and a winter staple when snow cut the village off; cooks in 20 to 25 minutes without soaking and is the main ingredient of Upper Molise's traditional soups, made with water, extra virgin olive oil and garlic or bay leaf.",
+        "c": 13,
+        "v": 13
       }
     },
     "wine_style": {

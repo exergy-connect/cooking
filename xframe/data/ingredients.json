@@ -4124,6 +4124,31 @@
           "name": "Vino de Marsala"
         }
       ]
+    },
+    {
+      "ingredient_id": "chicory",
+      "name": "Leaf chicory",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Chicory",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cicoria"
+        },
+        {
+          "language": "es",
+          "name": "Achicoria"
+        }
+      ]
     }
   ]
 }
