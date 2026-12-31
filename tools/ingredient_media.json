@@ -1,11 +1,18 @@
 {
  "aji-limo": {
-  "title": "Ají limo",
-  "article": "Ají limo",
-  "missing": true,
-  "image": null,
-  "extract": "",
-  "photo": null
+  "title": "Capsicum chinense",
+  "article": "Capsicum chinense",
+  "missing": false,
+  "image": "Habanero_chile_-_fruits_(aka).jpg",
+  "extract": "Capsicum chinense, commonly known as a \"habanero-type pepper\", is a species of chili pepper native to the Americas. C. chinense varieties are well known for their unique flavors and, in many cases, exceptional heat. The hottest peppers in the world are members of this species, with a Scoville heat unit score of 2.69 million measured in the C. chinense cultivar Pepper X in 2023.\nSome taxonomists consider C. chinense to be within the species C. annuum, and they are a member of the C. annuum complex; however, C. chinense and C. annuum pepper plants can sometimes be distinguished by the number of flowers or fruit per node – two to five for C. chinense and one for C. annuum – though this method is not always accurate.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Habanero_chile_-_fruits_%28aka%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Habanero_chile_-_fruits_(aka).jpg",
+   "author": "André Karwath aka Aka",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "description": "This image shows Habanero fruits (Capsicum chinense)."
+  }
  },
  "allspice": {
   "title": "Allspice",
@@ -203,11 +210,11 @@
   }
  },
  "baking-soda": {
-  "title": "Sodium bicarbonate",
-  "article": "Sodium bicarbonate",
+  "title": "de:Natriumhydrogencarbonat",
+  "article": "de:Natriumhydrogencarbonat",
   "missing": false,
   "image": "SodiumBicarbonate.svg",
-  "extract": "Sodium bicarbonate (IUPAC name: sodium hydrogen carbonate), commonly known as baking soda or saleratus, is a chemical compound with the chemical formula NaHCO3. It is a salt composed of a sodium cation (Na+) and a bicarbonate anion (HCO3−).\nSodium bicarbonate is a white solid that is crystalline but often appears as a fine powder. It has a slightly salty, alkaline taste resembling that of sodium carbonate (\"washing soda\").",
+  "extract": "Natriumhydrogencarbonat (Trivialname: Natron) hat die Summenformel NaHCO3, ist ein Natriumsalz der Kohlensäure und zählt zu den Hydrogencarbonaten. Gelegentlich werden für Natriumhydrogencarbonat auch die veralteten und chemisch unzutreffenden Trivialnamen doppeltkohlensaures Natron und Natriumbicarbonat (auch kurz NaBi) verwendet. Im Handel wird es auch unter den Bezeichnungen Speisesoda, Backsoda, Backnatron, Speisenatron sowie Markennamen wie Kaiser-Natron und Bullrich-Salz angeboten. Alltägliche Anwendungen umfassen die Nutzung als Backpulver, als Hausmittel gegen Sodbrennen oder, zusammen mit Essig oder anderen Säuren, gegen Ablagerungen und daraus entstehende Gerüche.",
   "photo": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/SodiumBicarbonate.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:SodiumBicarbonate.svg",
@@ -308,7 +315,7 @@
   }
  },
  "beef-chuck": {
-  "title": "Beef chuck",
+  "title": "Chuck steak",
   "article": "Chuck steak",
   "missing": false,
   "image": "BeefCutChuck.png",
@@ -338,18 +345,18 @@
   }
  },
  "beef-sirloin": {
-  "title": "Sirloin steak",
-  "article": "Sirloin steak",
+  "title": "Steak",
+  "article": "Steak",
   "missing": false,
-  "image": "US_Beef_cuts.svg",
-  "extract": "In American butchery, the sirloin steak is a cut of beef from the sirloin, the subprimal posterior to the short loin where the  T-bone, porterhouse, and strip steaks are cut.  The sirloin is divided into several parts.\nThe top sirloin is the most prized part and is sold under that name. The bottom sirloin, which is less tender and much larger, is typically sold simply as \"sirloin steak\".",
+  "image": "Steak_with_shitaki_mushrooms.jpg",
+  "extract": "A steak is a cut of meat sliced across muscle fibers, sometimes including a bone. It is normally grilled or fried, and can be diced or cooked in sauce. In some cases, like in the dish steak tartare, the meat is eaten raw.\nSteaks are most commonly cut from cattle (beefsteak), but can also be cut from bison, buffalo, camel, goat, horse, kangaroo, sheep, ostrich, pigs, turkey, and deer, as well as various types of fish, especially salmon and large fish such as swordfish, shark, and marlin.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/US_Beef_cuts.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:US_Beef_cuts.svg",
-   "author": "Ysangkok",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Steak_with_shitaki_mushrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg",
+   "author": "Jon Sullivan",
    "license": "Public domain",
    "license_url": "",
-   "description": "Beef Cuts - Where They Come From"
+   "description": "Image title: Steak with shitaki mushrooms Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pictures/steak-with-shitaki-mushrooms.jpg.html"
   }
  },
  "beef-stock": {
@@ -638,20 +645,34 @@
   }
  },
  "calabrian-chili-paste": {
-  "title": "Calabrian chili pepper",
-  "article": "Calabrian chili pepper",
-  "missing": true,
-  "image": null,
-  "extract": "",
-  "photo": null
+  "title": "it:Peperoncino",
+  "article": "it:Peperoncino",
+  "missing": false,
+  "image": "Madame_Jeanette_and_other_chillies.jpg",
+  "extract": "Il peperoncino è il nome comune dato alla bacca ottenuta da alcune varietà piccanti del genere di piante Capsicum utilizzata principalmente come condimento.\nPur provenendo dal medesimo genere del peperone, il peperoncino se ne differenzia poiché contiene la capsaicina, un composto chimico presente in diverse concentrazioni a seconda delle varietà, responsabile della piccantezza della bacca. La piccantezza di un peperoncino si indica utilizzando la scala di Scoville, che misura la quantità di capsaicina contenuta (16 unità di Scoville sono equivalenti a una parte di capsaicina per milione).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Madame_Jeanette_and_other_chillies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Image showing relative sizes of chillies: green bird's eye, yellow Madame Jeanette, red cayenne. All three chillies were bought at a regular supermarket in the Netherlands."
+  }
  },
  "campari": {
-  "title": "Campari",
-  "article": "Campari",
+  "title": "Negroni",
+  "article": "Negroni",
   "missing": false,
-  "image": null,
-  "extract": "Campari (Italian: [kamˈpaːri]) is an Italian alcoholic liqueur, considered an apéritif of the bitter variety (and not an amaro) by Italians, while considered an apéritif of the amaro variety by Americans, obtained from the infusion of herbs and fruit (including chinotto and cascarilla) in alcohol and water. It is a type of bitters, characterised by its dark red colour. It is produced by the Campari Group, a multinational company based in Italy.",
-  "photo": null
+  "image": "Cóctel_Negroni_Campari.jpg",
+  "extract": "A Negroni is an Italian cocktail, made of equal parts gin, vermouth rosso (red, semi-sweet), and Campari, generally served with ice, and commonly garnished with an orange slice or orange peel. It is considered an apéritif.\nThe drink has been documented in Italy since the late 1940s, and became popular in the 1950s, but the origin is uncertain, and early recipes differ somewhat from the modern standard; see § History for details. Early recipes were either these three ingredients served straight up (in a cocktail glass or coupe, no ice), or were served long (over ice with soda).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/C%C3%B3ctel_Negroni_Campari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3ctel_Negroni_Campari.jpg",
+   "author": "Desdealbert00",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Cóctel Negroni Campari"
+  }
  },
  "carnaroli-rice": {
   "title": "Carnaroli",
@@ -924,12 +945,19 @@
   }
  },
  "cocoa-powder": {
-  "title": "Cocoa solids",
-  "article": "Cocoa solids",
+  "title": "Cocoa bean",
+  "article": "Cocoa bean",
   "missing": false,
-  "image": null,
-  "extract": "Cocoa solids may refer to:",
-  "photo": null
+  "image": "Cocoa_Pods.JPG",
+  "extract": "The cocoa bean, also known as cocoa () or cacao (), is the dried and fully fermented seed of Theobroma cacao, the cacao tree. Due to its high fat content, the bean can be ground into a liquor, from which cocoa butter and cocoa powder are extracted. Cacao trees are native to the Amazon rainforest. They are the basis of chocolate and Mesoamerican foods including tejate, an indigenous Mexican drink.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cocoa_Pods.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Pods.JPG",
+   "author": "Photo by Medicaster.",
+   "license": "Public domain",
+   "license_url": "",
+   "description": "A cacao tree with fruit pods in various stages of ripening. Taken on the Big Island (Hawaii) in the botanical gardens."
+  }
  },
  "coriander-leaf": {
   "title": "Coriander",
@@ -977,18 +1005,18 @@
   }
  },
  "corn-husk": {
-  "title": "Husk",
-  "article": "Husk",
+  "title": "Tamale",
+  "article": "Tamale",
   "missing": false,
-  "image": "Involucre_d'un_noisetier_de_Bysance.jpg",
-  "extract": "In botany, a husk (or hull) is the outer shell or coating of a seed. In the United States, the term husk often refers to the leafy outer covering of an ear of maize (corn) as it grows on the plant. Literally, a husk or hull includes the protective outer covering of a seed, fruit, or vegetable. \nIt can also refer to the exuvia of insects or other small animals left behind after moulting.",
+  "image": "Tamal_oaxaqueño.jpg",
+  "extract": "A tamal or tamale is a traditional Mesoamerican dish made of masa, a dough made from nixtamalized corn, which is steamed in a corn husk or banana leaves. The wrapping can either be discarded prior to eating or used as a plate. Tamales can be filled with meats, cheeses, fruits, vegetables, herbs, chilies, or any preparation according to taste, and both the filling and the cooking liquid may be seasoned.\nTamale is an anglicized version of the Spanish word tamal (plural: tamales).",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Involucre_d%27un_noisetier_de_Bysance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Involucre_d%27un_noisetier_de_Bysance.jpg",
-   "author": "Wagner2005",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "description": "Bristly involucre (husk) 4 cm diameter, which encloses 7 nuts, of Corylus colurna (Turkish Hazel), lying in a street of downtown Nantes."
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tamal_oaxaque%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+   "author": "Georgina Meneses",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Tamal oaxaqueño de pollo, alimento tradicional mexicano."
   }
  },
  "corn-tortilla": {
@@ -1232,18 +1260,18 @@
   }
  },
  "dried-fig": {
-  "title": "Common fig",
-  "article": "Fig",
+  "title": "Dried fruit",
+  "article": "Dried fruit",
   "missing": false,
-  "image": "Ficus_carica_L,_1771.jpg",
-  "extract": "The fig is the edible fruit of Ficus carica (the common fig), a species of tree or shrub in the flowering plant family Moraceae, native to the Mediterranean region, and to western and southern Asia. It has been cultivated since ancient times and is now widely grown throughout the world. Ficus carica is the type species of the genus Ficus, which comprises over 800 tropical and subtropical plant species.\nThe fig plant is a deciduous tree or large shrub, growing up to 7–10 m (23–33 ft) tall, with smooth white bark.",
+  "image": "DriedfruitS.jpg",
+  "extract": "Dried fruit is fruit from which the majority of the original water content has been removed prior to cooking or being eaten on its own. Drying may occur either naturally, by sun, through the use of industrial dehydrators, or by freeze drying. Dried fruit has a long tradition of use dating to the fourth millennium BC in Mesopotamia, and is valued for its sweet taste, nutritional content, and long shelf life.\nIn the 21st century, dried fruit consumption is widespread worldwide.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ficus_carica_L%2C_1771.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L,_1771.jpg",
-   "author": "Trew, C.J",
-   "license": "Public domain",
-   "license_url": "",
-   "description": "Trew, C.J., Plantae selectae quarum imagines ad exemplaria naturalia Londini, in hortis curiosorum nutrit, vol. 8: t. 73 (1771) [G.D. Ehret]"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/DriedfruitS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:DriedfruitS.jpg",
+   "author": "Gilabrand (talk)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "description": "Dried fruit and nuts on a platter, traditionally eaten on Tu Bishvat."
   }
  },
  "dried-shrimp": {
@@ -1262,18 +1290,18 @@
   }
  },
  "dry-sherry": {
-  "title": "Sherry",
-  "article": "Sherry",
+  "title": "Amontillado",
+  "article": "Amontillado",
   "missing": false,
-  "image": "DO_Jerez_location.svg",
-  "extract": "Sherry (Spanish: Jerez [xeˈɾeθ]) is a fortified wine produced from white grapes grown around the city of Jerez de la Frontera in Andalusia, Spain. Sherry is a drink produced in a variety of styles made primarily from the Palomino grape, ranging from light versions similar to white table wines, such as Manzanilla and fino, to darker and heavier versions that have been allowed to oxidise as they age in barrel, such as Amontillado and oloroso. Sweet dessert wines are also made from Pedro Ximénez or Moscatel grapes, and are sometimes blended with Palomino-based sherries.\nUnder the official name of Jerez-Xérès-Sherry, it is one of Spain's wine regions, a Denominación de Origen Protegida (DOP).",
+  "image": "Amontillado_sherry.jpg",
+  "extract": "Amontillado (Spanish pronunciation: [amontiˈʎaðo]) is a variety of sherry wine characterised by being darker than fino sherry, but lighter than oloroso sherry. Amontillado wine is named after the Montilla municipality, in Andalusia, Spain, where the style of sherry originated in the 18th century; commercially, the name \"Amontillado\" is used as a measure of colour to label any style of sherry that lay between the categories of fino and oloroso.\nAn Amontillado sherry begins as a fino, fortified to approximately 15.5% alcohol with a cap of flor yeast limiting its exposure to the air. A cask of fino is considered to be amontillado if the layer of flor fails to develop adequately, is intentionally killed by additional fortification, or is allowed to die off through non-replenishment.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/DO_Jerez_location.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:DO_Jerez_location.svg",
-   "author": "Té y kriptonita",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Amontillado_sherry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Amontillado_sherry.jpg",
+   "author": "Agne27",
    "license": "CC BY-SA 3.0",
-   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "description": "Localización de la DO Jerez-Xérèx-Sherry. Véase file:Vinos DO de España.png para más información."
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "description": "Spanish fortified wine"
   }
  },
  "egg": {
@@ -1367,18 +1395,18 @@
   }
  },
  "fig": {
-  "title": "Common fig",
-  "article": "Fig",
+  "title": "de:Echte Feige",
+  "article": "de:Echte Feige",
   "missing": false,
-  "image": "Ficus_carica_L,_1771.jpg",
-  "extract": "The fig is the edible fruit of Ficus carica (the common fig), a species of tree or shrub in the flowering plant family Moraceae, native to the Mediterranean region, and to western and southern Asia. It has been cultivated since ancient times and is now widely grown throughout the world. Ficus carica is the type species of the genus Ficus, which comprises over 800 tropical and subtropical plant species.\nThe fig plant is a deciduous tree or large shrub, growing up to 7–10 m (23–33 ft) tall, with smooth white bark.",
+  "image": "Ficus_carica_Feigen_am_Baum_001.JPG",
+  "extract": "Die Echte Feige (Ficus carica), auch Feigenbaum und kurz auch Feige (von mittelhochdeutsch vīge) genannt, ist eine Pflanzenart aus der Gattung der Feigen (Ficus). Sie zählt zu den ältesten domestizierten Nutzpflanzen und wird vor allem im Mittelmeerraum angebaut. Sie hat wie alle Feigen eine komplexe Bestäubungsökologie. Die Frucht der Echten Feige wird ebenfalls Feige (mittelhochdeutsch vīge) genannt.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ficus_carica_L%2C_1771.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L,_1771.jpg",
-   "author": "Trew, C.J",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ficus_carica_Feigen_am_Baum_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_Feigen_am_Baum_001.JPG",
+   "author": "Janericloebe",
    "license": "Public domain",
    "license_url": "",
-   "description": "Trew, C.J., Plantae selectae quarum imagines ad exemplaria naturalia Londini, in hortis curiosorum nutrit, vol. 8: t. 73 (1771) [G.D. Ehret]"
+   "description": "Ast der Echten Feige (Ficus carica)"
   }
  },
  "fish-sauce": {
@@ -1412,19 +1440,12 @@
   }
  },
  "flour": {
-  "title": "Flour",
-  "article": "Flour",
+  "title": "Wheat flour",
+  "article": "Wheat flour",
   "missing": false,
-  "image": "Soy_powder.jpg",
-  "extract": "Flour is a powder used to make many different foods, including baked goods, as well as thickening dishes. It is made by grinding grains, beans, nuts, seeds, roots, or vegetables using a mill.\nCereal flour, particularly wheat flour, is the main ingredient of bread, which is a staple food for many cultures. Archaeologists have found evidence of humans making cereal flour over 32,000 years ago.",
-  "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Soy_powder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Soy_powder.jpg",
-   "author": "Tiia Monto",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "description": "Soy powder."
-  }
+  "image": null,
+  "extract": "Wheat flour is a powder made from the grinding of common wheat used for human consumption. Wheat varieties are called \"soft\" or \"weak\" if gluten content is low, and are called \"hard\" or \"strong\" if they have high gluten content. Hard flour, or bread flour, is high in gluten, with 12% to 14% gluten content, and its dough has elastic toughness that holds its shape well once baked. Soft flour is comparatively low in gluten and thus results in a loaf with a finer, crumbly texture.",
+  "photo": null
  },
  "garaetteok": {
   "title": "Garae-tteok",
@@ -1727,12 +1748,19 @@
   }
  },
  "kashmiri-chili": {
-  "title": "Kashmiri chilli",
-  "article": "Kashmiri chilli",
-  "missing": true,
-  "image": null,
-  "extract": "",
-  "photo": null
+  "title": "Chili powder",
+  "article": "Chili powder",
+  "missing": false,
+  "image": "BolivianChilePowder2.JPG",
+  "extract": "Chili powder (also spelled chile, chilli, or, alternatively, powdered chili) is the dried, pulverized fruit of one or more varieties of chili pepper, sometimes with the addition of other spices (in which case it is also sometimes known as chili powder blend or chili seasoning mix). It is used as a spice (or spice blend) to add pungency (piquancy) and flavor to culinary dishes. In American English, the spelling is usually \"chili\"; In British English, \"chilli\" (with two \"l\"s) is used consistently.\nChili powder is used in many different cuisines, including American (particularly Tex-Mex), Chinese, Indian, Sri Lankan, Bangladeshi, Mexican, Nigerian, Portuguese, Vietnamese and Thai.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/BolivianChilePowder2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:BolivianChilePowder2.JPG",
+   "author": "User JoeCarrasco on en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "description": "Chile Powder for sale in Bolivia"
+  }
  },
  "kasuri-methi": {
   "title": "Fenugreek",
@@ -1915,18 +1943,18 @@
   }
  },
  "lime": {
-  "title": "Lime (fruit)",
-  "article": "Lime (fruit)",
+  "title": "Persian lime",
+  "article": "Persian lime",
   "missing": false,
-  "image": "Lime_Blossom.jpg",
-  "extract": "A lime is the fruit of several species of citrus, most of which are hybrids within the genus Citrus (family Rutaceae). Limes are generally small, round to oval fruits with green flesh and skin and a distinct sour taste due to their high citric acid content. They are widely cultivated in tropical and subtropical regions for culinary, medicinal, and ornamental purposes.\nThe term \"lime\" is used for a variety of citrus fruits, including the key lime (Citrus × aurantiifolia), Persian lime (Citrus × latifolia), kaffir lime (Citrus hystrix), finger lime (Citrus australasica), blood lime (hybrid), and desert lime among others.",
+  "image": "Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_(24612312943).jpg",
+  "extract": "Persian lime (Citrus × latifolia), also known by other common names such as seedless lime, Bearss lime, and Tahiti lime, is a citrus fruit species of hybrid origin, known only in cultivation. The Persian lime is a triploid cross between Key lime (Citrus × aurantiifolia) and lemon (Citrus × limon).\nAlthough there are other citrus species that are referred to as \"limes\", the Persian lime is the most widely cultivated lime species commercially, and accounts for the largest share of the fruits sold as limes. The fruit turns yellow as it ripens, but it is universally sold while still green.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lime_Blossom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg",
-   "author": "Prosthetic Head",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "description": "Lime and blossom growing in Valencia, south Spain. Photo taken November 2007."
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_%2824612312943%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Starr-140117-3997-Citrus_latifolia-Tahitian_fruit_and_leaves-Hawea_Pl_Olinda-Maui_(24612312943).jpg",
+   "author": "Forest and Kim Starr",
+   "license": "CC BY 3.0 us",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+   "description": "Citrus latifolia (Tahitian lime, Bearss lime, Persian lime) Tahitian fruit and leaves at Hawea Pl Olinda, Maui, Hawaii. January 17, 2014 #140117-3997 Image Use Policy Also known as Citrus x latifolia."
   }
  },
  "maraschino-cherry": {
@@ -2005,12 +2033,19 @@
   }
  },
  "mexican-chocolate": {
-  "title": "Mexican chocolate",
-  "article": "Mexican chocolate",
-  "missing": true,
-  "image": null,
-  "extract": "",
-  "photo": null
+  "title": "Chocolate",
+  "article": "Chocolate",
+  "missing": false,
+  "image": "Three_Bars_(1).jpg",
+  "extract": "Chocolate is a food made from roasted and ground cocoa beans. It can be a liquid, solid, or paste. It is eaten on its own and used to flavor other foods.\nCocoa beans are the processed seeds of the cacao tree (Theobroma cacao).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Three_Bars_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg",
+   "author": "Lynnereal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Philip Marks Chocolates: Dark Bar, Milk Bar, White Bar"
+  }
  },
  "mexican-oregano": {
   "title": "Lippia graveolens",
@@ -2433,18 +2468,18 @@
   }
  },
  "pork-shoulder": {
-  "title": "Pork shoulder",
-  "article": "Cut of pork",
+  "title": "Boston butt",
+  "article": "Boston butt",
   "missing": false,
-  "image": "British_Pork_Cuts.svg",
-  "extract": "The cuts of pork are the different parts of the pig which are consumed as food by humans. The terminology and extent of each cut varies from country to country. There are between four and six primal cuts, which are the large parts in which the pig is first cut: the shoulder (blade and picnic), loin, belly (spare ribs and side) and leg. These are often sold wholesale, as are other parts of the pig with less meat, such as the head, feet and tail.",
+  "image": "Boston_butt_,_boneless,_tied.jpg",
+  "extract": "A Boston butt is a slightly wedge-shaped portion cut of the pork shoulder located above the standard picnic cut. It includes the blade bone or may be sold as a boneless “lean butt,” and it can be used as a substitute for tenderloin in certain preparations. The pork shoulder is generally classified as a primal cut, with the picnic and butt portions considered sub-primal cuts. Some sources, however, refer to the butt itself as a primary cut.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/British_Pork_Cuts.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:British_Pork_Cuts.svg",
-   "author": "GameKeeper",
-   "license": "Public domain",
-   "license_url": "",
-   "description": "These are the common British cuts of pork. .mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:u"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Boston_butt_%2C_boneless%2C_tied.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_butt_,_boneless,_tied.jpg",
+   "author": "Mark Miller",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "A boneless Boston butt roast, tied and ready for roasting"
   }
  },
  "potato": {
@@ -2523,18 +2558,18 @@
   }
  },
  "rabbit": {
-  "title": "Rabbit meat",
-  "article": "Rabbit",
+  "title": "Hasenpfeffer",
+  "article": "Hasenpfeffer",
   "missing": false,
-  "image": "Oryctolagus_cuniculus_Rcdo.jpg",
-  "extract": "Rabbits, or bunnies, are small mammals in the family Leporidae (which also includes the hares), which is in the order Lagomorpha (which also includes pikas). They are familiar throughout the world as a small herbivore, a prey animal, a domesticated form of livestock, and a pet, having a widespread effect on ecologies and cultures. The most widespread rabbit genera are Oryctolagus and Sylvilagus. The former, Oryctolagus, includes the European rabbit, Oryctolagus cuniculus, which is the ancestor of the hundreds of breeds of domestic rabbit and has been introduced on every continent except Antarctica.",
+  "image": "Hasenpfeffer.jpg",
+  "extract": "Hasenpfeffer is a traditional stew in German cuisine and in Dutch cuisine, which in the last case is known as Hazenpeper, and in either case being made from marinated hare or rabbit meat, cut into stewing-meat sized pieces and braised with onions and a marinade made from wine and vinegar.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Oryctolagus_cuniculus_Rcdo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg",
-   "author": "JM Ligero Loarte",
-   "license": "CC BY 3.0",
-   "license_url": "https://creativecommons.org/licenses/by/3.0",
-   "description": "Oryctolagus cuniculus, rabbit"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Hasenpfeffer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Hasenpfeffer.jpg",
+   "author": "pommru",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "description": "Hasenpfeffer"
   }
  },
  "raisin": {
@@ -2898,12 +2933,19 @@
   }
  },
  "snail": {
-  "title": "Escargot",
-  "article": "Snails as food",
+  "title": "Helix pomatia",
+  "article": "Helix pomatia",
   "missing": false,
-  "image": null,
-  "extract": "",
-  "photo": null
+  "image": "Helix_pomatia_89a.jpg",
+  "extract": "Helix pomatia, known as the Roman snail, or Burgundy snail, is a species of large, air-breathing stylommatophoran land snail belonging to the family Helicidae and native to Europe. It is characterized by a globular brown shell.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Helix_pomatia_89a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg",
+   "author": "Waugsberg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "description": "Weinbergschnecke, Helix pomatia"
+  }
  },
  "soup-soy-sauce": {
   "title": "Guk-ganjang",
@@ -3341,33 +3383,33 @@
   }
  },
  "water": {
-  "title": "Water",
-  "article": "Water",
+  "title": "Tap water",
+  "article": "Tap water",
   "missing": false,
-  "image": "H2O_2D_labelled.svg",
-  "extract": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties.",
+  "image": "Wasserhahn.jpg",
+  "extract": "Tap water (also known as running water, piped water or municipal water) is water supplied through a tap, a water dispenser valve. In many countries, tap water usually has the quality of drinking water. Tap water is commonly used for drinking, cooking, and washing. Indoor tap water is distributed through indoor plumbing, which has been around since antiquity but was available to very few people until the second half of the 19th century when it began to spread in popularity in what are now developed countries.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/H2O_2D_labelled.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:H2O_2D_labelled.svg",
-   "author": "Dan Craggs",
-   "license": "Public domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Wasserhahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Wasserhahn.jpg",
+   "author": "Matthew Bowden www.digitallyrefreshing.com",
+   "license": "Attribution",
    "license_url": "",
-   "description": "Water molecule with bond lengths and angles, based upon File:Water-2D-labelled.png by Benjah-bmm27"
+   "description": "Faucet"
   }
  },
  "white-fish": {
-  "title": "Corvina",
-  "article": "Corvina",
+  "title": "European seabass",
+  "article": "European seabass",
   "missing": false,
-  "image": "VIVC2863_CORVINA_VERONESE_Cluster_in_the_field_19664.jpg",
-  "extract": "Corvina is an Italian wine grape variety that is sometimes also referred to as Corvina Veronese or Cruina. The total global wine-growing area in 2010 was 7,495 hectares (18,520 acres), all of which is grown in the Veneto region of northeast Italy, except for 19 hectares (47 acres) planted in Argentina. Corvina is used with several other grapes to create the light red regional wines Bardolino and Valpolicella that have a mild fruity flavor with hints of almond. These blends include Corvinone, Rondinella, and Molinara, and Rossignola for the latter wine.",
+  "image": "Sealife,_Bray,_Ireland._(6985874908).jpg",
+  "extract": "European seabass (Dicentrarchus labrax), also known as branzino, European bass, sea bass, common bass, white bass, capemouth, white salmon, white mullet, sea dace, levrek or loup de mer, or lavraki (λαβράκι) is a primarily ocean-going fish native to the waters off Europe's western and southern and Africa's northern coasts, though it can also be found in shallow coastal waters and river mouths during the summer months and late autumn. It is one of only six species in its family, Moronidae, collectively called the temperate basses.\nIt is fished and raised commercially and is considered the most important fish currently cultured in the Mediterranean. In Ireland and the United Kingdom, the popular restaurant fish sold and consumed as sea bass is exclusively the European bass.",
   "photo": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/VIVC2863_CORVINA_VERONESE_Cluster_in_the_field_19664.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:VIVC2863_CORVINA_VERONESE_Cluster_in_the_field_19664.jpg",
-   "author": "Please note: This photo can be reproduced. Please quote the source as indicated below: Ursula Brühl, Julius Kühn-Institut (JKI) Bundesforschungsinstitut für Kulturpflanzen Institut für Rebenzüchtung Geilweilerhof - 76833 Siebeldingen - GERMANY",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "description": "A grape of the Italian grape variety Corvina Veronese"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sealife%2C_Bray%2C_Ireland._%286985874908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Sealife,_Bray,_Ireland._(6985874908).jpg",
+   "author": "Miguel Mendez from Malahide, Ireland",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "description": "Camera: Sony NEX-5n Lens: Sony DT 50mm f/1.8 (with the LA-EA2 adapter) Wanted to test my new LA-EA2 and, what can I say, it rocks. It makes the NEX bulkier but you can always leave it at home when traveling and put a Sigma 30mm, making it a truly modular system. Very happy with the PDAF speed and ac"
   }
  },
  "white-onion": {
