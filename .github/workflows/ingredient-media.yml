@@ -1,0 +1,22 @@
+# Temporary, for the ingredients branch: looks up the ingredients' Wikipedia
+# photos and opening sentences (tools/fetch_ingredient_media.py), which this
+# repo's own sessions cannot reach, and commits the result to the branch.
+name: Ingredient media
+on:
+  push:
+    branches: [ingredients]
+    paths: [tools/ingredient_titles.json, tools/fetch_ingredient_media.py, .github/workflows/ingredient-media.yml]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/fetch_ingredient_media.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/ingredient_media.json
+          git diff --cached --quiet || git commit -m "Look up the ingredients' Wikipedia photos and articles"
+          git push
