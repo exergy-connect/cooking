@@ -1,0 +1,248 @@
+{
+  "name": "Store Model",
+  "version": "26.12.31.1",
+  "author": "Exergy ∞ LLC",
+  "description": "Where ingredients can be bought: the sections a grocery store is laid out in, the chains that run stores, and individual stores that resolve each section to their own aisle, so a shopping list can be sorted by the aisles of the store a shopper picks.",
+  "entities": [
+    {
+      "name": "section",
+      "brief": "A section of a grocery store",
+      "description": "A kind of shelf most grocery stores have, such as produce or the baking aisle. Ingredients name the sections where they are sold; each store says which aisle a section is in.",
+      "primary_key": "section_id",
+      "fields": [
+        {
+          "name": "section_id",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'baking'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "English name, as a store sign might show it.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "description",
+          "description": "What is usually found there.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "position",
+          "description": "Order of the section on a shopping list when no store is picked, roughly the order of a walk through a typical store, from 1.",
+          "type": {
+            "primitive": "integer",
+            "min": 1
+          },
+          "required": true
+        },
+        {
+          "name": "names",
+          "description": "The name in other languages, one entry per language.",
+          "type": {
+            "array": {
+              "composite": [
+                {
+                  "name": "language",
+                  "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
+                  "required": true,
+                  "type": {
+                    "primitive": "string",
+                    "enum": [
+                      "it",
+                      "es"
+                    ]
+                  }
+                },
+                {
+                  "name": "name",
+                  "description": "The name in that language.",
+                  "required": true,
+                  "type": {
+                    "primitive": "string"
+                  }
+                }
+              ]
+            }
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "chain",
+      "brief": "A grocery chain",
+      "description": "A company or brand that runs grocery stores, such as Kroger.",
+      "primary_key": "chain_id",
+      "fields": [
+        {
+          "name": "chain_id",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'kroger'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "The chain's name.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "website",
+          "description": "The chain's own website.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "store",
+      "brief": "A grocery store",
+      "description": "One store of a chain, at one place, with the aisle each section is in. Sections it has not been checked for are left out, and a shopping list shows them without an aisle.",
+      "primary_key": "store_id",
+      "fields": [
+        {
+          "name": "store_id",
+          "description": "Unique identifier, lower-case with hyphens: the chain, then the street or area, then the city, e.g. 'kroger-westheimer-houston'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "chain_id",
+          "description": "The chain that runs the store; foreign key to chain.chain_id.",
+          "type": {
+            "primitive": "string",
+            "foreignKeys": [
+              {
+                "entity": "chain"
+              }
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "name",
+          "description": "How shoppers tell this store apart, e.g. 'Kroger on Westheimer'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "city",
+          "description": "City, with the state, province or country, e.g. 'Houston, Texas'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "street",
+          "description": "The street the store is on, or its full street address when known.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "checked",
+          "description": "Day the aisles were last checked in the store, as YYYY-MM-DD.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "aisles",
+          "description": "Where each section is in this store.",
+          "type": {
+            "array": {
+              "entity": "store_aisle"
+            }
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "store_aisle",
+      "brief": "Where a section is in one store",
+      "description": "The aisle that holds one section in one store. Nests under store.aisles.",
+      "primary_key": "aisle_key",
+      "parents": [
+        {
+          "entity": "store",
+          "parent_array": "aisles"
+        }
+      ],
+      "fields": [
+        {
+          "name": "aisle_key",
+          "description": "Composite key: owning store plus the section.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "store_id",
+                "description": "Owning store; foreign key to store.store_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "store"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "section_id",
+                "description": "The section; foreign key to section.section_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "section"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "aisle",
+          "description": "The aisle as the store's signs number or name it, e.g. '10'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "note",
+          "description": "Where in the aisle or store, when that helps, e.g. 'left side, near the back'.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        }
+      ]
+    }
+  ]
+}

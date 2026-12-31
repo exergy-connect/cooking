@@ -220,7 +220,7 @@
         },
         "category": {
           "type": "string",
-          "description": "Kind of ingredient, for shopping lists and grouping.",
+          "description": "Kind of ingredient, finer than class; used to check diets and to group lines.",
           "enum": [
             "vegetable",
             "fruit",
@@ -239,6 +239,32 @@
             "liquid",
             "other"
           ]
+        },
+        "class": {
+          "type": "string",
+          "description": "The broad class people browse ingredients by. 'protein' holds meat, poultry, fish, seafood, eggs and tofu; 'pantry' holds stocks, raising agents and other cupboard staples; 'drink' holds wines, beers, spirits and other drinks.",
+          "enum": [
+            "vegetable",
+            "fruit",
+            "protein",
+            "legume",
+            "dairy",
+            "grain",
+            "nut_seed",
+            "herb_spice",
+            "fat_oil",
+            "condiment",
+            "sweetener",
+            "drink",
+            "pantry"
+          ]
+        },
+        "sections": {
+          "type": "array",
+          "description": "Store sections where the ingredient is usually sold, the most usual first (e.g. 'baking'). A store resolves each section to its own aisle; see store.aisles.",
+          "items": {
+            "type": "string"
+          }
         },
         "allergens": {
           "type": "array",
@@ -319,6 +345,20 @@
             ],
             "additionalProperties": false
           }
+        },
+        "images": {
+          "type": "array",
+          "description": "Credited photos of the ingredient, the main one first. Omit when no freely licensed photo shows it well.",
+          "items": {
+            "$ref": "#/$defs/ingredient_image"
+          }
+        },
+        "origins": {
+          "type": "array",
+          "description": "Where the ingredient comes from and its story, one record per language (en, it, es).",
+          "items": {
+            "$ref": "#/$defs/ingredient_origin"
+          }
         }
       },
       "description": "A single ingredient as bought or prepared (e.g. 'guanciale', 'tahini', 'dashi'). Allergens follow the 14 allergens that EU Regulation 1169/2011 requires to be declared. A prepared ingredient (stock, curry paste) lists the allergens and animal products of its usual commercial form; recipes can note substitutes in their dietary notes.",
@@ -326,9 +366,146 @@
         "ingredient_id",
         "name",
         "category",
+        "class",
+        "sections",
         "animal_product"
       ],
       "x-primaryKey": "ingredient_id"
+    },
+    "ingredient_image": {
+      "type": "object",
+      "properties": {
+        "image_key": {
+          "type": "object",
+          "properties": {
+            "ingredient_id": {
+              "type": "string",
+              "description": "Owning ingredient; foreign key to ingredient.ingredient_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "ingredient"
+                }
+              ]
+            },
+            "position": {
+              "type": "integer",
+              "description": "Position of the photo, from 1 (the main photo).",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "ingredient_id",
+            "position"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning ingredient plus the photo's position.",
+          "x-foreignKeys": [
+            {
+              "entity": "ingredient"
+            }
+          ]
+        },
+        "url": {
+          "type": "string",
+          "description": "Address of the original image file on upload.wikimedia.org."
+        },
+        "page": {
+          "type": "string",
+          "description": "The image's Wikimedia Commons file page, which holds its full licence and history."
+        },
+        "author": {
+          "type": "string",
+          "description": "Author as the Commons page credits them."
+        },
+        "license": {
+          "type": "string",
+          "description": "Licence as the Commons page states it, short form (e.g. 'CC BY-SA 4.0', 'Public domain')."
+        },
+        "license_url": {
+          "type": "string",
+          "description": "Address of the licence text, when there is one."
+        },
+        "caption": {
+          "type": "string",
+          "description": "What the photo shows."
+        }
+      },
+      "description": "A freely licensed photo of the ingredient, hosted on Wikimedia Commons, with the author and licence a page must show when it displays the photo. The url is the original file; viewers may request a smaller rendition through Commons' standard thumbnail path. Nests under ingredient.images.",
+      "required": [
+        "image_key",
+        "url",
+        "page",
+        "author",
+        "license",
+        "caption"
+      ],
+      "x-primaryKey": "image_key",
+      "x-parents": [
+        {
+          "entity": "ingredient",
+          "parent_array": "images"
+        }
+      ]
+    },
+    "ingredient_origin": {
+      "type": "object",
+      "properties": {
+        "origin_key": {
+          "type": "object",
+          "properties": {
+            "ingredient_id": {
+              "type": "string",
+              "description": "Owning ingredient; foreign key to ingredient.ingredient_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "ingredient"
+                }
+              ]
+            },
+            "language": {
+              "type": "string",
+              "description": "Language of the text, as an ISO 639-1 code.",
+              "enum": [
+                "en",
+                "it",
+                "es"
+              ]
+            }
+          },
+          "required": [
+            "ingredient_id",
+            "language"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning ingredient plus the language.",
+          "x-foreignKeys": [
+            {
+              "entity": "ingredient"
+            }
+          ]
+        },
+        "place": {
+          "type": "string",
+          "description": "Where the ingredient comes from, as a region or country."
+        },
+        "story": {
+          "type": "string",
+          "description": "One or two sentences on its origin and how it spread."
+        }
+      },
+      "description": "The place an ingredient was first grown, made or eaten, and a short story of how it came to the kitchen, in one language, written in this collection's own words. Nests under ingredient.origins.",
+      "required": [
+        "origin_key",
+        "place",
+        "story"
+      ],
+      "x-primaryKey": "origin_key",
+      "x-parents": [
+        {
+          "entity": "ingredient",
+          "parent_array": "origins"
+        }
+      ]
     },
     "occasion": {
       "type": "object",
@@ -1442,6 +1619,195 @@
       ],
       "x-primaryKey": "source_id"
     },
+    "section": {
+      "type": "object",
+      "properties": {
+        "section_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with underscores, e.g. 'baking'."
+        },
+        "name": {
+          "type": "string",
+          "description": "English name, as a store sign might show it."
+        },
+        "description": {
+          "type": "string",
+          "description": "What is usually found there."
+        },
+        "position": {
+          "type": "integer",
+          "description": "Order of the section on a shopping list when no store is picked, roughly the order of a walk through a typical store, from 1.",
+          "minimum": 1
+        },
+        "names": {
+          "type": "array",
+          "description": "The name in other languages, one entry per language.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "language": {
+                "type": "string",
+                "description": "Language of the name, as an ISO 639-1 code: 'it' for Italian, 'es' for Spanish.",
+                "enum": [
+                  "it",
+                  "es"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "description": "The name in that language."
+              }
+            },
+            "required": [
+              "language",
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "description": "A kind of shelf most grocery stores have, such as produce or the baking aisle. Ingredients name the sections where they are sold; each store says which aisle a section is in.",
+      "required": [
+        "section_id",
+        "name",
+        "position"
+      ],
+      "x-primaryKey": "section_id"
+    },
+    "chain": {
+      "type": "object",
+      "properties": {
+        "chain_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens, e.g. 'kroger'."
+        },
+        "name": {
+          "type": "string",
+          "description": "The chain's name."
+        },
+        "website": {
+          "type": "string",
+          "description": "The chain's own website."
+        }
+      },
+      "description": "A company or brand that runs grocery stores, such as Kroger.",
+      "required": [
+        "chain_id",
+        "name"
+      ],
+      "x-primaryKey": "chain_id"
+    },
+    "store": {
+      "type": "object",
+      "properties": {
+        "store_id": {
+          "type": "string",
+          "description": "Unique identifier, lower-case with hyphens: the chain, then the street or area, then the city, e.g. 'kroger-westheimer-houston'."
+        },
+        "chain_id": {
+          "type": "string",
+          "description": "The chain that runs the store; foreign key to chain.chain_id.",
+          "x-foreignKeys": [
+            {
+              "entity": "chain"
+            }
+          ]
+        },
+        "name": {
+          "type": "string",
+          "description": "How shoppers tell this store apart, e.g. 'Kroger on Westheimer'."
+        },
+        "city": {
+          "type": "string",
+          "description": "City, with the state, province or country, e.g. 'Houston, Texas'."
+        },
+        "street": {
+          "type": "string",
+          "description": "The street the store is on, or its full street address when known."
+        },
+        "checked": {
+          "type": "string",
+          "description": "Day the aisles were last checked in the store, as YYYY-MM-DD."
+        },
+        "aisles": {
+          "type": "array",
+          "description": "Where each section is in this store.",
+          "items": {
+            "$ref": "#/$defs/store_aisle"
+          }
+        }
+      },
+      "description": "One store of a chain, at one place, with the aisle each section is in. Sections it has not been checked for are left out, and a shopping list shows them without an aisle.",
+      "required": [
+        "store_id",
+        "chain_id",
+        "name",
+        "city"
+      ],
+      "x-primaryKey": "store_id"
+    },
+    "store_aisle": {
+      "type": "object",
+      "properties": {
+        "aisle_key": {
+          "type": "object",
+          "properties": {
+            "store_id": {
+              "type": "string",
+              "description": "Owning store; foreign key to store.store_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "store"
+                }
+              ]
+            },
+            "section_id": {
+              "type": "string",
+              "description": "The section; foreign key to section.section_id.",
+              "x-foreignKeys": [
+                {
+                  "entity": "section"
+                }
+              ]
+            }
+          },
+          "required": [
+            "store_id",
+            "section_id"
+          ],
+          "additionalProperties": false,
+          "description": "Composite key: owning store plus the section.",
+          "x-foreignKeys": [
+            {
+              "entity": "store"
+            },
+            {
+              "entity": "section"
+            }
+          ]
+        },
+        "aisle": {
+          "type": "string",
+          "description": "The aisle as the store's signs number or name it, e.g. '10'."
+        },
+        "note": {
+          "type": "string",
+          "description": "Where in the aisle or store, when that helps, e.g. 'left side, near the back'."
+        }
+      },
+      "description": "The aisle that holds one section in one store. Nests under store.aisles.",
+      "required": [
+        "aisle_key",
+        "aisle"
+      ],
+      "x-primaryKey": "aisle_key",
+      "x-parents": [
+        {
+          "entity": "store",
+          "parent_array": "aisles"
+        }
+      ]
+    },
     "wine_style": {
       "type": "object",
       "properties": {
@@ -1572,6 +1938,18 @@
         "$ref": "#/$defs/ingredient"
       }
     },
+    "ingredient_image": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ingredient_image"
+      }
+    },
+    "ingredient_origin": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ingredient_origin"
+      }
+    },
     "occasion": {
       "type": "array",
       "items": {
@@ -1648,6 +2026,30 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/source"
+      }
+    },
+    "section": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
+    "chain": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/chain"
+      }
+    },
+    "store": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/store"
+      }
+    },
+    "store_aisle": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/store_aisle"
       }
     },
     "wine_style": {

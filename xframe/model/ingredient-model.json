@@ -1,8 +1,8 @@
 {
   "name": "Ingredient Model",
-  "version": "26.12.30.3",
+  "version": "26.12.31.1",
   "author": "Exergy ∞ LLC",
-  "description": "Ingredients used by recipes, with the properties diet and allergen filters need (allergens, animal origin, alcohol) and the months a fresh ingredient is in season, so recipes can be filtered by diet and suggested by season.",
+  "description": "Ingredients used by recipes, with the properties diet and allergen filters need (allergens, animal origin, alcohol), the months a fresh ingredient is in season, a class for browsing, the store sections where it is sold, a credited photo and its origin story in each language.",
   "entities": [
     {
       "name": "ingredient",
@@ -28,7 +28,7 @@
         },
         {
           "name": "category",
-          "description": "Kind of ingredient, for shopping lists and grouping.",
+          "description": "Kind of ingredient, finer than class; used to check diets and to group lines.",
           "type": {
             "primitive": "string",
             "enum": [
@@ -49,6 +49,39 @@
               "liquid",
               "other"
             ]
+          },
+          "required": true
+        },
+        {
+          "name": "class",
+          "description": "The broad class people browse ingredients by. 'protein' holds meat, poultry, fish, seafood, eggs and tofu; 'pantry' holds stocks, raising agents and other cupboard staples; 'drink' holds wines, beers, spirits and other drinks.",
+          "type": {
+            "primitive": "string",
+            "enum": [
+              "vegetable",
+              "fruit",
+              "protein",
+              "legume",
+              "dairy",
+              "grain",
+              "nut_seed",
+              "herb_spice",
+              "fat_oil",
+              "condiment",
+              "sweetener",
+              "drink",
+              "pantry"
+            ]
+          },
+          "required": true
+        },
+        {
+          "name": "sections",
+          "description": "Store sections where the ingredient is usually sold, the most usual first (e.g. 'baking'). A store resolves each section to its own aisle; see store.aisles.",
+          "type": {
+            "array": {
+              "entity": "section"
+            }
           },
           "required": true
         },
@@ -156,6 +189,184 @@
             }
           },
           "required": false
+        },
+        {
+          "name": "images",
+          "description": "Credited photos of the ingredient, the main one first. Omit when no freely licensed photo shows it well.",
+          "type": {
+            "array": {
+              "entity": "ingredient_image"
+            }
+          },
+          "required": false
+        },
+        {
+          "name": "origins",
+          "description": "Where the ingredient comes from and its story, one record per language (en, it, es).",
+          "type": {
+            "array": {
+              "entity": "ingredient_origin"
+            }
+          },
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "ingredient_image",
+      "brief": "A credited photo of an ingredient",
+      "description": "A freely licensed photo of the ingredient, hosted on Wikimedia Commons, with the author and licence a page must show when it displays the photo. The url is the original file; viewers may request a smaller rendition through Commons' standard thumbnail path. Nests under ingredient.images.",
+      "primary_key": "image_key",
+      "parents": [
+        {
+          "entity": "ingredient",
+          "parent_array": "images"
+        }
+      ],
+      "fields": [
+        {
+          "name": "image_key",
+          "description": "Composite key: owning ingredient plus the photo's position.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "ingredient_id",
+                "description": "Owning ingredient; foreign key to ingredient.ingredient_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "ingredient"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "position",
+                "description": "Position of the photo, from 1 (the main photo).",
+                "required": true,
+                "type": {
+                  "primitive": "integer",
+                  "min": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "url",
+          "description": "Address of the original image file on upload.wikimedia.org.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "page",
+          "description": "The image's Wikimedia Commons file page, which holds its full licence and history.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "author",
+          "description": "Author as the Commons page credits them.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "license",
+          "description": "Licence as the Commons page states it, short form (e.g. 'CC BY-SA 4.0', 'Public domain').",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "license_url",
+          "description": "Address of the licence text, when there is one.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": false
+        },
+        {
+          "name": "caption",
+          "description": "What the photo shows.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "ingredient_origin",
+      "brief": "Where an ingredient comes from",
+      "description": "The place an ingredient was first grown, made or eaten, and a short story of how it came to the kitchen, in one language, written in this collection's own words. Nests under ingredient.origins.",
+      "primary_key": "origin_key",
+      "parents": [
+        {
+          "entity": "ingredient",
+          "parent_array": "origins"
+        }
+      ],
+      "fields": [
+        {
+          "name": "origin_key",
+          "description": "Composite key: owning ingredient plus the language.",
+          "required": true,
+          "type": {
+            "composite": [
+              {
+                "name": "ingredient_id",
+                "description": "Owning ingredient; foreign key to ingredient.ingredient_id.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "foreignKeys": [
+                    {
+                      "entity": "ingredient"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "language",
+                "description": "Language of the text, as an ISO 639-1 code.",
+                "required": true,
+                "type": {
+                  "primitive": "string",
+                  "enum": [
+                    "en",
+                    "it",
+                    "es"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "place",
+          "description": "Where the ingredient comes from, as a region or country.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
+        },
+        {
+          "name": "story",
+          "description": "One or two sentences on its origin and how it spread.",
+          "type": {
+            "primitive": "string"
+          },
+          "required": true
         }
       ]
     }

@@ -1,0 +1,381 @@
+{
+  "section": [
+    {
+      "section_id": "produce",
+      "name": "Produce",
+      "description": "Fresh fruit, vegetables, fresh herbs, tofu.",
+      "position": 1,
+      "names": [
+        {
+          "language": "it",
+          "name": "Frutta e verdura"
+        },
+        {
+          "language": "es",
+          "name": "Frutas y verduras"
+        }
+      ]
+    },
+    {
+      "section_id": "bakery",
+      "name": "Bakery",
+      "description": "Fresh bread and baked goods.",
+      "position": 2,
+      "names": [
+        {
+          "language": "it",
+          "name": "Panetteria"
+        },
+        {
+          "language": "es",
+          "name": "Panadería"
+        }
+      ]
+    },
+    {
+      "section_id": "deli",
+      "name": "Deli",
+      "description": "Cured meats sliced to order.",
+      "position": 3,
+      "names": [
+        {
+          "language": "it",
+          "name": "Gastronomia"
+        },
+        {
+          "language": "es",
+          "name": "Charcutería"
+        }
+      ]
+    },
+    {
+      "section_id": "cheese",
+      "name": "Cheese",
+      "description": "Specialty and hard cheeses.",
+      "position": 4,
+      "names": [
+        {
+          "language": "it",
+          "name": "Formaggi"
+        },
+        {
+          "language": "es",
+          "name": "Quesos"
+        }
+      ]
+    },
+    {
+      "section_id": "meat",
+      "name": "Meat and poultry",
+      "description": "Fresh meat, poultry, bones and animal fats.",
+      "position": 5,
+      "names": [
+        {
+          "language": "it",
+          "name": "Carne e pollame"
+        },
+        {
+          "language": "es",
+          "name": "Carne y aves"
+        }
+      ]
+    },
+    {
+      "section_id": "seafood",
+      "name": "Seafood",
+      "description": "Fresh fish and shellfish.",
+      "position": 6,
+      "names": [
+        {
+          "language": "it",
+          "name": "Pesce"
+        },
+        {
+          "language": "es",
+          "name": "Pescadería"
+        }
+      ]
+    },
+    {
+      "section_id": "dairy_eggs",
+      "name": "Dairy and eggs",
+      "description": "Milk, cream, butter, yogurt and eggs.",
+      "position": 7,
+      "names": [
+        {
+          "language": "it",
+          "name": "Latticini e uova"
+        },
+        {
+          "language": "es",
+          "name": "Lácteos y huevos"
+        }
+      ]
+    },
+    {
+      "section_id": "rice_grains_pasta",
+      "name": "Rice, grains and pasta",
+      "description": "Dry rice, pasta, lentils and beans.",
+      "position": 8,
+      "names": [
+        {
+          "language": "it",
+          "name": "Riso, cereali e pasta"
+        },
+        {
+          "language": "es",
+          "name": "Arroz, cereales y pasta"
+        }
+      ]
+    },
+    {
+      "section_id": "canned",
+      "name": "Canned and jarred",
+      "description": "Canned tomatoes, beans, stock and soups.",
+      "position": 9,
+      "names": [
+        {
+          "language": "it",
+          "name": "Scatolame e conserve"
+        },
+        {
+          "language": "es",
+          "name": "Conservas"
+        }
+      ]
+    },
+    {
+      "section_id": "condiments",
+      "name": "Condiments",
+      "description": "Mustard, olives, sauces and spreads.",
+      "position": 10,
+      "names": [
+        {
+          "language": "it",
+          "name": "Condimenti"
+        },
+        {
+          "language": "es",
+          "name": "Condimentos"
+        }
+      ]
+    },
+    {
+      "section_id": "oils_vinegars",
+      "name": "Oils and vinegars",
+      "description": "Cooking oils and vinegars.",
+      "position": 11,
+      "names": [
+        {
+          "language": "it",
+          "name": "Oli e aceti"
+        },
+        {
+          "language": "es",
+          "name": "Aceites y vinagres"
+        }
+      ]
+    },
+    {
+      "section_id": "spices",
+      "name": "Spices",
+      "description": "Dried herbs, spices, salt and pepper.",
+      "position": 12,
+      "names": [
+        {
+          "language": "it",
+          "name": "Spezie"
+        },
+        {
+          "language": "es",
+          "name": "Especias"
+        }
+      ]
+    },
+    {
+      "section_id": "baking",
+      "name": "Baking",
+      "description": "Flour, sugar, raising agents, dried fruit and chocolate.",
+      "position": 13,
+      "names": [
+        {
+          "language": "it",
+          "name": "Prodotti da forno"
+        },
+        {
+          "language": "es",
+          "name": "Repostería"
+        }
+      ]
+    },
+    {
+      "section_id": "international_asian",
+      "name": "Asian foods",
+      "description": "Sauces, noodles, seaweed and staples of Asian cooking.",
+      "position": 14,
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina asiatica"
+        },
+        {
+          "language": "es",
+          "name": "Productos asiáticos"
+        }
+      ]
+    },
+    {
+      "section_id": "international_hispanic",
+      "name": "Hispanic foods",
+      "description": "Dried chilies, masa, tortillas and staples of Latin American cooking.",
+      "position": 15,
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucina ispanica"
+        },
+        {
+          "language": "es",
+          "name": "Productos hispanos"
+        }
+      ]
+    },
+    {
+      "section_id": "international",
+      "name": "International foods",
+      "description": "Staples of Indian, Middle Eastern, African and other cooking.",
+      "position": 16,
+      "names": [
+        {
+          "language": "it",
+          "name": "Cucine del mondo"
+        },
+        {
+          "language": "es",
+          "name": "Productos internacionales"
+        }
+      ]
+    },
+    {
+      "section_id": "snacks_nuts",
+      "name": "Snacks and nuts",
+      "description": "Nuts, seeds and biscuits.",
+      "position": 17,
+      "names": [
+        {
+          "language": "it",
+          "name": "Snack e frutta secca"
+        },
+        {
+          "language": "es",
+          "name": "Aperitivos y frutos secos"
+        }
+      ]
+    },
+    {
+      "section_id": "coffee_tea",
+      "name": "Coffee and tea",
+      "description": "Coffee and tea.",
+      "position": 18,
+      "names": [
+        {
+          "language": "it",
+          "name": "Caffè e tè"
+        },
+        {
+          "language": "es",
+          "name": "Café y té"
+        }
+      ]
+    },
+    {
+      "section_id": "beverages",
+      "name": "Beverages",
+      "description": "Soft drinks, mixers and water.",
+      "position": 19,
+      "names": [
+        {
+          "language": "it",
+          "name": "Bevande"
+        },
+        {
+          "language": "es",
+          "name": "Bebidas"
+        }
+      ]
+    },
+    {
+      "section_id": "frozen",
+      "name": "Frozen",
+      "description": "Frozen fruit, vegetables and other frozen foods.",
+      "position": 20,
+      "names": [
+        {
+          "language": "it",
+          "name": "Surgelati"
+        },
+        {
+          "language": "es",
+          "name": "Congelados"
+        }
+      ]
+    },
+    {
+      "section_id": "beer_wine",
+      "name": "Beer and wine",
+      "description": "Beer, cider and wine, also cooking and fortified wines.",
+      "position": 21,
+      "names": [
+        {
+          "language": "it",
+          "name": "Birra e vino"
+        },
+        {
+          "language": "es",
+          "name": "Cerveza y vino"
+        }
+      ]
+    },
+    {
+      "section_id": "spirits",
+      "name": "Spirits",
+      "description": "Spirits, liqueurs and bitters; sold apart from the grocery in some places.",
+      "position": 22,
+      "names": [
+        {
+          "language": "it",
+          "name": "Superalcolici"
+        },
+        {
+          "language": "es",
+          "name": "Licores"
+        }
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "chain_id": "kroger",
+      "name": "Kroger",
+      "website": "https://www.kroger.com/"
+    }
+  ],
+  "store": [
+    {
+      "store_id": "kroger-westheimer-houston",
+      "chain_id": "kroger",
+      "name": "Kroger on Westheimer",
+      "city": "Houston, Texas",
+      "street": "Westheimer Road",
+      "checked": "2026-12-31",
+      "aisles": [
+        {
+          "aisle_key": {
+            "section_id": "baking"
+          },
+          "aisle": "10"
+        }
+      ]
+    }
+  ]
+}
