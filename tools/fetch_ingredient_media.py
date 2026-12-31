@@ -25,7 +25,10 @@ def get(host, params):
 def plain(html):
     return re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', '', html or ''))).strip()
 
-titles = json.load(open('tools/ingredient_titles.json'))
+wanted = json.load(open('tools/ingredient_titles.json'))
+# An ingredient's value is an article's title, or {"search": words} for Commons files to choose from.
+titles = {k: v for k, v in wanted.items() if isinstance(v, str)}
+searches = {k: v['search'] for k, v in wanted.items() if isinstance(v, dict) and 'search' in v}
 unique = sorted(set(titles.values()))
 pages = {}
 for i in range(0, len(unique), 20):
@@ -39,7 +42,12 @@ for i in range(0, len(unique), 20):
         p = by.get(final, {})
         pages[t] = {'article': final, 'missing': p.get('missing', False), 'image': p.get('pageimage'), 'extract': p.get('extract', '')}
     time.sleep(1)
-files = sorted({p['image'] for p in pages.values() if p['image']})
+found = {}
+for ing, words in sorted(searches.items()):
+    q = get('commons.wikimedia.org', {'action': 'query', 'list': 'search', 'srnamespace': 6, 'srlimit': 8, 'srsearch': words + ' filetype:bitmap'})['query']
+    found[ing] = [x['title'][5:].replace(' ', '_') for x in q['search']]
+    time.sleep(0.5)
+files = sorted({p['image'] for p in pages.values() if p['image']} | {f for fs in found.values() for f in fs})
 info = {}
 for i in range(0, len(files), 40):
     batch = files[i:i + 40]
@@ -57,5 +65,8 @@ out = {}
 for ing, t in sorted(titles.items()):
     p = pages[t]
     out[ing] = {'title': t, **p, 'photo': info.get((p['image'] or '').replace(' ', '_'))}
+for ing, fs in sorted(found.items()):
+    candidates = [{'file': f, **info[f]} for f in fs if f in info]
+    out[ing] = {'search': searches[ing], 'candidates': candidates, 'photo': candidates[0] if candidates else None}
 json.dump(out, open('tools/ingredient_media.json', 'w'), indent=1, ensure_ascii=False)
 print(sum(1 for v in out.values() if v['photo']), 'of', len(out), 'with a Commons photo;', sum(1 for v in out.values() if v['missing']), 'articles missing')
