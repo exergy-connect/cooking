@@ -1,7 +1,5 @@
 {
-"aji-limo": {
-"search": "aji limo"
-},
+"aji-limo": "Capsicum chinense",
 "allspice": "Allspice",
 "almond": "Almond",
 "amchur": "Amchur",
@@ -11,13 +9,9 @@
 "arugula": "Eruca vesicaria",
 "aubergine": "Eggplant",
 "avocado": "Avocado",
-"bacon-lardons": {
-"search": "lardons"
-},
+"bacon-lardons": "Lardon",
 "baking-powder": "Baking powder",
-"baking-soda": {
-"search": "baking soda powder"
-},
+"baking-soda": "de:Natriumhydrogencarbonat",
 "basil": "Basil",
 "bay-leaf": "Bay leaf",
 "bean-sprout": "Bean sprout",
@@ -48,16 +42,10 @@
 "carrot": "Carrot",
 "cashew": "Cashew",
 "celery": "Celery",
-"chicken": {
-"search": "raw chicken pieces"
-},
-"chicken-breast": {
-"search": "chicken breast raw"
-},
+"chicken": "Chicken as food",
+"chicken-breast": "Chicken as food",
 "chicken-stock": "Broth",
-"chicken-thigh": {
-"search": "chicken thighs raw"
-},
+"chicken-thigh": "Chicken as food",
 "chickpea": "Chickpea",
 "chili-flake": "Crushed red pepper",
 "chili-oil": "Chili oil",
@@ -103,9 +91,7 @@
 "honey": "Honey",
 "injera": "Injera",
 "kamaboko": "Kamaboko",
-"kashmiri-chili": {
-"search": "kashmiri chilli"
-},
+"kashmiri-chili": "Chili powder",
 "kasuri-methi": "Fenugreek",
 "katsuobushi": "Katsuobushi",
 "kefalotyri": "Kefalotyri",
@@ -121,9 +107,7 @@
 "lime": "Persian lime",
 "masa-harina": "Masa",
 "matzo-meal": "Matzah meal",
-"mexican-chocolate": {
-"search": "mexican chocolate tablet"
-},
+"mexican-chocolate": "Chocolate",
 "mexican-oregano": "Lippia graveolens",
 "milk": "Milk",
 "miso": "Miso",
@@ -133,9 +117,7 @@
 "mulato-chili": "Poblano",
 "mushroom": "Agaricus bisporus",
 "napa-cabbage": "Napa cabbage",
-"niter-kibbeh": {
-"search": "niter kibbeh"
-},
+"niter-kibbeh": "Niter kibbeh",
 "nutmeg": "Nutmeg",
 "olive-oil": "Olive oil",
 "onion": "Onion",
@@ -154,9 +136,7 @@
 "prawn": "Prawn",
 "preserved-lemon": "Preserved lemon",
 "pumpkin-puree": "Pumpkin",
-"rabbit": {
-"search": "rabbit meat raw"
-},
+"rabbit": "Hasenpfeffer",
 "raisin": "Raisin",
 "red-bell-pepper": "Bell pepper",
 "red-chili": "Chili pepper",
@@ -179,9 +159,7 @@
 "shiitake": "Shiitake",
 "short-grain-rice": "Japonica rice",
 "sichuan-pepper": "Sichuan pepper",
-"snail": {
-"search": "escargots plate"
-},
+"snail": "Helix pomatia",
 "soup-soy-sauce": "Guk-ganjang",
 "sour-cream": "Sour cream",
 "soy-sauce": "Soy sauce",
@@ -216,9 +194,7 @@
 "yuzu": "Yuzu",
 "gin": "Gin",
 "sweet-vermouth": "Vermouth",
-"campari": {
-"search": "Campari bottle"
-},
+"campari": "Negroni",
 "bourbon": "Bourbon whiskey",
 "vodka": "Vodka",
 "cocktail-bitters": "Bitters",
@@ -227,17 +203,11 @@
 "apple-cider": "Apple cider",
 "ginger-beer": "Ginger beer",
 "apple": "Apple",
-"dried-fig": {
-"search": "dried figs"
-},
-"fig": {
-"search": "fresh figs fruit cut"
-},
+"dried-fig": "Dried fruit",
+"fig": "de:Echte Feige",
 "green-cardamom": "Elettaria cardamomum",
 "chile-de-arbol": "Chile de árbol",
-"dry-sherry": {
-"search": "fino sherry glass"
-},
+"dry-sherry": "Amontillado",
 "vanilla-extract": "Vanilla extract",
 "demerara-sugar": "Demerara sugar",
 "molasses": "Molasses",
@@ -248,26 +218,18 @@
 "passata": "Tomato purée",
 "oregano": "Oregano",
 "balsamic-vinegar": "Balsamic vinegar",
-"white-pepper": {
-"search": "white peppercorns"
-},
-"green-pepper": {
-"search": "green peppercorns"
-},
+"white-pepper": "White pepper",
+"green-pepper": "Green peppercorn",
 "ghee": "Ghee",
 "creme-fraiche": "Crème fraîche",
 "mascarpone": "Mascarpone",
 "dijon-mustard": "Dijon mustard",
 "smoked-paprika": "Paprika",
 "cayenne": "Cayenne pepper",
-"calabrian-chili-paste": {
-"search": "calabrian chili"
-},
+"calabrian-chili-paste": "it:Peperoncino",
 "penne": "Penne",
 "savoiardi": "Ladyfinger (biscuit)",
 "espresso": "Espresso",
-"cocoa-powder": {
-"search": "cocoa powder"
-},
+"cocoa-powder": "Cocoa bean",
 "marsala": "Marsala wine"
 }

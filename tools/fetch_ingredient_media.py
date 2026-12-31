@@ -31,17 +31,21 @@ titles = {k: v for k, v in wanted.items() if isinstance(v, str)}
 searches = {k: v['search'] for k, v in wanted.items() if isinstance(v, dict) and 'search' in v}
 unique = sorted(set(titles.values()))
 pages = {}
-for i in range(0, len(unique), 20):
-    batch = unique[i:i + 20]
-    q = get('en.wikipedia.org', {'action': 'query', 'prop': 'pageimages|extracts', 'piprop': 'name', 'exintro': 1, 'explaintext': 1, 'exsentences': 4, 'redirects': 1, 'titles': '|'.join(batch)})['query']
-    to = {x['from']: x['to'] for x in q.get('normalized', []) + q.get('redirects', [])}
-    by = {p['title']: p for p in q['pages']}
-    for t in batch:
-        final = t
-        while final in to: final = to[final]
-        p = by.get(final, {})
-        pages[t] = {'article': final, 'missing': p.get('missing', False), 'image': p.get('pageimage'), 'extract': p.get('extract', '')}
-    time.sleep(1)
+# "de:Title" is an article on another language's Wikipedia.
+for host in sorted({(t.split(':', 1)[0] if re.match(r'^[a-z]{2}:', t) else 'en') for t in unique}):
+    mine = [t for t in unique if (t.split(':', 1)[0] if re.match(r'^[a-z]{2}:', t) else 'en') == host]
+    for i in range(0, len(mine), 20):
+        batch = mine[i:i + 20]
+        names = [t[3:] if host != 'en' else t for t in batch]
+        q = get(f'{host}.wikipedia.org', {'action': 'query', 'prop': 'pageimages|extracts', 'piprop': 'name', 'exintro': 1, 'explaintext': 1, 'exsentences': 4, 'redirects': 1, 'titles': '|'.join(names)})['query']
+        to = {x['from']: x['to'] for x in q.get('normalized', []) + q.get('redirects', [])}
+        by = {p['title']: p for p in q['pages']}
+        for t, name in zip(batch, names):
+            final = name
+            while final in to: final = to[final]
+            p = by.get(final, {})
+            pages[t] = {'article': (host + ':' if host != 'en' else '') + final, 'missing': p.get('missing', False), 'image': p.get('pageimage'), 'extract': p.get('extract', '')}
+        time.sleep(1)
 found = {}
 for ing, words in sorted(searches.items()):
     r = get('commons.wikimedia.org', {'action': 'query', 'list': 'search', 'srnamespace': 6, 'srlimit': 8, 'srsearch': words})
@@ -70,4 +74,4 @@ for ing, fs in sorted(found.items()):
     candidates = [{'file': f, **info[f]} for f in fs if f in info]
     out[ing] = {'search': searches[ing], 'candidates': candidates, 'photo': candidates[0] if candidates else None}
 json.dump(out, open('tools/ingredient_media.json', 'w'), indent=1, ensure_ascii=False)
-print(sum(1 for v in out.values() if v['photo']), 'of', len(out), 'with a Commons photo;', sum(1 for v in out.values() if v['missing']), 'articles missing')
+print(sum(1 for v in out.values() if v['photo']), 'of', len(out), 'with a Commons photo;', sum(1 for v in out.values() if v.get('missing')), 'articles missing')
