@@ -3407,6 +3407,651 @@
           "name": "Yuzu"
         }
       ]
+    },
+    {
+      "ingredient_id": "gin",
+      "name": "Gin",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Gin",
+      "names": [
+        {
+          "language": "it",
+          "name": "Gin"
+        },
+        {
+          "language": "es",
+          "name": "Ginebra"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "sweet-vermouth",
+      "name": "Sweet red vermouth",
+      "category": "liquid",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Vermouth",
+      "names": [
+        {
+          "language": "it",
+          "name": "Vermut rosso"
+        },
+        {
+          "language": "es",
+          "name": "Vermut rojo"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "campari",
+      "name": "Campari",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Campari",
+      "names": [
+        {
+          "language": "it",
+          "name": "Campari"
+        },
+        {
+          "language": "es",
+          "name": "Campari"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "bourbon",
+      "name": "Bourbon whiskey",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Bourbon_whiskey",
+      "names": [
+        {
+          "language": "it",
+          "name": "Bourbon"
+        },
+        {
+          "language": "es",
+          "name": "Bourbon"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "vodka",
+      "name": "Vodka",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Vodka",
+      "names": [
+        {
+          "language": "it",
+          "name": "Vodka"
+        },
+        {
+          "language": "es",
+          "name": "Vodka"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "cocktail-bitters",
+      "name": "Cocktail bitters",
+      "category": "liquid",
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Bitters",
+      "names": [
+        {
+          "language": "it",
+          "name": "Bitter aromatico da cocktail"
+        },
+        {
+          "language": "es",
+          "name": "Amargo de cóctel"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "maraschino-cherry",
+      "name": "Maraschino cherry",
+      "category": "fruit",
+      "animal_product": "none",
+      "wikipedia": "https://en.wikipedia.org/wiki/Maraschino_cherry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ciliegia al maraschino"
+        },
+        {
+          "language": "es",
+          "name": "Cereza al marrasquino"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "cranberry",
+      "name": "Cranberries",
+      "category": "fruit",
+      "animal_product": "none",
+      "peak_months": [
+        10,
+        11,
+        12
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cranberry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Mirtilli rossi americani"
+        },
+        {
+          "language": "es",
+          "name": "Arándanos rojos"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "apple-cider",
+      "name": "Apple cider (unfiltered apple juice)",
+      "category": "liquid",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Apple_cider",
+      "names": [
+        {
+          "language": "it",
+          "name": "Succo di mela torbido"
+        },
+        {
+          "language": "es",
+          "name": "Zumo de manzana turbio"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "ginger-beer",
+      "name": "Ginger beer (non-alcoholic)",
+      "category": "liquid",
+      "animal_product": "none",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ginger_beer",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ginger beer analcolica"
+        },
+        {
+          "language": "es",
+          "name": "Ginger beer sin alcohol"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "apple",
+      "name": "Apple",
+      "category": "fruit",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Mela"
+        },
+        {
+          "language": "es",
+          "name": "Manzana"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "dried-fig",
+      "name": "Dried figs",
+      "category": "fruit",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Fichi secchi"
+        },
+        {
+          "language": "es",
+          "name": "Higos secos"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "fig",
+      "name": "Fresh fig",
+      "category": "fruit",
+      "animal_product": "none",
+      "peak_months": [
+        8,
+        9
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Fico fresco"
+        },
+        {
+          "language": "es",
+          "name": "Higo fresco"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "green-cardamom",
+      "name": "Green cardamom",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Cardamomo verde"
+        },
+        {
+          "language": "es",
+          "name": "Cardamomo verde"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "chile-de-arbol",
+      "name": "Chile de árbol (dried)",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Peperoncino de árbol secco"
+        },
+        {
+          "language": "es",
+          "name": "Chile de árbol seco"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "dry-sherry",
+      "name": "Dry sherry",
+      "category": "liquid",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "contains_alcohol": true,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sherry",
+      "names": [
+        {
+          "language": "it",
+          "name": "Sherry secco"
+        },
+        {
+          "language": "es",
+          "name": "Jerez seco"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "vanilla-extract",
+      "name": "Vanilla extract",
+      "category": "condiment",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Estratto di vaniglia"
+        },
+        {
+          "language": "es",
+          "name": "Extracto de vainilla"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "demerara-sugar",
+      "name": "Demerara sugar",
+      "category": "sweetener",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Zucchero demerara"
+        },
+        {
+          "language": "es",
+          "name": "Azúcar demerara"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "molasses",
+      "name": "Molasses",
+      "category": "sweetener",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Melassa"
+        },
+        {
+          "language": "es",
+          "name": "Melaza"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "fennel-seed",
+      "name": "Fennel seeds",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Semi di finocchio"
+        },
+        {
+          "language": "es",
+          "name": "Semillas de hinojo"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "fennel",
+      "name": "Fennel bulb",
+      "category": "vegetable",
+      "animal_product": "none",
+      "peak_months": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "names": [
+        {
+          "language": "it",
+          "name": "Finocchio"
+        },
+        {
+          "language": "es",
+          "name": "Hinojo"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "pancetta",
+      "name": "Pancetta",
+      "category": "meat",
+      "animal_product": "pork",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pancetta",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pancetta"
+        },
+        {
+          "language": "es",
+          "name": "Panceta"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "prosciutto",
+      "name": "Prosciutto",
+      "category": "meat",
+      "animal_product": "pork",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prosciutto",
+      "names": [
+        {
+          "language": "it",
+          "name": "Prosciutto crudo"
+        },
+        {
+          "language": "es",
+          "name": "Prosciutto (jamón curado italiano)"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "passata",
+      "name": "Passata (sieved tomato)",
+      "category": "vegetable",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Passata di pomodoro"
+        },
+        {
+          "language": "es",
+          "name": "Tomate tamizado (passata)"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "oregano",
+      "name": "Oregano",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Origano"
+        },
+        {
+          "language": "es",
+          "name": "Orégano"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "balsamic-vinegar",
+      "name": "Balsamic vinegar",
+      "category": "condiment",
+      "allergens": [
+        "sulphites"
+      ],
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Aceto balsamico"
+        },
+        {
+          "language": "es",
+          "name": "Vinagre balsámico"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "white-pepper",
+      "name": "White pepper",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pepe bianco"
+        },
+        {
+          "language": "es",
+          "name": "Pimienta blanca"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "green-pepper",
+      "name": "Green peppercorns",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pepe verde"
+        },
+        {
+          "language": "es",
+          "name": "Pimienta verde"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "ghee",
+      "name": "Ghee",
+      "category": "fat_oil",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Ghee (burro chiarificato)"
+        },
+        {
+          "language": "es",
+          "name": "Ghee (mantequilla clarificada)"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "creme-fraiche",
+      "name": "Crème fraîche",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Crème fraîche"
+        },
+        {
+          "language": "es",
+          "name": "Crème fraîche"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "mascarpone",
+      "name": "Mascarpone",
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "animal_product": "dairy",
+      "names": [
+        {
+          "language": "it",
+          "name": "Mascarpone"
+        },
+        {
+          "language": "es",
+          "name": "Mascarpone"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "dijon-mustard",
+      "name": "Dijon mustard",
+      "category": "condiment",
+      "allergens": [
+        "mustard"
+      ],
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Senape di Digione"
+        },
+        {
+          "language": "es",
+          "name": "Mostaza de Dijon"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "smoked-paprika",
+      "name": "Smoked paprika",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Paprika affumicata"
+        },
+        {
+          "language": "es",
+          "name": "Pimentón ahumado"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "cayenne",
+      "name": "Cayenne pepper",
+      "category": "herb_spice",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Pepe di Caienna"
+        },
+        {
+          "language": "es",
+          "name": "Cayena"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "calabrian-chili-paste",
+      "name": "Calabrian chilli paste",
+      "category": "condiment",
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Crema di peperoncino calabrese"
+        },
+        {
+          "language": "es",
+          "name": "Pasta de guindilla calabresa"
+        }
+      ]
+    },
+    {
+      "ingredient_id": "penne",
+      "name": "Penne",
+      "category": "grain",
+      "allergens": [
+        "gluten"
+      ],
+      "animal_product": "none",
+      "names": [
+        {
+          "language": "it",
+          "name": "Penne"
+        },
+        {
+          "language": "es",
+          "name": "Penne"
+        }
+      ]
     }
   ]
 }
