@@ -6,18 +6,18 @@ The site is at https://exergy-connect.github.io/cooking/; its files are in `docs
 
 ## What is in it
 
-- **43 recipes** from 24 cuisines, from an Old Babylonian stew (c. 1730 BCE) and a Roman cake from Cato to 20th-century dishes such as carbonara and butter chicken, and four drinks. Three are reconstructions from ancient or medieval texts.
-- **Provenance**: whose recipe each one is. 32 are this collection's own; 10 are adapted from [Cooking With Wine Blog](https://cookingwithwineblog.com/) by Angela and Mark, with ingredients converted to metric, the method in this collection's words and a link to the original on every recipe.
+- **44 recipes** from 24 cuisines, from an Old Babylonian stew (c. 1730 BCE) and a Roman cake from Cato to 20th-century dishes such as carbonara and butter chicken, and four drinks. Three are reconstructions from ancient or medieval texts.
+- **Provenance**: whose recipe each one is. 33 are this collection's own; 10 are adapted from [Cooking With Wine Blog](https://cookingwithwineblog.com/) by Angela and Mark, with ingredients converted to metric, the method in this collection's words and a link to the original on every recipe.
 - **Origin and dates** for each recipe: place, earliest dated record or attribution, how firm the date is (exact, decade, century, approximate, legend or unknown), whether the origin is disputed, the historical text it first appears in, and an optional origin story from the contributor.
 - **Translations**: every recipe, ingredient and cuisine in Italian and Spanish, used for display and for reading aloud.
 - **Contributions**: who added or changed a recipe and on what date; contributors are anonymous unless they ask to be named.
-- **Sources**: 86 references. Each recipe cites its Wikipedia article and any other article read for it. Historical cookbooks and texts known only through those articles are listed with `verified: false`.
-- **Ingredients** (233) with allergens (the 14 EU allergens), animal origin, alcohol and peak months for seasonal produce.
+- **Sources**: 88 references. Each recipe cites its Wikipedia article and any other article read for it. Historical cookbooks and texts known only through those articles are listed with `verified: false`.
+- **Ingredients** (234) with allergens (the 14 EU allergens), animal origin, alcohol and peak months for seasonal produce.
 - **Diets**: 12 filters (vegan, vegetarian, pescatarian, gluten-, dairy-, egg-, nut-, shellfish-, sesame- and soy-free, pork-free, alcohol-free) defined as rules over the ingredients, with kitchen advice for each. Each recipe lists the diets it suits and how to adapt it for others.
 - **Portions**: servings, grams per portion and what a portion looks like; prep, cook and resting times; difficulty. The UI rescales the ingredient list for any number of servings.
 - **Seasons and occasions**: seasons for each recipe, and 25 occasions from Lunar New Year, Ramadan and Hanukkah to Thanksgiving and a weeknight dinner.
 - **Wine pairings** with 23 wine styles, each with the reason it works, plus a drink without alcohol.
-- **Photos**: one freely licensed Wikimedia Commons photo per recipe, credited with author and licence.
+- **Photos**: at least one freely licensed Wikimedia Commons photo per recipe, credited with author and licence; further photos show under More photos on the open recipe.
 
 ## Continuous view
 

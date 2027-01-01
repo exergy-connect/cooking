@@ -1138,6 +1138,34 @@
       },
       "verified": false,
       "note": "Named by Wikipedia as the first cookbook with a tiramisu recipe. Cited through the Wikipedia article; the book itself was not read for this data."
+    },
+    {
+      "source_id": "italia-it-molise-dishes",
+      "title": "Prodotti tipici del Molise: tra pasta e guanciale",
+      "kind": "website",
+      "verified": true,
+      "published": {
+        "author": "Italia.it (Ministero del Turismo and ENIT)"
+      },
+      "link": {
+        "url": "https://www.italia.it/it/molise/cosa-fare/prodotti-piatti-tipici-molise",
+        "accessed": "2026-12-31"
+      },
+      "note": "Italy's official tourism site names lentil soup with potatoes and chicory (zuppa di lenticchie con patate e cicoria) among the dishes of Capracotta, in Upper Molise."
+    },
+    {
+      "source_id": "unimol-capracotta-lentil",
+      "title": "The Ice Lentil",
+      "kind": "website",
+      "verified": true,
+      "published": {
+        "author": "Giardino della Flora Appenninica di Capracotta, University of Molise"
+      },
+      "link": {
+        "url": "https://giardinocapracotta.unimol.it/en/flora-appenninica/vicia-lens-l-coss-germ-lenticchia-di-capracotta/",
+        "accessed": "2026-12-31"
+      },
+      "note": "The Capracotta lentil, a traditional agri-food product (PAT) of Molise, grown by hand at 1,300 to 1,400 m and a winter staple when snow cut the village off; cooks in 20 to 25 minutes without soaking and is the main ingredient of Upper Molise's traditional soups, made with water, extra virgin olive oil and garlic or bay leaf."
     }
   ]
 }
